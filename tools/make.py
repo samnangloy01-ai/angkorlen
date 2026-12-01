@@ -104,6 +104,17 @@ if(!b)return;var s=b.getAttribute('data-slug');
 function upd(){var a=get();if(un()||a.indexOf(s)>=0){L.textContent='';return}var r=Math.max(0,F-a.length);L.textContent=r>0?(r+' of '+F+' free temple maps left · នៅសល់ផែនទីឥតគិតថ្លៃ '+r+'/'+F):'Your 5 free temple maps are used · ផែនទីឥតគិតថ្លៃ ៥ អស់ហើយ';}
 b.addEventListener('click',function(e){var a=get();if(un()||a.indexOf(s)>=0)return;if(a.length<F){a.push(s);save(a);setTimeout(upd,300);return}e.preventDefault();openPay();});
 m.addEventListener('click',function(e){if(e.target===m)closeMapPay();});document.addEventListener('keydown',function(e){if(e.key==='Escape')closeMapPay();});upd();})();</script>"""
+
+# Sharp hero (srcset for retina) + fast thumbnails (use the small -t.jpg file directly when it exists)
+import subprocess as _sp
+try: REPO=set(_sp.run(['git','-C',R,'ls-tree','-r','--name-only','HEAD'],capture_output=True,text=True).stdout.split())
+except Exception: REPO=set()
+def heroq(src,w):
+    return 'https://wsrv.nl/?url='+quote('https://www.angkorlens.com/'+src.lstrip('/'),safe='')+'&w=%d&q=85&output=jpg'%w
+def thumbq(src):
+    t=src.lstrip('/').rsplit('.',1)[0]+'-t.jpg'
+    if t in REPO: return '/'+t
+    return 'https://wsrv.nl/?url='+quote('https://www.angkorlens.com/'+src.lstrip('/'),safe='')+'&w=600&q=80&output=jpg'
 FB="onerror=\"if(!this.dataset.f){this.dataset.f=1;this.src=this.dataset.o}\""
 out={}
 keys=sorted(pages)
@@ -117,8 +128,8 @@ for k in keys:
     def lockurl(s0): return 'https://wsrv.nl/?url='+quote('https://www.angkorlens.com/'+s0.lstrip('/'),safe='')+'&w=60&blur=8&q=40&output=jpg'
     rest=x['i'][1:]
     thumbs=''
-    if rest: thumbs+=f'<figure class="ph"><img loading="lazy" decoding="async" draggable="false" src="{img(rest[0],480)[0]}" alt="{html.escape(n)} photo 2"><span class="wm">© AngkorLens</span></figure>'
-    thumbs+=''.join(f'<figure class="ph"><img loading="lazy" decoding="async" draggable="false" src="{img(s0,480)[0]}" alt="{html.escape(n)} photo {i+3}"><span class="wm">© AngkorLens</span></figure>' for i,s0 in enumerate(rest[1:]))
+    if rest: thumbs+=f'<figure class="ph"><img loading="lazy" decoding="async" draggable="false" src="{thumbq(rest[0])}" alt="{html.escape(n)} photo 2"><span class="wm">© AngkorLens</span></figure>'
+    thumbs+=''.join(f'<figure class="ph"><img loading="lazy" decoding="async" draggable="false" src="{thumbq(s0)}" alt="{html.escape(n)} photo {i+3}"><span class="wm">© AngkorLens</span></figure>' for i,s0 in enumerate(rest[1:]))
     nlock=max(0,len(rest)-1)
     idx=keys.index(k); others=[keys[(idx+j)%len(keys)] for j in range(1,7)]
     more=''.join(f'<a href="/temple-{o}.html">{html.escape(pages[o]["name"])}</a>' for o in others)
@@ -140,7 +151,7 @@ document.getElementById('alCkOk').onclick=function(){{set('accepted')}};document
 <header><a href="/">AngkorLens</a></header><main>
 <p class="crumb"><a href="/">Home</a> › <a href="/temples.html">Temple guides</a> › {html.escape(n)}</p>
 <h1>{html.escape(n)}</h1><p class="km">{html.escape(km)}</p><p class="sub">{html.escape(sub)}</p>
-<figure class="ph hero-w"><img class="hero" draggable="false" src="{h0}" alt="{html.escape(n)}, Cambodia"><span class="wm">© AngkorLens · Samnang Loy</span></figure>
+<figure class="ph hero-w"><img class="hero" draggable="false" fetchpriority="high" src="{heroq(x['i'][0],1400)}" srcset="{heroq(x['i'][0],900)} 900w, {heroq(x['i'][0],1400)} 1400w, {heroq(x['i'][0],2000)} 2000w" sizes="(max-width:960px) 100vw, 928px" alt="{html.escape(n)}, Cambodia"><span class="wm">© AngkorLens · Samnang Loy</span></figure>
 <p class="by">Photographs by Samnang Loy · AngkorLens</p>
 {mapbox(k,x['gps']) if x.get('gps') else ''}<section class="story">{x['h']}</section>
 <h2 style="font-family:Georgia,serif">More photos · រូបថតបន្ថែម</h2><p class="lockmsg">🔒 Tap any photo to see it full size or buy the original. · ចុចលើរូប ដើម្បីមើលទំហំធំ ឬទិញរូបដើម។</p><div class="grid">{thumbs}</div>
