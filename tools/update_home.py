@@ -1,11 +1,11 @@
 # python3 tools/update_home.py
 # Rebuilds the homepage "New Temples" rows from tools/new_temples.json and sets the temple count.
-# Every 40 new temples make one book and one row: temples 1-40 = Book 3, 41-80 = Book 4, ...
+# Every 50 new temples make one book and one row: temples 1-50 = Book 3, 51-100 = Book 4, ...
 # The newest book's row is on top; inside each row the newest temple is first.
 import json,html,os,re,glob
 from urllib.parse import quote
 T=os.path.dirname(os.path.abspath(__file__))+'/'; R=os.path.dirname(T[:-1])+'/'
-PER_BOOK=40; FIRST_BOOK=3
+PER_BOOK=50; FIRST_BOOK=3
 KM='០១២៣៤៥៦៧៨៩'
 def kmn(n): return ''.join(KM[int(c)] for c in str(n))
 d=json.load(open(T+'new_temples.json'))
