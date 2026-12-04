@@ -3302,5 +3302,30 @@
       "lon": 103.9563704,
       "dms": "13°18'40.3\"N 103°57'22.9\"E"
     }
+  },
+  {
+    "slug": "prei-prasat",
+    "name": "Prei Prasat",
+    "km": "ប្រាសាទព្រៃប្រាសាទ",
+    "sub": "Temple Ruin · Siem Reap",
+    "h": "<strong>Prei Prasat (ប្រាសាទព្រៃប្រាសាទ)</strong><br><br>Prei Prasat is a small ruined temple site in Siem Reap province, north of Angkor Thom. Fallen sandstone blocks, steps and moulded stones lie among the trees and leaves.<br><br>Many different temples in Cambodia carry the name \"Prei Prasat\". We have not yet found a published history for this site; it will be added here when reliable information is available.<hr style=\"border:none;border-top:1px solid #ddd;margin:18px 0;\"><strong>ប្រាសាទព្រៃប្រាសាទ (Prei Prasat)</strong><br><br>ប្រាសាទព្រៃប្រាសាទ ជាប្រាសាទបាក់បែកតូចមួយ នៅខេត្តសៀមរាប ខាងជើងក្រុងអង្គរធំ។ ដុំថ្មភក់ ជណ្ដើរ និងថ្មមានចម្លាក់គែម នៅរាយប៉ាយក្នុងចំណោមដើមឈើ និងស្លឹកឈើ។<br><br>មានប្រាសាទជាច្រើនក្នុងប្រទេសកម្ពុជាដែលមានឈ្មោះ \"ព្រៃប្រាសាទ\"។ យើងមិនទាន់រកឃើញប្រវត្តិដែលបានបោះពុម្ពសម្រាប់ប្រាសាទនេះនៅឡើយទេ ហើយនឹងបន្ថែមនៅទីនេះ នៅពេលមានព័ត៌មានដែលអាចទុកចិត្តបាន។",
+    "i": [
+      "sf-preiprasat-1.jpg",
+      "sf-preiprasat-2.jpg",
+      "sf-preiprasat-3.jpg",
+      "sf-preiprasat-4.jpg",
+      "sf-preiprasat-5.jpg",
+      "sf-preiprasat-6.jpg",
+      "sf-preiprasat-7.jpg",
+      "sf-preiprasat-8.jpg",
+      "sf-preiprasat-9.jpg",
+      "sf-preiprasat-10.jpg",
+      "sf-preiprasat-11.jpg"
+    ],
+    "gps": {
+      "lat": 13.5660497,
+      "lon": 103.8027944,
+      "dms": "13°33'57.8\"N 103°48'10.1\"E"
+    }
   }
 ]
