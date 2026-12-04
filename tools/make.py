@@ -92,7 +92,7 @@ MAPGATE = """<div id="mapPayModal" class="photo-membership-overlay hidden" role=
 
 <div class="photo-plan yearly" style="margin-top:18px"><h3>All Temple Maps</h3><div class="photo-plan-price">$10.99 <span>/ one time</span></div>
 <ul><li>GPS map for every temple</li><li>Use as many times as you like</li><li>Support Khmer heritage documentation</li></ul>
-<button class="photo-pay-btn" onclick="alPay('maps')">Unlock all maps — $10.99</button></div>
+<button class="photo-pay-btn" onclick="try{localStorage.setItem('al_maps_ret',location.pathname)}catch(e){}alPay('maps')">Unlock all maps — $10.99</button></div>
 <p class="photo-membership-note"><strong>Secure payment by Stripe.</strong> AngkorLens never sees or stores your card details. After payment, Samnang Loy will email you within 24 hours.</p><script>window.alPay=function(p){var L={single:'https://buy.stripe.com/cNi3cx1R6aQWfvjcyt1Jm00',monthly:'https://buy.stripe.com/cNiaEZ2Vaf7c6YNfKF1Jm01',yearly:'https://buy.stripe.com/dRmaEZ7bq8IO82RdCx1Jm02',maps:'https://buy.stripe.com/bJe28t67m2kq5UJbup1Jm03'};var u=L[p];if(!u)return;if(p==='single'){var i=document.getElementById('photoMembershipPreview'),s=(i&&i.getAttribute('src'))||'';var k=s.split('/').pop().split('?')[0].replace(/[.][a-zA-Z]+$/,'').replace(/-t$/,'').replace(/[^A-Za-z0-9_-]/g,'_').slice(0,190);if(k)u+='?client_reference_id='+encodeURIComponent(k);}window.location.href=u;};</script></div></div>
 <script>(function(){var K='al_maps_v1',U='al_maps_unlocked',F=5,m=document.getElementById('mapPayModal'),b=document.querySelector('.mapbtn'),L=document.getElementById('mapLeft');
 function get(){try{var a=JSON.parse(localStorage.getItem(K)||'[]');return Array.isArray(a)?a:[]}catch(e){return []}}
@@ -101,7 +101,7 @@ function un(){try{return localStorage.getItem(U)==='1'}catch(e){return false}}
 window.closeMapPay=function(){m.classList.add('hidden');document.body.style.overflow='';};
 function openPay(){m.classList.remove('hidden');document.body.style.overflow='hidden';}
 if(!b)return;var s=b.getAttribute('data-slug');
-function upd(){var a=get();if(un()||a.indexOf(s)>=0){L.textContent='';return}var r=Math.max(0,F-a.length);L.textContent=r>0?(r+' of '+F+' free temple maps left · នៅសល់ផែនទីឥតគិតថ្លៃ '+r+'/'+F):'Your 5 free temple maps are used · ផែនទីឥតគិតថ្លៃ ៥ អស់ហើយ';}
+function upd(){var a=get();if(un()||a.indexOf(s)>=0){L.textContent=(un()&&location.hash==='#maps-unlocked')?'✅ All temple maps unlocked — thank you! · ផែនទីទាំងអស់បានបើកហើយ សូមអរគុណ!':'';return}var r=Math.max(0,F-a.length);L.textContent=r>0?(r+' of '+F+' free temple maps left · នៅសល់ផែនទីឥតគិតថ្លៃ '+r+'/'+F):'Your 5 free temple maps are used · ផែនទីឥតគិតថ្លៃ ៥ អស់ហើយ';}
 b.addEventListener('click',function(e){var a=get();if(un()||a.indexOf(s)>=0)return;if(a.length<F){a.push(s);save(a);setTimeout(upd,300);return}e.preventDefault();openPay();});
 m.addEventListener('click',function(e){if(e.target===m)closeMapPay();});document.addEventListener('keydown',function(e){if(e.key==='Escape')closeMapPay();});upd();})();</script>"""
 
