@@ -44,17 +44,17 @@ document.getElementById('alCkOk').onclick=function(){set('accepted')};document.g
 <div class="photo-membership-top"><div><span class="photo-membership-badge">🗺️ Temple Maps</span><h2 id="mapPayTitle">Unlock all temple maps</h2>
 <p class="photo-membership-subtitle">You have used your 5 free temple maps. Unlock the GPS map for every AngkorLens temple with one payment.<br>អ្នកបានប្រើផែនទីឥតគិតថ្លៃគ្រប់ ៥ ប្រាសាទហើយ។ បង់ម្តង ដើម្បីប្រើផែនទីប្រាសាទទាំងអស់។</p></div>
 <button class="photo-membership-close" onclick="closeMapPay()" aria-label="Close">&times;</button></div>
-<div id="mapComingSoon" style="display:none;margin:16px 0;padding:16px 18px;border-radius:14px;background:#fff7e6;border:1px solid #e2c98f;color:#5a4316;font-size:15px;line-height:1.5"><strong>Coming soon ✨</strong><br>Online payment will open soon. Thank you for supporting AngkorLens and Khmer heritage!<br>ការបង់ប្រាក់តាមអនឡាញ នឹងបើកឆាប់ៗនេះ។</div>
+
 <div class="photo-plan yearly" style="margin-top:18px"><h3>All Temple Maps</h3><div class="photo-plan-price">$10.99 <span>/ one time</span></div>
 <ul><li>GPS map for every temple</li><li>Use as many times as you like</li><li>Support Khmer heritage documentation</li></ul>
-<button class="photo-pay-btn" onclick="document.getElementById('mapComingSoon').style.display='block'">Unlock all maps — $10.99</button></div>
-<p class="photo-membership-note"><strong>Payment setup:</strong> Stripe Checkout will be connected in the next step. This page does not collect or store card or bank information.</p></div></div>
+<button class="photo-pay-btn" onclick="alPay('maps')">Unlock all maps — $10.99</button></div>
+<p class="photo-membership-note"><strong>Secure payment by Stripe.</strong> AngkorLens never sees or stores your card details. After payment, Samnang Loy will email you within 24 hours.</p><script>window.alPay=function(p){var L={single:'https://buy.stripe.com/cNi3cx1R6aQWfvjcyt1Jm00',monthly:'https://buy.stripe.com/cNiaEZ2Vaf7c6YNfKF1Jm01',yearly:'https://buy.stripe.com/dRmaEZ7bq8IO82RdCx1Jm02',maps:'https://buy.stripe.com/bJe28t67m2kq5UJbup1Jm03'};var u=L[p];if(!u)return;if(p==='single'){var i=document.getElementById('photoMembershipPreview'),s=(i&&i.getAttribute('src'))||'';var k=s.split('/').pop().split('?')[0].replace(/[.][a-zA-Z]+$/,'').replace(/-t$/,'').replace(/[^A-Za-z0-9_-]/g,'_').slice(0,190);if(k)u+='?client_reference_id='+encodeURIComponent(k);}window.location.href=u;};</script></div></div>
 <script>(function(){var K='al_maps_v1',U='al_maps_unlocked',F=5,m=document.getElementById('mapPayModal'),b=document.querySelector('.mapbtn'),L=document.getElementById('mapLeft');
 function get(){try{var a=JSON.parse(localStorage.getItem(K)||'[]');return Array.isArray(a)?a:[]}catch(e){return []}}
 function save(a){try{localStorage.setItem(K,JSON.stringify(a))}catch(e){}}
 function un(){try{return localStorage.getItem(U)==='1'}catch(e){return false}}
 window.closeMapPay=function(){m.classList.add('hidden');document.body.style.overflow='';};
-function openPay(){document.getElementById('mapComingSoon').style.display='none';m.classList.remove('hidden');document.body.style.overflow='hidden';}
+function openPay(){m.classList.remove('hidden');document.body.style.overflow='hidden';}
 if(!b)return;var s=b.getAttribute('data-slug');
 function upd(){var a=get();if(un()||a.indexOf(s)>=0){L.textContent='';return}var r=Math.max(0,F-a.length);L.textContent=r>0?(r+' of '+F+' free temple maps left · នៅសល់ផែនទីឥតគិតថ្លៃ '+r+'/'+F):'Your 5 free temple maps are used · ផែនទីឥតគិតថ្លៃ ៥ អស់ហើយ';}
 b.addEventListener('click',function(e){var a=get();if(un()||a.indexOf(s)>=0)return;if(a.length<F){a.push(s);save(a);setTimeout(upd,300);return}e.preventDefault();openPay();});
@@ -73,28 +73,28 @@ m.addEventListener('click',function(e){if(e.target===m)closeMapPay();});document
                 <img id="photoMembershipPreview" src="" alt="Membership photo preview" loading="lazy" decoding="async">
                 <div class="photo-membership-preview-lock"><div class="photo-membership-lock-circle">🔒</div></div>
             </div>
-            <div id="photoComingSoon" style="display:none;margin:0 0 16px;padding:16px 18px;border-radius:14px;background:#fff7e6;border:1px solid #e2c98f;color:#5a4316;font-size:15px;line-height:1.5"><strong>Coming soon ✨</strong><br>Online payment for original photos will open soon. Thank you for supporting AngkorLens and Khmer heritage!</div>
+            
             <div class="photo-plan-grid">
 <div class="photo-plan">
                     <h3>Buy One Picture</h3>
                     <div class="photo-plan-price">$4.99 <span>/ picture</span></div>
                     <ul><li>One original-resolution photograph</li><li>Purchase this picture only</li></ul>
-                    <button class="photo-pay-btn" onclick="startMembershipCheckout('single')">Buy This Picture — $4.99</button>
+                    <button class="photo-pay-btn" onclick="alPay('single')">Buy This Picture — $4.99</button>
                 </div>
 <div class="photo-plan">
                     <h3>Monthly Membership</h3>
-                    <div class="photo-plan-price">$14.99 <span>/ month</span></div>
+                    <div class="photo-plan-price">$50.00 <span>/ month</span></div>
                     <ul><li>Unlimited photo access</li><li>Original-resolution photographs</li><li>Support Khmer heritage documentation</li></ul>
-                    <button class="photo-pay-btn" onclick="startMembershipCheckout('monthly')">Continue — $14.99/month</button>
+                    <button class="photo-pay-btn" onclick="alPay('monthly')">Continue — $50.00/month</button>
                 </div>
 <div class="photo-plan yearly">
                     <h3>Yearly Membership</h3>
-                    <div class="photo-plan-price">$100.00 <span>/ year</span></div>
+                    <div class="photo-plan-price">$150.00 <span>/ year</span></div>
                     <ul><li>Unlimited photo access</li><li>Original-resolution photographs</li><li>Support Khmer heritage documentation</li></ul>
-                    <button class="photo-pay-btn" onclick="startMembershipCheckout('yearly')">Continue — $100.00/year</button>
+                    <button class="photo-pay-btn" onclick="alPay('yearly')">Continue — $150.00/year</button>
                 </div>
         </div>
-            <p class="photo-membership-note"><strong>Payment setup:</strong> Stripe Checkout will be connected in the next step. This page does not collect or store card or bank information.</p>
+            <p class="photo-membership-note"><strong>Secure payment by Stripe.</strong> AngkorLens never sees or stores your card details. After payment, Samnang Loy will email you within 24 hours.</p><script>window.alPay=function(p){var L={single:'https://buy.stripe.com/cNi3cx1R6aQWfvjcyt1Jm00',monthly:'https://buy.stripe.com/cNiaEZ2Vaf7c6YNfKF1Jm01',yearly:'https://buy.stripe.com/dRmaEZ7bq8IO82RdCx1Jm02',maps:'https://buy.stripe.com/bJe28t67m2kq5UJbup1Jm03'};var u=L[p];if(!u)return;if(p==='single'){var i=document.getElementById('photoMembershipPreview'),s=(i&&i.getAttribute('src'))||'';var k=s.split('/').pop().split('?')[0].replace(/[.][a-zA-Z]+$/,'').replace(/-t$/,'').replace(/[^A-Za-z0-9_-]/g,'_').slice(0,190);if(k)u+='?client_reference_id='+encodeURIComponent(k);}window.location.href=u;};</script>
         </div>
 <script>
 (function(){var m=document.getElementById('photoMembershipModal');

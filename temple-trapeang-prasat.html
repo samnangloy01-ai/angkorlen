@@ -122,28 +122,28 @@ The remaining architectural features are important cultural heritage that should
                 <img id="photoMembershipPreview" src="" alt="Membership photo preview" loading="lazy" decoding="async">
                 <div class="photo-membership-preview-lock"><div class="photo-membership-lock-circle">🔒</div></div>
             </div>
-            <div id="photoComingSoon" style="display:none;margin:0 0 16px;padding:16px 18px;border-radius:14px;background:#fff7e6;border:1px solid #e2c98f;color:#5a4316;font-size:15px;line-height:1.5"><strong>Coming soon ✨</strong><br>Online payment for original photos will open soon. Thank you for supporting AngkorLens and Khmer heritage!</div>
+            
             <div class="photo-plan-grid">
 <div class="photo-plan">
                     <h3>Buy One Picture</h3>
                     <div class="photo-plan-price">$4.99 <span>/ picture</span></div>
                     <ul><li>One original-resolution photograph</li><li>Purchase this picture only</li></ul>
-                    <button class="photo-pay-btn" onclick="startMembershipCheckout('single')">Buy This Picture — $4.99</button>
+                    <button class="photo-pay-btn" onclick="alPay('single')">Buy This Picture — $4.99</button>
                 </div>
 <div class="photo-plan">
                     <h3>Monthly Membership</h3>
-                    <div class="photo-plan-price">$14.99 <span>/ month</span></div>
+                    <div class="photo-plan-price">$50.00 <span>/ month</span></div>
                     <ul><li>Unlimited photo access</li><li>Original-resolution photographs</li><li>Support Khmer heritage documentation</li></ul>
-                    <button class="photo-pay-btn" onclick="startMembershipCheckout('monthly')">Continue — $14.99/month</button>
+                    <button class="photo-pay-btn" onclick="alPay('monthly')">Continue — $50.00/month</button>
                 </div>
 <div class="photo-plan yearly">
                     <h3>Yearly Membership</h3>
-                    <div class="photo-plan-price">$100.00 <span>/ year</span></div>
+                    <div class="photo-plan-price">$150.00 <span>/ year</span></div>
                     <ul><li>Unlimited photo access</li><li>Original-resolution photographs</li><li>Support Khmer heritage documentation</li></ul>
-                    <button class="photo-pay-btn" onclick="startMembershipCheckout('yearly')">Continue — $100.00/year</button>
+                    <button class="photo-pay-btn" onclick="alPay('yearly')">Continue — $150.00/year</button>
                 </div>
         </div>
-            <p class="photo-membership-note"><strong>Payment setup:</strong> Stripe Checkout will be connected in the next step. This page does not collect or store card or bank information.</p>
+            <p class="photo-membership-note"><strong>Secure payment by Stripe.</strong> AngkorLens never sees or stores your card details. After payment, Samnang Loy will email you within 24 hours.</p><script>window.alPay=function(p){var L={single:'https://buy.stripe.com/cNi3cx1R6aQWfvjcyt1Jm00',monthly:'https://buy.stripe.com/cNiaEZ2Vaf7c6YNfKF1Jm01',yearly:'https://buy.stripe.com/dRmaEZ7bq8IO82RdCx1Jm02',maps:'https://buy.stripe.com/bJe28t67m2kq5UJbup1Jm03'};var u=L[p];if(!u)return;if(p==='single'){var i=document.getElementById('photoMembershipPreview'),s=(i&&i.getAttribute('src'))||'';var k=s.split('/').pop().split('?')[0].replace(/[.][a-zA-Z]+$/,'').replace(/-t$/,'').replace(/[^A-Za-z0-9_-]/g,'_').slice(0,190);if(k)u+='?client_reference_id='+encodeURIComponent(k);}window.location.href=u;};</script>
         </div>
 <script>
 (function(){var m=document.getElementById('photoMembershipModal');
