@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Thank you | AngkorLens</title>
+<style>body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;background:#faf6ef;color:#2b2118;display:flex;min-height:100vh;align-items:center;justify-content:center;padding:20px;box-sizing:border-box}.c{max-width:560px;width:100%;background:#fff;border:1px solid #e8dcc6;border-radius:22px;padding:30px 26px;text-align:center;box-shadow:0 12px 40px rgba(0,0,0,.08)}h1{font-size:24px;margin:8px 0 12px}p{line-height:1.6;margin:0 0 14px}.b{display:inline-block;margin:6px 4px;padding:11px 22px;border-radius:999px;background:#047857;color:#fff;text-decoration:none;font-weight:700}.b2{background:#8A5A2B}img.pv{max-width:100%;max-height:340px;border-radius:14px;margin:6px 0 14px}.s{font-size:14px;color:#7a6a55}</style>
+</head>
+<body>
+<div class="c">
+<div style="font-size:42px">🙏</div>
+<h1 id="h">Thank you for your purchase!</h1>
+<div id="box"></div>
+<p>Thank you for supporting AngkorLens and Khmer heritage!<br>សូមអរគុណដែលបានគាំទ្រ AngkorLens និងបេតិកភណ្ឌខ្មែរ!</p>
+<p class="s">Questions or problems: WhatsApp +85593496561 or Telegram @samnang676. Please keep your Stripe receipt email.</p>
+<a class="b b2" id="back" href="/temples.html">Back to the temples · ត្រឡប់ទៅប្រាសាទ</a>
+</div>
+<script>(function(){
+function g(n){try{return localStorage.getItem(n)}catch(e){return null}}
+function st(n,v){try{localStorage.setItem(n,v)}catch(e){}}
+var q=new URLSearchParams(location.search),t=q.get("t")||"",box=document.getElementById("box"),h=document.getElementById("h");
+var r=g("al_ret")||"";if(/^[/][A-Za-z0-9._-]*$/.test(r)&&r!=="/thank-you.html")document.getElementById("back").href=r;
+function el(tag,txt,cls){var e=document.createElement(tag);if(txt)e.textContent=txt;if(cls)e.className=cls;return e}
+if(t==="photo"){
+  var k=g("al_buy")||"";
+  if(/^[A-Za-z0-9 ._()-]+[.](jpe?g|png)$/i.test(k)){
+    try{var a=JSON.parse(g("al_bought")||"[]");if(a.indexOf(k)<0){a.push(k);st("al_bought",JSON.stringify(a))}}catch(e){st("al_bought",JSON.stringify([k]))}
+    h.textContent="Your photo is ready · រូបរបស់អ្នករួចរាល់";
+    var u="/"+encodeURIComponent(k);
+    var im=el("img",null,"pv");im.alt="Your photo";im.src="https://wsrv.nl/?url="+encodeURIComponent("https://www.angkorlens.com"+u)+"&w=900&q=80&output=jpg";im.onerror=function(){im.style.display="none"};
+    box.appendChild(im);
+    var d=el("a","Download photo · ទាញយករូប","b");d.href=u;d.setAttribute("download","AngkorLens-"+k);box.appendChild(d);
+    box.appendChild(el("p","If the download does not start, tap the button. You can also download it again later from the same photo on this device.","s"));
+    setTimeout(function(){d.click()},800);
+  }else{
+    box.appendChild(el("p","We could not find which photo you bought on this device. Please message Samnang Loy on WhatsApp or Telegram with your receipt, and he will send your photo."));
+  }
+}else if(t==="m"||t==="y"){
+  st("al_member_until",String(Date.now()+3650*864e5));
+  h.textContent="Welcome, member! · សូមស្វាគមន៍ សមាជិក!";
+  box.appendChild(el("p","Your membership is now active on this device. Tap any photo on AngkorLens and you will see a Download button."));
+  box.appendChild(el("p","សមាជិកភាពរបស់អ្នកដំណើរការលើឧបករណ៍នេះ។ ចុចលើរូបណាមួយ នឹងឃើញប៊ូតុង ទាញយក។"));
+}
+})();</script>
+</body>
+</html>
