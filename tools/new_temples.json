@@ -3458,5 +3458,27 @@
       "lon": 104.135043,
       "dms": "13°15'19.9\"N 104°08'06.2\"E"
     }
+  },
+  {
+    "slug": "wat-hemvorn-temple-foundation",
+    "name": "Wat Hemvorn Temple Foundation",
+    "km": "គ្រឹះប្រាសាទ វត្តហេមវ័ន",
+    "sub": "Ancient Temple Remains at a Pagoda · Varin, Siem Reap",
+    "h": "<strong>Wat Hemvorn Temple Foundation (គ្រឹះប្រាសាទ វត្តហេមវ័ន)</strong><br><br>At Wat Hemvorn, a Buddhist pagoda in Srae Nouy village, Srae Nouy commune, Varin district, Siem Reap province, the remains of an ancient temple are kept under a shelter. Two large sandstone pedestals with square holes for statues stand on a big sandstone base, with incense and offerings placed in front of them.<br><br>We have not yet found a published history for these remains; it will be added here when reliable information is available.<hr style=\"border:none;border-top:1px solid #ddd;margin:18px 0;\"><strong>គ្រឹះប្រាសាទ វត្តហេមវ័ន (Wat Hemvorn Temple Foundation)</strong><br><br>នៅវត្តហេមវ័ន ដែលជាវត្តព្រះពុទ្ធសាសនាមួយ នៅភូមិស្រែណូយ ឃុំស្រែណូយ ស្រុកវ៉ារិន ខេត្តសៀមរាប គេរក្សាទុកបំណែកនៃប្រាសាទបុរាណនៅក្រោមរោងមួយ។ មានជើងទម្ររូបថ្មភក់ធំពីរ ដែលមានរន្ធការ៉េសម្រាប់ដាក់រូប ដាក់លើគ្រឹះថ្មភក់ធំមួយ ហើយមានធូប និងគ្រឿងសក្ការៈនៅខាងមុខ។<br><br>យើងមិនទាន់រកឃើញប្រវត្តិដែលបានបោះពុម្ពសម្រាប់បំណែកទាំងនេះនៅឡើយទេ ហើយនឹងបន្ថែមនៅទីនេះ នៅពេលមានព័ត៌មានដែលអាចទុកចិត្តបាន។",
+    "i": [
+      "sf-hemvorn-1.jpg",
+      "sf-hemvorn-2.jpg",
+      "sf-hemvorn-3.jpg",
+      "sf-hemvorn-4.jpg",
+      "sf-hemvorn-5.jpg",
+      "sf-hemvorn-6.jpg",
+      "sf-hemvorn-7.jpg",
+      "sf-hemvorn-8.jpg"
+    ],
+    "gps": {
+      "lat": 13.7963676,
+      "lon": 104.0305094,
+      "dms": "13°47'46.9\"N 104°01'49.8\"E"
+    }
   }
 ]
