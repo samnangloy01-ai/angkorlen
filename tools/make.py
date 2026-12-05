@@ -44,7 +44,7 @@ for e in NEW:
 for k,c in COVER.items():
     if k in pages: pages[k]['i']=[c]+[i for i in pages[k]['i'] if i!=c]
 # Merge duplicate pages: old slug -> kept slug. Old URL becomes a small redirect page.
-MERGE={'preah-khan-kampong-svay':'preah-khan-kampong-svay-temple','ta-tout-temple':'ta-tuot-temple'}
+MERGE={'preah-khan-kampong-svay':'preah-khan-kampong-svay-temple','ta-tout-temple':'ta-tuot-temple','phnom-tompon-temple':'prasat-phnom-tompon'}
 MERGE_IMGS={'preah-khan-kampong-svay-temple':['IMG_0018.JPG','01012482.JPG','IMG_0038.JPG','IMG_0045.JPG','IMG_0032.JPG','IMG_64248.jpg',
  'IMG_42487.jpg','IMG_642482.jpg','IMG_42489.jpg','IMG_42481.jpg','IMG_42482.jpg','IMG_42483.jpg','IMG_42484.jpg','sf-pkks-z1.jpg',
  'IMG_42486.jpg','IMG_14248.jpg','IMG_642481.jpg','sf-pkks-z2.jpg','IMG_44248.jpg','IMG_54248.jpg']}
