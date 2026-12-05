@@ -267,3 +267,20 @@ if '<!--ALPOPMAP-->' in s:
 else:
     s=s.replace('</body>',PJS+'\n</body>',1)
 open(f,'w').write(s); print('popup maps:',len(PM),'photos ->',len(set(v[0] for v in PM.values())),'temples, +',len(PT),'popup-only')
+
+# Bottom ad banner + corner photo box on the other main pages (temple, SF, Reno and group pages get it from their generators)
+_PROMO=open(R+'tools/promo.html',encoding='utf-8').read().rstrip('\n')
+import glob as _glob
+for _f in ['index.html','temples.html','san-francisco.html','reno-lake-tahoe.html']+sorted(_glob.glob(R+'collection-*.html')):
+    _p=_f if _f.startswith(R) else R+_f
+    if not os.path.exists(_p): continue
+    _s=open(_p,encoding='utf-8').read()
+    if '<!--alPromo-->' in _s:
+        _a=_s.index('<!--alPromo-->'); _b=_s.index('</script>',_s.index('<script>(function(){function alInit',_a))+9
+        _s=_s[:_a]+_PROMO+_s[_b:]
+    else:
+        _i=_s.rfind('</body>')
+        if _i<0: continue
+        _s=_s[:_i]+_PROMO+'\n'+_s[_i:]
+    open(_p,'w',encoding='utf-8').write(_s)
+print('promo on main pages: done')
