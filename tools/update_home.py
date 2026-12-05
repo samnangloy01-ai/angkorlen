@@ -192,6 +192,38 @@ for p in sorted(glob.glob(R+'temple-*.html')):
     v=[slug,html.unescape(dm.group(1).strip()),m.group(1),m.group(2)]
     for f_ in re.findall(r'url=https%3A%2F%2Fwww\.angkorlens\.com%2F([^&"]+)&',t):
         PM.setdefault(_nk(f_),v)
+# names -> map (for popups whose photos differ from the guide page): English names always, Khmer name only if unique
+SLUGV={}
+for v in PM.values(): SLUGV[v[0]]=v
+for p in sorted(glob.glob(R+'temple-*.html')):
+    t=open(p).read(); sl=p.split('/temple-')[1][:-5]
+    if sl in SLUGV or 'class="mapbtn"' not in t: continue
+    m=re.search(r'class="mapbtn" data-slug="[^"]*" href="https://www\.google\.com/maps\?q=([-0-9.]+),([-0-9.]+)"',t); dm=re.search(r'GPS · ទីតាំង:</strong> (.*?)(?:<span|</span>)',t)
+    if m and dm: SLUGV[sl]=[sl,html.unescape(dm.group(1).strip()),m.group(1),m.group(2)]
+def _en(s_):
+    s_=s_.strip(); parts=[x.strip() for x in re.split(r'\s+[-–—]\s+',s_)]
+    n_=parts[1] if len(parts)>1 and re.search(r'(Century|Period|Possibly|Late|Early|\d)',parts[0]) else parts[0]
+    return n_.split(' / ')[0].strip()
+def _sl(n_): n_=re.sub(r'\(.*?\)','',n_).replace('’','').replace("'",''); return re.sub(r'[^a-z0-9]+','-',n_.lower()).strip('-')
+def _nn(x): return re.sub(r'\s+',' ',re.sub(r'[\u200b\u200c\u200d]|[.…]+$','',str(x))).strip().lower()
+MERGE_=eval(re.search(r'^MERGE=(\{.*?\})$',open(T+'make.py').read(),re.M).group(1))
+OLD=json.load(open(T+'temples.json')); KMC={}
+for x in OLD: KMC[_nn(x['t'])]=KMC.get(_nn(x['t']),0)+1
+for e in d: KMC[_nn(e['km'])]=KMC.get(_nn(e['km']),0)+1
+PN={}
+for x in OLD:
+    v=SLUGV.get(_sl(_en(x['s'])))
+    if not v: v=SLUGV.get(MERGE_.get(_sl(_en(x['s'])),''))
+    if not v: continue
+    for k_ in (x['s'],_en(x['s'])): PN.setdefault(_nn(k_),v)
+    if KMC.get(_nn(x['t']))==1: PN.setdefault(_nn(x['t']),v)
+for old_,new_ in {'Phnom Tompon Temple':'prasat-phnom-tompon','Ta Tout Temple (Preah Pithu X) - Angkor Thom':'ta-tuot-temple','Ta Tout Temple':'ta-tuot-temple','Prasat Leak Neang — North of Phnom Bok':'prasat-leak-neang-north-of-phnom-bok'}.items():
+    if new_ in SLUGV: PN[_nn(old_)]=SLUGV[new_]
+for e in d:
+    v=SLUGV.get(e['slug'])
+    if not v: continue
+    PN.setdefault(_nn(e['name']),v)
+    if KMC.get(_nn(e['km']))==1: PN.setdefault(_nn(e['km']),v)
 # popups on the homepage that have no guide page of their own (keyed by popup title)
 PT={'ប្រាសាទភ្នំបន្ទាយ ខ្វាវ សៀមរាប':['popup-phnom-banteay-khvav','13°24\'48.8"N 104°33\'18.8"E','13.4135509','104.5552218'],
     'ប្រាសាទប្រាំ (ខ្វាវ)':['popup-prasat-pram-khvav','13°24\'54.4"N 104°28\'27.7"E','13.4151201','104.4743476'],
@@ -208,7 +240,7 @@ PJS=('<!--ALPOPMAP--><div id="mapPayModal" class="photo-membership-overlay hidde
  '<ul><li>GPS map for every temple</li><li>Use as many times as you like</li><li>Support Khmer heritage documentation</li></ul>'
  '<button class="photo-pay-btn" onclick="try{localStorage.setItem(\'al_maps_ret\',location.pathname)}catch(e){}alPay(\'maps\')">Unlock all maps — $10.99</button></div>'
  '<p class="photo-membership-note"><strong>Secure payment by Stripe.</strong> AngkorLens never sees or stores your card details. After payment, Samnang Loy will email you within 24 hours.</p></div></div>'
- '<script>window.AL_PM='+json.dumps(PM,ensure_ascii=False).replace('</','<\\/')+';window.AL_PT='+json.dumps(PT,ensure_ascii=False)+';'
+ '<script>window.AL_PM='+json.dumps(PM,ensure_ascii=False).replace('</','<\\/')+';window.AL_PT='+json.dumps(PT,ensure_ascii=False)+';window.AL_PN='+json.dumps(PN,ensure_ascii=False)+';'
  '(function(){var K="al_maps_v1",U="al_maps_unlocked",F=5,m=document.getElementById("mapPayModal");'
  'function get(){try{var a=JSON.parse(localStorage.getItem(K)||"[]");return Array.isArray(a)?a:[]}catch(e){return[]}}'
  'function save(a){try{localStorage.setItem(K,JSON.stringify(a))}catch(e){}}function un(){try{return localStorage.getItem(U)==="1"}catch(e){return false}}'
@@ -216,14 +248,14 @@ PJS=('<!--ALPOPMAP--><div id="mapPayModal" class="photo-membership-overlay hidde
  'm.addEventListener("click",function(e){if(e.target===m)closeMapPay()});'
  'function nk(x){x=String(x||"");try{x=decodeURIComponent(x)}catch(e){}try{x=decodeURIComponent(x)}catch(e){}return x.split("?")[0].split("/").pop().trim().replace(/[.](jpe?g|png)$/i,"").toLowerCase()}'
  'function esc(s){return String(s).replace(/[&<>"]/g,function(c){return{"&":"&amp;","<":"&lt;",">":"&gt;","\\"":"&quot;"}[c]})}'
- 'function find(title,imgs){title=String(title||"").replace(/[\\u200b\\u200c\\u200d]/g,"").trim();if(AL_PT[title])return AL_PT[title];var c={},best=null,n=0;(imgs||[]).forEach(function(i){var v=AL_PM[nk(i)];if(v){c[v[0]]=(c[v[0]]||0)+1;if(c[v[0]]>n){n=c[v[0]];best=v}}});return best}'
+ 'function find(title,imgs,sub){title=String(title||"").replace(/[\\u200b\\u200c\\u200d]/g,"").trim();if(AL_PT[title])return AL_PT[title];var c={},best=null,n=0;(imgs||[]).forEach(function(i){var v=AL_PM[nk(i)];if(v){c[v[0]]=(c[v[0]]||0)+1;if(c[v[0]]>n){n=c[v[0]];best=v}}});if(best)return best;var nn=function(x){return String(x||"").replace(/[\\u200b\\u200c\\u200d]/g,"").replace(/[.…]+$/,"").replace(/\\s+/g," ").trim().toLowerCase()};return AL_PN[nn(sub)]||AL_PN[nn(title)]||null}'
  'function box(v){var s=v[0],d=document.createElement("div");d.className="mapbox";d.style.cssText="margin:0 0 18px;padding:12px 16px;background:#fff;border:1px solid #E6DCCB;border-radius:14px;";'
  'd.innerHTML=\'<div style="display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px;"><span>📍 <strong>GPS · ទីតាំង:</strong> \'+esc(v[1])+\'</span>\'+'
  '\'<a class="mapbtn" href="https://www.google.com/maps?q=\'+v[2]+\',\'+v[3]+\'" target="_blank" rel="noopener" style="display:inline-block;padding:7px 14px;border-radius:999px;background:#8A5A2B;color:#fff;text-decoration:none;font-weight:700;font-size:14px;">Open in Google Maps · បើកផែនទី</a></div>\'+'
  '\'<div class="mapLeft" style="margin-top:6px;color:#7a6a55;font-size:12px"></div>\';var b=d.querySelector(".mapbtn"),L=d.querySelector(".mapLeft");'
  'function upd(){var a=get();if(un()||a.indexOf(s)>=0){L.textContent="";return}var r=Math.max(0,F-a.length);L.textContent=r>0?(r+" of "+F+" free temple maps left · នៅសល់ផែនទីឥតគិតថ្លៃ "+r+"/"+F):"Your 5 free temple maps are used · ផែនទីឥតគិតថ្លៃ ៥ អស់ហើយ"}'
  'b.addEventListener("click",function(e){var a=get();if(un()||a.indexOf(s)>=0)return;if(a.length<F){a.push(s);save(a);setTimeout(upd,300);return}e.preventDefault();openPay()});upd();return d}'
- 'function wrap(){var o=window.openModal;if(typeof o!=="function"||o.alM)return;var w=function(title,sub,imgs){var r=o.apply(this,arguments);try{var v=find(title,imgs);if(v){var g=document.getElementById("modalGallery"),h=g&&g.querySelector(".heritage-large-history");'
+ 'function wrap(){var o=window.openModal;if(typeof o!=="function"||o.alM)return;var w=function(title,sub,imgs){var r=o.apply(this,arguments);try{var v=find(title,imgs,sub);if(v){var g=document.getElementById("modalGallery"),h=g&&g.querySelector(".heritage-large-history");'
  'if(h)h.insertBefore(box(v),h.firstChild);else if(g)g.appendChild(box(v))}}catch(e){}return r};w.alM=1;window.openModal=w;try{openModal=w}catch(e){}}'
  'wrap();if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",wrap);window.addEventListener("load",wrap);})();</script><!--/ALPOPMAP-->')
 s=open(f).read()
