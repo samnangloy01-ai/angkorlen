@@ -232,7 +232,10 @@ PT={'ប្រាសាទភ្នំបន្ទាយ ខ្វាវ សៀ�
     'ប្រាសាទស្រឡៅ':['popup-sralao','13°29\'26.5"N 103°49\'27.0"E','13.4906999','103.824162'],
     'ប្រាសាទគោកពង្រ':['popup-kouk-pongro','13°29\'08.4"N 103°50\'25.1"E','13.4856725','103.8403008'],
     'ស្រះដំរី':['popup-srah-damrei','13°30\'20.6"N 104°07\'38.0"E','13.5057132','104.1272351']}
-PJS=('<!--ALPOPMAP--><div id="mapPayModal" class="photo-membership-overlay hidden" role="dialog" aria-modal="true" aria-labelledby="mapPayTitle"><div class="photo-membership-card">'
+OLDSL=sorted(set(v[0] for v in PN.values())|set())
+OLDSL=[sl for sl in {(_sl(_en(x['s']))) for x in OLD}|{MERGE_.get(_sl(_en(x['s'])),'') for x in OLD} if sl and os.path.exists(R+'temple-'+sl+'.html') and 'http-equiv="refresh"' not in open(R+'temple-'+sl+'.html').read()]
+ALCSS='<style id="al-hcss">.al-h{color:#2b2722;line-height:1.75;font-size:15.5px}.al-h .al-kt{font-family:"Noto Serif Khmer","Noto Sans Khmer",serif;font-size:24px;font-weight:700;line-height:1.5;color:#221f1c}.al-h .al-en{font-size:15px;color:#8a5a2b;font-weight:600;letter-spacing:.01em;margin:2px 0 16px}.al-h .al-facts{display:grid;grid-template-columns:1fr;gap:0;margin:0 0 22px;border:1px solid #eadfcd;border-radius:14px;background:#fffdf8;overflow:hidden}.al-h .al-facts>div{display:grid;grid-template-columns:150px minmax(0,1fr);gap:12px;padding:9px 14px;border-top:1px solid #f1e8da}.al-h .al-facts>div:first-child{border-top:0}.al-h dt{font-weight:600;font-size:13.5px;color:#5b4a36}.al-h dt span{font-weight:400;color:#9a8670}.al-h dd{margin:0;font-size:14.5px}.al-h .al-lang{display:flex;align-items:center;gap:12px;margin:26px 0 6px;font-size:12.5px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:#8a5a2b}.al-h .al-lang.al-km{text-transform:none;letter-spacing:0;font-size:15px}.al-h .al-lang::after{content:"";flex:1;height:1px;background:#eadfcd}.al-h h4{font-size:15px;font-weight:700;color:#221f1c;margin:16px 0 4px}.al-h p{margin:0 0 6px;text-align:left}.al-h .al-km{font-family:"Noto Sans Khmer",sans-serif;line-height:1.95}@media(max-width:600px){.al-h .al-facts>div{grid-template-columns:1fr;gap:2px}}</style>'
+PJS=('<!--ALPOPMAP-->'+ALCSS+'<div id="mapPayModal" class="photo-membership-overlay hidden" role="dialog" aria-modal="true" aria-labelledby="mapPayTitle"><div class="photo-membership-card">'
  '<div class="photo-membership-top"><div><span class="photo-membership-badge">🗺️ Temple Maps</span><h2 id="mapPayTitle">Unlock all temple maps</h2>'
  '<p class="photo-membership-subtitle">You have used your 5 free temple maps. Unlock the GPS map for every AngkorLens temple with one payment.<br>អ្នកបានប្រើផែនទីឥតគិតថ្លៃគ្រប់ ៥ ប្រាសាទហើយ។ បង់ម្តង ដើម្បីប្រើផែនទីប្រាសាទទាំងអស់។</p></div>'
  '<button class="photo-membership-close" onclick="closeMapPay()" aria-label="Close">&times;</button></div>'
@@ -240,7 +243,7 @@ PJS=('<!--ALPOPMAP--><div id="mapPayModal" class="photo-membership-overlay hidde
  '<ul><li>GPS map for every temple</li><li>Use as many times as you like</li><li>Support Khmer heritage documentation</li></ul>'
  '<button class="photo-pay-btn" onclick="try{localStorage.setItem(\'al_maps_ret\',location.pathname)}catch(e){}alPay(\'maps\')">Unlock all maps — $10.99</button></div>'
  '<p class="photo-membership-note"><strong>Secure payment by Stripe.</strong> AngkorLens never sees or stores your card details. After payment, Samnang Loy will email you within 24 hours.</p></div></div>'
- '<script>window.AL_PM='+json.dumps(PM,ensure_ascii=False).replace('</','<\\/')+';window.AL_PT='+json.dumps(PT,ensure_ascii=False)+';window.AL_PN='+json.dumps(PN,ensure_ascii=False)+';'
+ '<script>window.AL_PM='+json.dumps(PM,ensure_ascii=False).replace('</','<\\/')+';window.AL_PT='+json.dumps(PT,ensure_ascii=False)+';window.AL_PN='+json.dumps(PN,ensure_ascii=False)+';'+'window.AL_OLD='+json.dumps(OLDSL)+';'
  '(function(){var K="al_maps_v1",U="al_maps_unlocked",F=5,m=document.getElementById("mapPayModal");'
  'function get(){try{var a=JSON.parse(localStorage.getItem(K)||"[]");return Array.isArray(a)?a:[]}catch(e){return[]}}'
  'function save(a){try{localStorage.setItem(K,JSON.stringify(a))}catch(e){}}function un(){try{return localStorage.getItem(U)==="1"}catch(e){return false}}'
@@ -255,8 +258,9 @@ PJS=('<!--ALPOPMAP--><div id="mapPayModal" class="photo-membership-overlay hidde
  '\'<div class="mapLeft" style="margin-top:6px;color:#7a6a55;font-size:12px"></div>\';var b=d.querySelector(".mapbtn"),L=d.querySelector(".mapLeft");'
  'function upd(){var a=get();if(un()||a.indexOf(s)>=0){L.textContent="";return}var r=Math.max(0,F-a.length);L.textContent=r>0?(r+" of "+F+" free temple maps left · នៅសល់ផែនទីឥតគិតថ្លៃ "+r+"/"+F):"Your 5 free temple maps are used · ផែនទីឥតគិតថ្លៃ ៥ អស់ហើយ"}'
  'b.addEventListener("click",function(e){var a=get();if(un()||a.indexOf(s)>=0)return;if(a.length<F){a.push(s);save(a);setTimeout(upd,300);return}e.preventDefault();openPay()});upd();return d}'
+ 'var CACHE={};function fill(h,sl){var go=function(t){if(!t||!h.isConnected)return;var mb=h.querySelector(".mapbox");h.innerHTML="";if(mb)h.appendChild(mb);var d=document.createElement("div");d.innerHTML=t;h.appendChild(d)};if(CACHE[sl]!==undefined){go(CACHE[sl]);return}fetch("/temple-"+sl+".html").then(function(r){return r.ok?r.text():""}).then(function(x){var m=x.match(/<section class="story">([\\s\\S]*?)<\\/section>/);var t=(m&&m[1].indexOf("al-h")>=0)?m[1]:"";CACHE[sl]=t;go(t)}).catch(function(){})}'
  'function wrap(){var o=window.openModal;if(typeof o!=="function"||o.alM)return;var w=function(title,sub,imgs){var r=o.apply(this,arguments);try{var v=find(title,imgs,sub);if(v){var g=document.getElementById("modalGallery"),h=g&&g.querySelector(".heritage-large-history");'
- 'if(h)h.insertBefore(box(v),h.firstChild);else if(g)g.appendChild(box(v))}}catch(e){}return r};w.alM=1;window.openModal=w;try{openModal=w}catch(e){}}'
+ 'if(h)h.insertBefore(box(v),h.firstChild);else if(g)g.appendChild(box(v));if(h&&AL_OLD.indexOf(v[0])>=0)fill(h,v[0])}}catch(e){}return r};w.alM=1;window.openModal=w;try{openModal=w}catch(e){}}'
  'wrap();if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",wrap);window.addEventListener("load",wrap);})();</script><!--/ALPOPMAP-->')
 s=open(f).read()
 if '<!--ALPOPMAP-->' in s:
