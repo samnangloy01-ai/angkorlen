@@ -107,6 +107,7 @@ b.addEventListener('click',function(e){var a=get();if(un()||a.indexOf(s)>=0)retu
 m.addEventListener('click',function(e){if(e.target===m)closeMapPay();});document.addEventListener('keydown',function(e){if(e.key==='Escape')closeMapPay();});upd();})();</script>"""
 
 # Sharp hero (srcset for retina) + fast thumbnails (use the small -t.jpg file directly when it exists)
+PROMO=open(os.path.join(os.path.dirname(os.path.abspath(__file__)),'promo.html'),encoding='utf-8').read().rstrip('\n')
 import subprocess as _sp
 try: REPO=set(_sp.run(['git','-C',R,'ls-tree','-r','--name-only','HEAD'],capture_output=True,text=True).stdout.split())
 except Exception: REPO=set()
@@ -155,6 +156,7 @@ document.getElementById('alCkOk').onclick=function(){{set('accepted')}};document
 <figure class="ph hero-w"><img class="hero" draggable="false" fetchpriority="high" src="{heroq(x['i'][0],1400)}" srcset="{heroq(x['i'][0],900)} 900w, {heroq(x['i'][0],1400)} 1400w, {heroq(x['i'][0],2000)} 2000w" sizes="(max-width:960px) 100vw, 928px" alt="{html.escape(n)}, Cambodia"><span class="wm">© AngkorLens · Samnang Loy</span></figure>
 <p class="by">Photographs by Samnang Loy · AngkorLens</p>
 {mapbox(k,x['gps']) if x.get('gps') else ''}<section class="story">{x['h']}</section>
+{PROMO}
 <h2 style="font-family:Georgia,serif">More photos · រូបថតបន្ថែម</h2><p class="lockmsg">🔒 Tap any photo to see it full size or buy the original. · ចុចលើរូប ដើម្បីមើលទំហំធំ ឬទិញរូបដើម។</p><div class="grid">{thumbs}</div>
 <a class="cta" href="/">← Explore all of AngkorLens</a>
 <h2 style="font-family:Georgia,serif;margin-top:34px">More temples</h2><nav class="more">{more}</nav>

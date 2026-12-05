@@ -5,6 +5,7 @@
 # A temple joins a group with  "group": "<group slug>"  in tools/new_temples.json.
 import json, html, os, re
 from urllib.parse import quote
+PROMO=open(os.path.join(os.path.dirname(os.path.abspath(__file__)),'promo.html'),encoding='utf-8').read().rstrip('\n')
 T = os.path.dirname(os.path.abspath(__file__)) + '/'; R = os.path.dirname(T[:-1]) + '/'
 G = json.load(open(T + 'groups.json'))
 NEW = {e['slug']: e for e in json.load(open(T + 'new_temples.json'))}
@@ -67,6 +68,7 @@ for gs, g in G.items():
             f'<p class="by">Photographs by Samnang Loy · AngkorLens</p>\n'
             f'<h2 style="font-family:Georgia,serif">{len(mem)} temples · ប្រាសាទ {len(mem)}</h2><div class="glist">{cards}</div>\n'
             f'{svg}<section class="story">{g["h"]}</section>\n'
+            + PROMO + '\n'
             + (f'<h2 style="font-family:Georgia,serif">On site · នៅនឹងកន្លែង</h2><div class="grid"><figure class="ph"><img loading="lazy" decoding="async" draggable="false" src="{im(g["sign"], 480)}" alt="Information sign of the {esc(g["name"])}"><span class="wm">© AngkorLens</span></figure></div>\n' if g.get('sign') else '')
             + '<a class="cta" href="/">← Explore all of AngkorLens</a>\n</main>')
     base = re.sub(r'<main>.*?</main>', lambda _: main, base, count=1, flags=re.S)

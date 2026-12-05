@@ -69,6 +69,7 @@ for s_, sl, t, k, sub, ims, en, kh in RENO:
 <figure class="ph hero-w"><img class="hero" draggable="false" src="{img(ims[0],900)[0]}" alt="{html.escape(t)}, Reno, Nevada"><span class="wm">© AngkorLens · Samnang Loy</span></figure>
 <p class="by">Photographs by Samnang Loy · AngkorLens</p>
 <section class="story"><p>{html.escape(en)}</p><hr><div class="kmtxt"><p>{html.escape(kh)}</p></div></section>
+{PROMO}
 {grid}
 <a class="cta" href="/reno-lake-tahoe.html">← All Reno places</a>
 <h2 style="font-family:Georgia,serif;margin-top:34px">More in Reno</h2><nav class="more">{more}</nav>
