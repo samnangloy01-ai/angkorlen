@@ -60,6 +60,59 @@ document.getElementById('alCkOk').onclick=function(){set('accepted')};document.g
 <strong>រូបចម្លាក់ល្បីៗ៖</strong> រកឃើញចម្លាក់សំខាន់ៗជាច្រើននៅទីតាំងនេះ រួមមាន ហរិហរៈ ព្រះវិស្ណុ ព្រះវិស្ណុប្រាំបីដៃ ព្រះរាម ព្រះក្រឹស្ណលើកភ្នំគោវទ្ធនៈ ព្រះពលរាម និងព្រះពុទ្ធរូបសមាធិ ភាគច្រើនត្រូវបានថតកត់ត្រាដោយ EFEO ចាប់ពីឆ្នាំ១៩៣៥ដល់១៩៦០ ហើយបច្ចុប្បន្នភាគច្រើនស្ថិតនៅសារមន្ទីរជាតិភ្នំពេញ។ ក្រុមចម្លាក់ "តៃអាដភ្នំដា" (Triad of Phnom Da) ជាក្រុមចម្លាក់ថ្មឆិស (schist) បង្ហាញព្រះវិស្ណុជាមួយអវតារពីររូបគឺព្រះរាម និងព្រះពលរាម គឺជាចម្លាក់ល្បីល្បាញបំផុតមួយរបស់ទីតាំងនេះ។<br><br>
 
 <strong>ស្ថានភាពអភិរក្ស៖</strong> ជារួម ប្រាសាទនេះត្រូវបានពិពណ៌នាថារក្សាទុកបានល្អ ប៉ុន្តែទំព័រប្រភពមិនបានរៀបរាប់ពីប្រវត្តិការជួសជុលជាក់លាក់ទេ។ តំបន់អង្គរបុរី និងភ្នំដា ត្រូវបានដាក់ក្នុងបញ្ជីបណ្ដោះអាសន្នបេតិកភណ្ឌពិភពលោករបស់អង្គការយូណេស្កូ តាំងពីឆ្នាំ១៩៩២ និងបានបន្តសុពលភាពឡើងវិញក្នុងឆ្នាំ២០២០។</section>
+<!--alPromo--><div id="alPromo" class="alp" hidden></div>
+<style>
+.alp{margin:28px 0;border-radius:18px;padding:18px 20px;display:flex;align-items:center;gap:14px 18px;flex-wrap:wrap}
+.alp[hidden]{display:none}
+.alp-b{background:#221F1C;color:#F3EDE2}
+.alp-p{background:#F6F0E4;border:1px solid #E2D3B5;color:#3B2A17}
+.alp-m{background:#EAF1EC;border:1px solid #C6DACB;color:#1E3D2E}
+.alp .alp-x{flex:1 1 260px;min-width:0}
+.alp .alp-k{font-size:11px;letter-spacing:.15em;text-transform:uppercase;color:#C9A55A;margin:0 0 4px;font-weight:700}
+.alp .alp-t{font-family:Georgia,serif;font-size:20px;font-weight:600;margin:0 0 4px;line-height:1.25}
+.alp .alp-s{font-size:14px;margin:0;line-height:1.5}
+.alp-b .alp-s{color:#CFC6B6}.alp-p .alp-s{color:#6B5636}.alp-m .alp-s{color:#3F6652}
+.alp .alp-btn{display:inline-block;padding:10px 18px;border-radius:999px;font-weight:700;font-size:14px;text-decoration:none;white-space:nowrap;cursor:pointer;border:0;font-family:inherit}
+.alp-b .alp-btn{background:#C9A55A;color:#221F1C}.alp-p .alp-btn{background:#8A5A2B;color:#fff}.alp-m .alp-btn{background:#2F5D46;color:#fff}
+.alp .alp-cv{display:flex;gap:10px;overflow-x:auto;flex:1 1 100%;padding:4px 2px 8px}
+.alp .alp-cv a{flex:0 0 auto}
+.alp .alp-cv img{width:64px;height:96px;object-fit:cover;border-radius:2px 6px 6px 2px;display:block;box-shadow:0 6px 14px rgba(0,0,0,.45)}
+.alp .alp-ic{font-size:30px;line-height:1}
+</style>
+<script>(function(){
+var box=document.getElementById("alPromo");if(!box)return;
+function g(n){try{return localStorage.getItem(n)}catch(e){return null}}
+function go(sel){var el=document.querySelector(sel);if(el)el.scrollIntoView({behavior:"smooth",block:"center"})}
+var books=[
+["al-book-angkorlens-1.jpg","AngkorLens: Cambodia's Khmer Heritage, Book One","https://www.amazon.com/dp/B0HS2H4Z6Z"],
+["al-book-angkorlens-2.jpg","AngkorLens: Cambodia's Khmer Heritage, Book Two","https://www.amazon.com/s?k=AngkorLens+Cambodia%27s+Khmer+Heritage+Book+Two+Samnang+Loy"],
+["al-book-angkorlens-3.jpg","Hidden Temples of Cambodia","https://www.amazon.com/dp/B0HT27M9G4"],
+["al-book-europe-1.jpg","Rivers, Castles and Old Cities of Europe, Book One","https://www.amazon.com/dp/B0HQF9WH22"],
+["al-book-europe-2.jpg","Rivers, Castles and Old Cities of Europe, Book Two","https://www.amazon.com/dp/B0HRD9PK9Q"],
+["al-book-born-to-see.jpg","Born to See the World","https://www.amazon.com/s?k=Born+to+See+the+World+Samnang+Loy"],
+["al-book-unbroken-deck.jpg","The Unbroken Deck","https://www.amazon.com/s?k=The+Unbroken+Deck+Samnang+Loy"]];
+var temple=/^[/](temple|group)-/.test(location.pathname);
+var opts=["b"];
+var member=+(g("al_member_until")||0)>Date.now();
+if(!member&&document.querySelector(".grid .ph, .ph"))opts.push("p");
+if(g("al_maps_unlocked")!=="1"&&document.querySelector(".mapbtn"))opts.push("m");
+var pick=opts[Math.floor(Math.random()*opts.length)];
+var h="";
+if(pick==="b"){
+ h='<div class="alp-x"><p class="alp-k">AngkorLens books</p><p class="alp-t">Books by Samnang Loy</p><p class="alp-s">Khmer temple books and more, on Amazon · សៀវភៅប្រាសាទខ្មែរ និងសៀវភៅផ្សេងៗ នៅលើ Amazon</p></div><a class="alp-btn" href="/#books">See all books</a><div class="alp-cv">';
+ for(var i=0;i<books.length;i++){h+='<a href="'+books[i][2]+'" target="_blank" rel="noopener" title="'+books[i][1]+'"><img src="/'+books[i][0]+'" alt="'+books[i][1]+'" loading="lazy" decoding="async"></a>'}
+ h+="</div>";box.className="alp alp-b";
+}else if(pick==="p"){
+ h='<div class="alp-ic" aria-hidden="true">📷</div><div class="alp-x"><p class="alp-t">'+(temple?"Own a temple photo":"Own this photo")+'</p><p class="alp-s">Tap any photo to buy it · $4.99 each, or members $50/month · ចុចលើរូប ដើម្បីទិញ</p></div><button type="button" class="alp-btn" id="alPromoGo">See the photos</button>';
+ box.className="alp alp-p";
+}else{
+ h='<div class="alp-ic" aria-hidden="true">📍</div><div class="alp-x"><p class="alp-t">Find every temple with GPS</p><p class="alp-s">Your first 5 temple maps are free, then all maps $10.99 one time · ផែនទីប្រាសាទទាំងអស់</p></div><button type="button" class="alp-btn" id="alPromoGo">Open the map</button>';
+ box.className="alp alp-m";
+}
+box.innerHTML=h;box.hidden=false;
+var b=document.getElementById("alPromoGo");
+if(b)b.addEventListener("click",function(){go(pick==="p"?(document.querySelector(".grid")?".grid":".ph"):".mapbox")});
+})();</script>
 <h2 style="font-family:Georgia,serif">More photos · រូបថតបន្ថែម</h2><p class="lockmsg">🔒 Tap any photo to see it full size or buy the original. · ចុចលើរូប ដើម្បីមើលទំហំធំ ឬទិញរូបដើម។</p><div class="grid"><figure class="ph"><img loading="lazy" decoding="async" draggable="false" src="/sf-phnomda2-2-t.jpg" alt="Phnom Da Temple photo 2"><span class="wm">© AngkorLens</span></figure><figure class="ph"><img loading="lazy" decoding="async" draggable="false" src="/sf-phnomda2-3-t.jpg" alt="Phnom Da Temple photo 3"><span class="wm">© AngkorLens</span></figure><figure class="ph"><img loading="lazy" decoding="async" draggable="false" src="/sf-phnomda2-4-t.jpg" alt="Phnom Da Temple photo 4"><span class="wm">© AngkorLens</span></figure></div>
 <a class="cta" href="/">← Explore all of AngkorLens</a>
 <h2 style="font-family:Georgia,serif;margin-top:34px">More temples</h2><nav class="more"><a href="/temple-phnom-dei-temple.html">Phnom Dei Temple (Yasovarman I)</a><a href="/temple-phnom-roung-temple.html">Phnom Roung Temple</a><a href="/temple-phnom-sdok-temple.html">Phnom Sdok Temple</a><a href="/temple-phnom-veak-temple.html">Phnom Veak Temple</a><a href="/temple-phum-prasat-temple.html">Phum Prasat Temple</a><a href="/temple-po-damnak.html">Po Damnak</a></nav>
