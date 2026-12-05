@@ -110,7 +110,7 @@ var hasMap=g("al_maps_unlocked")!=="1"&&!!document.querySelector(".mapbtn");
 function go(w){var el=w==="map"?document.querySelector(".mapbox"):(document.querySelector(".grid")||document.querySelector(".ph"));if(el)el.scrollIntoView({behavior:"smooth",block:"center"})}
 var S=[];
 S.push(['a',B[0][2],"alp-b1",cv([0,1,2])+tx("AngkorLens","Khmer temples in three books, by Samnang Loy · សៀវភៅប្រាសាទខ្មែរ")+'<span class="alp-btn">Buy on Amazon</span>']);
-if(hasPh)S.push(['go','ph',"alp-b2",'<span class="alp-ic" aria-hidden="true">📷</span>'+tx(temple?"Own this temple photo":"Own this photo","$4.99 each · members $50/month · ចុចលើរូប ដើម្បីទិញ")+'<span class="alp-btn">Buy photo</span>']);
+if(hasPh)S.push(['go','ph',"alp-b2",'<span class="alp-ic" aria-hidden="true">📷</span>'+tx(temple?"Own this temple photo":"Own this photo","$4.99 each · members $15/month · ចុចលើរូប ដើម្បីទិញ")+'<span class="alp-btn">Buy photo</span>']);
 S.push(['a',"/#books","alp-b3",cv([3,4,5])+tx("More books","Europe in two books, and a memoir · សៀវភៅផ្សេងៗ")+'<span class="alp-btn">See books</span>']);
 if(hasMap)S.push(['go','map',"alp-b4",'<span class="alp-ic" aria-hidden="true">📍</span>'+tx("Every temple on GPS","5 maps free, then all maps $10.99 · ផែនទីប្រាសាទ")+'<span class="alp-btn">Unlock</span>']);
 S.push(['a',B[6][2],"alp-b5",cv([6])+tx("The Unbroken Deck","A Cambodian's ten months on the water · សៀវភៅថ្មី")+'<span class="alp-btn">Buy on Amazon</span>']);
@@ -186,9 +186,9 @@ m.addEventListener('click',function(e){if(e.target===m)closeMapPay();});document
                 </div>
 <div class="photo-plan">
                     <h3>Monthly Membership</h3>
-                    <div class="photo-plan-price">$50.00 <span>/ month</span></div>
+                    <div class="photo-plan-price">$15.00 <span>/ month</span></div>
                     <ul><li>Unlimited photo access</li><li>Original-resolution photographs</li><li>Support Khmer heritage documentation</li></ul>
-                    <button class="photo-pay-btn" onclick="alPay('monthly')">Continue — $50.00/month</button>
+                    <button class="photo-pay-btn" onclick="alPay('monthly')">Continue — $15.00/month</button>
                 </div>
 <div class="photo-plan yearly">
                     <h3>Yearly Membership</h3>
