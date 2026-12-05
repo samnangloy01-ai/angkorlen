@@ -37,7 +37,7 @@ for key,slug_ in (('bakong','bakong-temple'),('banteaysrei','banteay-srei')):
     facts=' · '.join(f'<strong>{html.escape(k)}:</strong> {html.escape(v)}' for k,v in e['f'])
     body=facts+'<br><br>'+'<br><br>'.join(html.escape(x) for x in e['d'])+'<br><br><strong>Look for:</strong> '+html.escape(e['l'])
     sub=next((v for k,v in e['f'] if k in('Where',)),'Cambodia')
-    pages[slug_]={'t':e['km'],'s':sub,'name':e['t'],'h':body,'i':[f"sf-{key}-{i}.jpg" for i in range(1,e['n']+1)]}
+    pages[slug_]={'t':e['km'],'s':sub,'name':e['t'],'h':body,'i':[f"sf-{key}-{i}.jpg" for i in range(1,e['n']+1)],'gps':e.get('gps')}
 NEW=json.load(open(S+'new_temples.json'))
 for e in NEW:
     pages[e['slug']]={'t':e['km'],'s':e['sub'],'name':e['name'],'h':e['h'],'i':e['i'],'gps':e.get('gps')}

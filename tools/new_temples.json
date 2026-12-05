@@ -251,9 +251,9 @@
       "sf-kandork-22.jpg"
     ],
     "gps": {
-      "lat": 13.44889,
-      "lon": 103.86139,
-      "dms": "13°26'56\"N 103°51'41\"E",
+      "lat": 13.4493576,
+      "lon": 103.8611434,
+      "dms": "13°26'57.7\"N 103°51'40.1\"E",
       "note": "Preah Pithu group"
     }
   },
@@ -2344,7 +2344,12 @@
       "sf-boengveng-7.jpg",
       "sf-boengveng-8.jpg",
       "sf-boengveng-9.jpg"
-    ]
+    ],
+    "gps": {
+      "lat": 13.810914,
+      "lon": 104.540445,
+      "dms": "13°48'39.3\"N 104°32'25.6\"E"
+    }
   },
   {
     "slug": "preah-phtu-temple",
