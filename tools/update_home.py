@@ -42,7 +42,10 @@ STYLE='''<style>
 .alrow-p svg{flex:0 0 auto}
 </style>
 '''
-books=[d[i:i+PER_BOOK] for i in range(0,len(d),PER_BOOK)]
+# Books 3 and 4 hold 50 temples each. Book 5 is the last book and has no limit (owner decided 2026-12-05):
+# every new temple from no. 101 on goes into Book 5.
+LAST_BOOK_START=2*PER_BOOK
+books=[d[i:i+PER_BOOK] for i in range(0,min(len(d),LAST_BOOK_START),PER_BOOK)]+([d[LAST_BOOK_START:]] if len(d)>LAST_BOOK_START else [])
 COLL=['collection-explore.html','collection-favorite.html']
 def collpage(k):  # newest book first: 0 = explore, 1 = favorite, 2+ = more
     j=len(books)-1-k
