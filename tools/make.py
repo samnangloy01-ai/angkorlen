@@ -47,7 +47,7 @@ for k,c in COVER.items():
 MERGE={'preah-khan-kampong-svay':'preah-khan-kampong-svay-temple','ta-tout-temple':'ta-tuot-temple','phnom-tompon-temple':'prasat-phnom-tompon'}
 MERGE_IMGS={'preah-khan-kampong-svay-temple':['IMG_0018.JPG','01012482.JPG','IMG_0038.JPG','IMG_0045.JPG','IMG_0032.JPG','IMG_64248.jpg',
  'IMG_42487.jpg','IMG_642482.jpg','IMG_42489.jpg','IMG_42481.jpg','IMG_42482.jpg','IMG_42483.jpg','IMG_42484.jpg','sf-pkks-z1.jpg',
- 'IMG_42486.jpg','IMG_14248.jpg','IMG_642481.jpg','sf-pkks-z2.jpg','IMG_44248.jpg','IMG_54248.jpg']}
+ 'IMG_42486.jpg','IMG_14248.jpg','IMG_642481.jpg','sf-pkks-z2.jpg','IMG_44248.jpg','IMG_54248.jpg','sf-pkks-1.jpg','sf-pkks-2.jpg','sf-pkks-3.jpg']}
 for old,new in MERGE.items():
     pages.pop(old,None)
     if new in pages and new in MERGE_IMGS: pages[new]['i']=MERGE_IMGS[new]
