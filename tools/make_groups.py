@@ -9,7 +9,7 @@ PROMO=open(os.path.join(os.path.dirname(os.path.abspath(__file__)),'promo.html')
 T = os.path.dirname(os.path.abspath(__file__)) + '/'; R = os.path.dirname(T[:-1]) + '/'
 G = json.load(open(T + 'groups.json'))
 NEW = {e['slug']: e for e in json.load(open(T + 'new_temples.json'))}
-def im(f, w): return 'https://wsrv.nl/?url=' + quote('https://angkorlens-photos.samnangloy01.workers.dev/' + f, safe='') + '&w=%d&q=75&output=jpg' % w
+def im(f, w): return 'https://wsrv.nl/?url=' + quote('https://photos.angkorlens.com/' + f, safe='') + '&w=%d&q=75&output=jpg' % w
 def esc(s): return html.escape(s)
 
 for gs, g in G.items():

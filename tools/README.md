@@ -14,7 +14,7 @@ Change ONLY what he asks. Don't invent facts. Mark anything uncertain. Cite sour
 
 
 ## Photos are served from Cloudflare R2 (since 2026-12-06)
-- Every page loads its images from `https://angkorlens-photos.samnangloy01.workers.dev/<file>` (bucket `angkorlens-photos`, Worker `angkorlens-photos`, owner's Cloudflare account). The generators (`make.py`, `make_groups.py`, `update_home.py`, `promo.html`) already write this address.
+- Every page loads its images from `https://photos.angkorlens.com/<file>` (bucket `angkorlens-photos`, Worker `angkorlens-photos`, also reachable at https://angkorlens-photos.samnangloy01.workers.dev, owner's Cloudflare account). The generators (`make.py`, `make_groups.py`, `update_home.py`, `promo.html`) already write this address.
 - Download links add `?dl=1`; the Worker then sends the file as `AngkorLens-<file>`.
 - New photos must be in R2 too. After they are on www.angkorlens.com, copy them from the workers.dev page with:
   `fetch('/_copy',{method:'POST',headers:{'x-key':'<key>','content-type':'application/json'},body:JSON.stringify([...file names])})`
