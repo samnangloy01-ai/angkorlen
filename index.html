@@ -32,7 +32,7 @@
   var t=e.target;if(!(t instanceof HTMLImageElement))return;
   var s=t.currentSrc||t.src||'';if(s.indexOf('wsrv.nl')<0||t.__alRaw)return;
   try{var o=new URL(s).searchParams.get('url');if(!o)return;
-   var path=new URL(o).pathname;t.__alRaw=true;d.set.call(t,location.origin+path);}catch(x){}
+   var path=new URL(o).pathname;t.__alRaw=true;d.set.call(t,'https://photos.angkorlens.com'+path);}catch(x){}
  },true);
 })();
 </script>
