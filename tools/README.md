@@ -12,6 +12,15 @@ Change ONLY what he asks. Don't invent facts. Mark anything uncertain. Cite sour
 - `angkorlens-book3-new-temples.md` is the Book 3 list: a table row and a notes section for each new temple.
 - 50 new temples = one book (owner decided 2026-12-01). New temples 1–50 are Book 3; 51–100 go in `angkorlens-book4-new-temples.md` (Book 4). Book 5 starts at new temple 101 and has no limit: every later temple also goes in Book 5 (owner decided 2026-12-05). `update_home.py` makes one homepage row per book, newest book on top.
 
+
+## Photos are served from Cloudflare R2 (since 2026-12-06)
+- Every page loads its images from `https://angkorlens-photos.samnangloy01.workers.dev/<file>` (bucket `angkorlens-photos`, Worker `angkorlens-photos`, owner's Cloudflare account). The generators (`make.py`, `make_groups.py`, `update_home.py`, `promo.html`) already write this address.
+- Download links add `?dl=1`; the Worker then sends the file as `AngkorLens-<file>`.
+- New photos must be in R2 too. After they are on www.angkorlens.com, copy them from the workers.dev page with:
+  `fetch('/_copy',{method:'POST',headers:{'x-key':'<key>','content-type':'application/json'},body:JSON.stringify([...file names])})`
+  (the key is in the Worker code). It answers each file's size; compare it with the local file.
+- The photos are still also in the GitHub repo. Do not delete them from GitHub unless the owner asks. `make.py` uses the -t.jpg thumbnail only if it is in the repo.
+
 ## Steps for each new temple
 1. Clone the repo: `git clone https://github.com/samnangloy01-ai/angkorlen`.
 2. Prepare the photos with Python PIL: apply `ImageOps.exif_transpose`, then save
