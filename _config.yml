@@ -1,0 +1,8 @@
+# Photos are served from Cloudflare R2 (https://photos.angkorlens.com).
+# They stay in this repository, but GitHub Pages does not publish them,
+# so the published site stays small and deploys quickly.
+exclude:
+  - "*.jpg"
+  - "*.JPG"
+  - "*.jpeg"
+  - "*.JPEG"
