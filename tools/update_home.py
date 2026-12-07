@@ -25,8 +25,8 @@ def collapse(lst):
             out.append({'gslug':g,'gn':len([x for x in d if x.get('group')==g]),'slug':g,'name':G['name'],'km':G['km'],'sub':G['sub'],'h':G['h'],'i':[G['cover']]})
         else: out.append(e)
     return out
-def im(f,w): return 'https://wsrv.nl/?url='+quote('https://photos.angkorlens.com/'+f,safe='')+'&w=%d&q=75&output=jpg'%w
-def imc(f,w,h): return 'https://wsrv.nl/?url='+quote('https://photos.angkorlens.com/'+f,safe='')+f'&w={w}&h={h}&fit=cover&a=centre&q=85&output=jpg'
+def im(f,w): return 'https://wsrv.nl/?url='+quote('https://angkorlens-photos.samnangloy01.workers.dev/'+f,safe='')+'&w=%d&q=75&output=jpg'%w
+def imc(f,w,h): return 'https://wsrv.nl/?url='+quote('https://angkorlens-photos.samnangloy01.workers.dev/'+f,safe='')+f'&w={w}&h={h}&fit=cover&a=centre&q=85&output=jpg'
 def srcset(f,r,ws): return ', '.join(f'{imc(f,w,round(w*r))} {w}w' for w in ws)
 # Sharp card photos: each card asks for a photo already cut to the card shape (square / 4:3),
 # in 3 sizes, so phones and Retina screens get enough pixels and nothing is stretched.
@@ -193,7 +193,7 @@ for p in sorted(glob.glob(R+'temple-*.html')):
     dm=re.search(r'GPS · ទីតាំង:</strong> (.*?)(?:<span|</span>)',t)
     if not m or not dm: continue
     v=[slug,html.unescape(dm.group(1).strip()),m.group(1),m.group(2)]
-    for f_ in re.findall(r'url=https%3A%2F%2F(?:www\.angkorlens\.com|photos\.angkorlens\.com)%2F([^&"]+)&',t):
+    for f_ in re.findall(r'url=https%3A%2F%2F(?:www\.angkorlens\.com|photos\.angkorlens\.com|angkorlens-photos\.samnangloy01\.workers\.dev)%2F([^&"]+)&',t):
         PM.setdefault(_nk(f_),v)
 # names -> map (for popups whose photos differ from the guide page): English names always, Khmer name only if unique
 SLUGV={}
