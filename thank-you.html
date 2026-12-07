@@ -27,10 +27,10 @@ if(t==="photo"){
   if(/^[A-Za-z0-9 ._()-]+[.](jpe?g|png)$/i.test(k)){
     try{var a=JSON.parse(g("al_bought")||"[]");if(a.indexOf(k)<0){a.push(k);st("al_bought",JSON.stringify(a))}}catch(e){st("al_bought",JSON.stringify([k]))}
     h.textContent="Your photo is ready · រូបរបស់អ្នករួចរាល់";
-    var u="/"+encodeURIComponent(k);
-    var im=el("img",null,"pv");im.alt="Your photo";im.src="https://wsrv.nl/?url="+encodeURIComponent("https://www.angkorlens.com"+u)+"&w=900&q=80&output=jpg";im.onerror=function(){im.style.display="none"};
+    var u="https://angkorlens-photos.samnangloy01.workers.dev/"+encodeURIComponent(k);
+    var im=el("img",null,"pv");im.alt="Your photo";im.src="https://wsrv.nl/?url="+encodeURIComponent(u)+"&w=900&q=80&output=jpg";im.onerror=function(){im.style.display="none"};
     box.appendChild(im);
-    var d=el("a","Download photo · ទាញយករូប","b");d.href=u;d.setAttribute("download","AngkorLens-"+k);box.appendChild(d);
+    var d=el("a","Download photo · ទាញយករូប","b");d.href=u+"?dl=1";d.setAttribute("download","AngkorLens-"+k);box.appendChild(d);
     box.appendChild(el("p","If the download does not start, tap the button. You can also download it again later from the same photo on this device.","s"));
     setTimeout(function(){d.click()},800);
   }else{
