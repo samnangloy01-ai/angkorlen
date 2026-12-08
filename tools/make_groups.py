@@ -35,7 +35,7 @@ for gs, g in G.items():
     base = open(R + f'temple-{mem[0]}.html').read()
     base = re.sub(r'<div id="mapPayModal".*?</script>', '', base, count=1, flags=re.S)
     url = f'https://www.angkorlens.com/group-{gs}.html'
-    desc = f'{g["name"]}: {len(mem)} Khmer linga temples photographed by Samnang Loy, with history in English and Khmer.'[:155]
+    desc = (g.get('desc') or f'{g["name"]}: {len(mem)} Khmer linga temples photographed by Samnang Loy, with history in English and Khmer.')[:155]
     head = (f'<title>{esc(g["name"])} ({esc(g["km"])}) – Photos &amp; History | AngkorLens</title>\n'
             f'<meta name="description" content="{esc(desc)}"><link rel="canonical" href="{url}"><link rel="icon" href="/favicon.ico">\n'
             f'<meta property="og:title" content="{esc(g["name"])} – AngkorLens"><meta property="og:description" content="{esc(desc)}"><meta property="og:image" content="{im(g["cover"], 1200)}"><meta property="og:url" content="{url}"><meta property="og:type" content="article">\n')
@@ -66,7 +66,7 @@ for gs, g in G.items():
             f'<h1>{esc(g["name"])}</h1><p class="km">{esc(g["km"])}</p><p class="sub">{esc(g["sub"])}</p>\n'
             f'<figure class="ph hero-w"><img class="hero" draggable="false" src="{im(g["cover"], 900)}" alt="{esc(g["name"])}, Cambodia"><span class="wm">© AngkorLens · Samnang Loy</span></figure>\n'
             f'<p class="by">Photographs by Samnang Loy · AngkorLens</p>\n'
-            f'<h2 style="font-family:Georgia,serif">{len(mem)} temples · ប្រាសាទ {len(mem)}</h2><div class="glist">{cards}</div>\n'
+            f'<h2 style="font-family:Georgia,serif">{len(mem)} {g.get("unit_en","temples")} · {g.get("unit_km","ប្រាសាទ")} {len(mem)}</h2><div class="glist">{cards}</div>\n'
             f'{svg}<section class="story">{g["h"]}</section>\n'
             + PROMO + '\n'
             + (f'<h2 style="font-family:Georgia,serif">On site · នៅនឹងកន្លែង</h2><div class="grid"><figure class="ph"><img loading="lazy" decoding="async" draggable="false" src="{im(g["sign"], 480)}" alt="Information sign of the {esc(g["name"])}"><span class="wm">© AngkorLens</span></figure></div>\n' if g.get('sign') else '')

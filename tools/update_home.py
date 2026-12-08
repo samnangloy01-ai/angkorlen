@@ -14,7 +14,7 @@ d=json.load(open(T+'new_temples.json'))
 GROUPS=json.load(open(T+'groups.json')) if os.path.exists(T+'groups.json') else {}
 def href(e): return f'/group-{e["gslug"]}.html' if e.get('gslug') else f'/temple-{e["slug"]}.html'
 def badge(e): return (f'<span style="position:absolute;left:10px;top:10px;z-index:2;background:#221F1C;color:#fff;font-size:13px;font-weight:700;padding:5px 10px;border-radius:999px">'
-                      f'{e["gn"]} temples · ប្រាសាទ {kmn(e["gn"])}</span>') if e.get('gslug') else ''
+                      f'{e["gn"]} {e.get("gu",("temples",""))[0]} · {e.get("gu",("","ប្រាសាទ"))[1]} {kmn(e["gn"])}</span>') if e.get('gslug') else ''
 def collapse(lst):
     seen=set(); out=[]
     for e in lst:
@@ -22,7 +22,7 @@ def collapse(lst):
         if g and g in GROUPS:
             if g in seen: continue
             seen.add(g); G=GROUPS[g]
-            out.append({'gslug':g,'gn':len([x for x in d if x.get('group')==g]),'slug':g,'name':G['name'],'km':G['km'],'sub':G['sub'],'h':G['h'],'i':[G['cover']]})
+            out.append({'gslug':g,'gu':(G.get('unit_en','temples'),G.get('unit_km','ប្រាសាទ')),'gn':len([x for x in d if x.get('group')==g]),'slug':g,'name':G['name'],'km':G['km'],'sub':G['sub'],'h':G['h'],'i':[G['cover']]})
         else: out.append(e)
     return out
 def im(f,w): return 'https://wsrv.nl/?url='+quote('https://angkorlens-photos.samnangloy01.workers.dev/'+f,safe='')+'&w=%d&q=75&output=jpg'%w
