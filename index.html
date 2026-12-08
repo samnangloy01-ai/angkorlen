@@ -10206,7 +10206,7 @@ setTimeout(start,2000);
 .almad-dots{display:flex;gap:7px;justify-content:center;margin-top:14px}
 .almad-dots button{width:8px;height:8px;border-radius:50%;border:0;padding:0;background:rgba(255,255,255,.35);cursor:pointer}
 .almad-dots button.on{background:#E8C77A}
-body:has(#myModal:not(.hidden)) #alPip,body:has(#myModal:not(.hidden)) #alPromo{z-index:10000}
+body:has(#myModal:not(.hidden)) #alPip,body:has(#myModal:not(.hidden)) #alPromo{display:none!important}
 #myModal .heritage-rest-photos:has(.almad){align-self:stretch!important;align-content:start!important}
 #myModal .heritage-rest-photos > .almad{position:sticky;top:12px;align-self:start}
 @media(max-width:900px){#myModal .heritage-rest-photos > .almad{position:static}.almad-ph{height:auto;aspect-ratio:16/10;min-height:0}}
@@ -10252,12 +10252,7 @@ function build(){
  clearInterval(bookTimer);bookTimer=setInterval(nextB,6000);
  return d;
 }
-function restartPip(){
- var pip=document.getElementById("alPip");
- if(pip){pip.hidden=false;void pip.offsetWidth;pip.classList.add("on");var sk=pip.querySelector(".alpp-skip");if(sk)sk.click()}
- var box=document.getElementById("alPromo");
- if(box&&box.hidden){box.hidden=false;document.body.classList.add("alp-on")}
-}
+function restartPip(){ /* small ads stay hidden in temple popups (owner, 2026-12-07) */ }
 function inject(){
  var g=document.getElementById("modalGallery");if(!g||g.querySelector(".almad")||!g.children.length)return;
  var host=g.querySelector(".heritage-rest-photos")||g;
