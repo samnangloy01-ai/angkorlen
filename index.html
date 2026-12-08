@@ -10206,6 +10206,7 @@ setTimeout(start,2000);
 .almad-dots{display:flex;gap:7px;justify-content:center;margin-top:14px}
 .almad-dots button{width:8px;height:8px;border-radius:50%;border:0;padding:0;background:rgba(255,255,255,.35);cursor:pointer}
 .almad-dots button.on{background:#E8C77A}
+body:has(#myModal:not(.hidden)) #alPip,body:has(#myModal:not(.hidden)) #alPromo{z-index:10000}
 #myModal .heritage-rest-photos:has(.almad){align-self:stretch!important;align-content:start!important}
 #myModal .heritage-rest-photos > .almad{position:sticky;top:12px;align-self:start}
 @media(max-width:900px){#myModal .heritage-rest-photos > .almad{position:static}.almad-ph{height:auto;aspect-ratio:16/10;min-height:0}}
