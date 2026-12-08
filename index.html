@@ -10176,5 +10176,86 @@ function start(){var cc=document.querySelector(".cookie-consent");if(document.ge
  if(allow("alPipX")&&pims.length){setTimeout(function(){pip.hidden=false;void pip.offsetWidth;pip.classList.add("on");pshow(0);pt=setInterval(pnext,4000)},5000)}}
 setTimeout(start,2000);
 }if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",alInit);else alInit();})();</script>
+<!--alModalAd-->
+<style id="alModalAdCss">
+.almad{grid-column:1/-1;display:grid;gap:16px;margin-top:18px}
+.almad-tag{display:inline-block;font:700 10px/1 system-ui,sans-serif;letter-spacing:.1em;color:#E8C77A;background:rgba(0,0,0,.55);padding:4px 7px;border-radius:3px}
+.almad-ph{position:relative;display:block;width:100%;height:min(42vh,420px);min-height:220px;border-radius:20px;overflow:hidden;background:#1d1a17;cursor:pointer;box-shadow:0 10px 30px rgba(0,0,0,.14)}
+.almad-ph img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transform:scale(1.06);transition:opacity 1s ease,transform 6s ease}
+.almad-ph img.on{opacity:1;transform:scale(1)}
+.almad-ph .almad-tag{position:absolute;top:12px;left:12px;z-index:2}
+.almad-cap{position:absolute;left:0;right:0;bottom:0;z-index:2;display:flex;align-items:flex-end;justify-content:space-between;gap:12px;padding:40px 18px 16px;background:linear-gradient(transparent,rgba(0,0,0,.72));color:#fff}
+.almad-cap b{display:block;font-size:22px;line-height:1.2}
+.almad-cap span{display:block;font-size:13px;color:rgba(255,255,255,.85);margin-top:3px}
+.almad-btn{flex:0 0 auto;background:#D93B2B;color:#fff;border-radius:999px;padding:9px 16px;font-weight:800;font-size:12px;letter-spacing:.04em;text-transform:uppercase;text-decoration:none;white-space:nowrap}
+.almad-bk{border-radius:20px;background:linear-gradient(135deg,#1d1a17,#3a2a19);color:#fff;padding:18px 18px 20px}
+.almad-bh{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:14px}
+.almad-bh b{font-size:19px;line-height:1.25}
+.almad-bh span{display:block;font-size:13px;color:rgba(255,255,255,.75);font-weight:400}
+.almad-row{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:12px}
+.almad-b{display:flex;flex-direction:column;gap:6px;color:#fff;text-decoration:none;min-width:0}
+.almad-cv{position:relative;aspect-ratio:2/3;border-radius:3px 6px 6px 3px;overflow:hidden;background:#2b241d;box-shadow:0 6px 16px rgba(0,0,0,.45);transition:transform .25s}
+.almad-b:hover .almad-cv{transform:translateY(-4px)}
+.almad-cv img{width:100%;height:100%;object-fit:cover;display:block}
+.almad-soon{position:absolute;left:0;right:0;bottom:0;background:#E8C77A;color:#1d1a17;font:800 10px/1.3 system-ui,sans-serif;letter-spacing:.06em;text-align:center;padding:5px 2px;text-transform:uppercase}
+.almad-five{display:flex;flex-direction:column;align-items:center;justify-content:center;height:100%;padding:8px;text-align:center;border:1px dashed rgba(232,199,122,.6);border-radius:3px 6px 6px 3px;color:#E8C77A;font-size:12px;line-height:1.35}
+.almad-five i{font-style:normal;font-size:26px;font-weight:800;color:#fff;margin-bottom:4px}
+.almad-t{font-size:12px;line-height:1.3;color:rgba(255,255,255,.9);overflow:hidden;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical}
+.almad-t em{display:block;font-style:normal;color:#E8C77A;font-size:11px}
+#myModal .heritage-rest-photos:has(.almad){align-self:stretch!important;align-content:start!important}
+#myModal .heritage-rest-photos > .almad{position:sticky;top:12px;align-self:start}
+@media(max-width:900px){#myModal .heritage-rest-photos > .almad{position:static}.almad-ph{height:auto;aspect-ratio:16/10;min-height:0}}
+@media(max-width:560px){.almad-row{grid-template-columns:repeat(3,minmax(0,1fr))}.almad-cap b{font-size:18px}}
+</style>
+<script id="alModalAdJs">(function(){
+var R2="https://angkorlens-photos.samnangloy01.workers.dev/";
+var AZ="https://www.amazon.com/";
+function ws(f,w){return "https://wsrv.nl/?url="+encodeURIComponent(R2+f)+"&w="+w+"&q=80&output=jpg"}
+var PH=[["al-ad-angkor-wat-sunrise-2.jpg","Angkor Wat · អង្គរវត្ត"],["al-feature-bayon.jpg","Bayon · ប្រាសាទបាយ័ន"],["sf-banteaysrei-1.jpg","Banteay Srei · ប្រាសាទបន្ទាយស្រី"],["IMG_0622.jpeg","Preah Vihear · ប្រាសាទព្រះវិហារ"]];
+var BK=[["al-book-angkorlens-1.jpg","Book One","AngkorLens: Cambodia’s Khmer Heritage",AZ+"dp/B0HS2H4Z6Z"],["al-book-angkorlens-2.jpg","Book Two","AngkorLens: Cambodia’s Khmer Heritage",AZ+"s?k=AngkorLens+Cambodia%27s+Khmer+Heritage+Book+Two+Samnang+Loy"],["al-book-angkorlens-3.jpg","Book Three","Hidden Temples of Cambodia",AZ+"dp/B0HT27M9G4"],["al-book-angkorlens-4.jpg","Book Four","Sacred Temples of Cambodia",""]];
+function member(){try{return +(localStorage.getItem("al_member_until")||0)>Date.now()}catch(e){return false}}
+var slideTimer=null;
+function build(){
+ var d=document.createElement("div");d.className="almad";var h="";
+ if(!member()){
+  h+='<div class="almad-ph" role="button" tabindex="0" aria-label="Own this photo"><span class="almad-tag">AD</span>';
+  for(var i=0;i<PH.length;i++)h+='<img alt="'+PH[i][1]+'" decoding="async" src="'+ws(PH[i][0],1000)+'"'+(i===0?' class="on"':'')+'>';
+  h+='<div class="almad-cap"><div><b>'+PH[0][1]+'</b><span>Own this photo · $4.99 · ចុចលើរូប ដើម្បីទិញ</span></div><span class="almad-btn">Buy photo</span></div></div>';
+ }
+ h+='<div class="almad-bk"><div class="almad-bh"><div><b>AngkorLens books · សៀវភៅ AngkorLens</b><span>Khmer temples by Samnang Loy, with his own photographs</span></div><span class="almad-tag">AD</span></div><div class="almad-row">';
+ for(var k=0;k<BK.length;k++){var b=BK[k];
+  if(b[3])h+='<a class="almad-b" href="'+b[3]+'" target="_blank" rel="noopener"><span class="almad-cv"><img src="'+R2+b[0]+'" alt="'+b[2]+'" loading="lazy" decoding="async"></span><span class="almad-t"><em>'+b[1]+'</em>'+b[2]+'</span></a>';
+  else h+='<div class="almad-b"><span class="almad-cv"><img src="'+R2+b[0]+'" alt="'+b[2]+'" loading="lazy" decoding="async"><span class="almad-soon">Coming soon · ឆាប់ៗនេះ</span></span><span class="almad-t"><em>'+b[1]+'</em>'+b[2]+'</span></div>';
+ }
+ h+='<div class="almad-b"><span class="almad-cv"><span class="almad-five"><i>5</i>Coming next<br>នឹងចេញបន្ទាប់</span></span><span class="almad-t"><em>Book Five</em>Coming next</span></div>';
+ h+='</div></div>';
+ d.innerHTML=h;
+ var ph=d.querySelector(".almad-ph");
+ if(ph){var ims=ph.querySelectorAll("img"),cap=ph.querySelector(".almad-cap b"),n=0;
+  clearInterval(slideTimer);
+  slideTimer=setInterval(function(){if(!document.body.contains(ph)){clearInterval(slideTimer);return}ims[n].classList.remove("on");n=(n+1)%ims.length;ims[n].classList.add("on");cap.textContent=PH[n][1]},4000);
+  function buy(){if(typeof window.openPhotoMembership==="function")window.openPhotoMembership(PH[n][0])}
+  ph.addEventListener("click",buy);ph.addEventListener("keydown",function(e){if(e.key==="Enter"||e.key===" "){e.preventDefault();buy()}});
+ }
+ return d;
+}
+function restartPip(){
+ var pip=document.getElementById("alPip");
+ if(pip){pip.hidden=false;void pip.offsetWidth;pip.classList.add("on");var sk=pip.querySelector(".alpp-skip");if(sk)sk.click()}
+ var box=document.getElementById("alPromo");
+ if(box&&box.hidden){box.hidden=false;document.body.classList.add("alp-on")}
+}
+function inject(){
+ var g=document.getElementById("modalGallery");if(!g||g.querySelector(".almad")||!g.children.length)return;
+ var host=g.querySelector(".heritage-rest-photos")||g;
+ host.appendChild(build());
+ restartPip();
+}
+function init(){
+ var g=document.getElementById("modalGallery");if(!g)return;
+ var t=null;new MutationObserver(function(){clearTimeout(t);t=setTimeout(inject,60)}).observe(g,{childList:true});
+}
+if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",init);else init();
+})();</script>
 </body>
 </html>
