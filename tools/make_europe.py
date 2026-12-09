@@ -19,15 +19,15 @@ EUCSS='''<style>main{max-width:1400px}
 .eublk .k{color:#3f7d3a;letter-spacing:.18em;font-weight:800;font-size:13px}
 .eublk h2{font-size:clamp(34px,4vw,54px);line-height:1.05;margin:8px 0 14px}
 .eublk h2 em{display:block;font-family:Georgia,serif;color:#C4472B}
-.euc{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.eublk>div{min-width:0}.eusc{position:relative}.euc{display:flex;flex-wrap:nowrap;gap:20px;overflow-x:auto;scroll-snap-type:x mandatory;scroll-behavior:smooth;padding-bottom:10px;-webkit-overflow-scrolling:touch}.euc a{flex:0 0 min(300px,72vw);scroll-snap-align:start}.eunav{position:absolute;top:calc(min(300px,72vw)/2 - 22px);width:44px;height:44px;border-radius:50%;border:0;background:rgba(255,255,255,.92);box-shadow:0 2px 8px rgba(0,0,0,.25);font-size:26px;line-height:44px;cursor:pointer;color:#222;z-index:2}.eunav.l{left:-10px}.eunav.r{right:-10px}
 .euc a{text-decoration:none;color:#221F1C}.euc img{width:100%;aspect-ratio:1/1;object-fit:cover;border-radius:6px;display:block;background:#e8e0d2}
 .euc b{display:block;font-size:21px;margin:12px 0 4px;line-height:1.2}.euc span{display:block;font-size:15px;color:#4a4540}.euc i{display:block;font-style:normal;color:#7A5A1E;font-size:14px;margin-top:4px}
 .eublk{padding:30px;border-radius:22px;background:var(--bg);border-left:8px solid var(--ac)}
 .eublk .k{color:var(--ac)!important}.eublk h2 em{color:var(--ac)!important}
 .eublk .euc b,.eublk .euc h3{color:#1f1a17}
 .eublk.c0{--bg:#fbe3df;--ac:#b8321c}.eublk.c1{--bg:#dfeaf8;--ac:#1f5fa8}.eublk.c2{--bg:#e2f1df;--ac:#2f7a2a}
-.eublk.c3{--bg:#fbf0d6;--ac:#a86a00}.eublk.c4{--bg:#ece2f6;--ac:#6b3fa0}.eublk.c5{--bg:#dcf2f0;--ac:#137a72}
-@media(max-width:900px){.eublk{padding:20px}.eurow{grid-template-columns:repeat(2,1fr)}.eublk{grid-template-columns:1fr}.euc{grid-template-columns:repeat(2,1fr)}.euhero{min-height:320px}}
+.eublk.c3{--bg:#fbf0d6;--ac:#a86a00}.eublk.c4{--bg:#ece2f6;--ac:#6b3fa0}.eublk.c5{--bg:#dcf2f0;--ac:#137a72}.eublk.c6{--bg:#fde4ef;--ac:#b0306a}.eublk.c7{--bg:#e6ebef;--ac:#34566b}
+@media(max-width:900px){.eublk{padding:20px}.eurow{grid-template-columns:repeat(2,1fr)}.eublk{grid-template-columns:1fr}.euhero{min-height:320px}}
 </style>'''
 EU_URL='https://www.angkorlens.com/europe.html'; SF_URLS.append(EU_URL)
 ALL=[]
@@ -74,9 +74,9 @@ for c in EU['countries']:
     for ci in c['cities']:
         _bi+=1
         cards=''.join(f'<a href="/{eufile(ci,p)}"><img loading="lazy" src="{img(f"eu-{ci["key"]}-{p["key"]}-1.jpg",600)[0]}" alt="{html.escape(p["name"])}, {html.escape(ci["name"])}"><b>{html.escape(p["name"])}</b><span>{html.escape(p["short"])}</span><i>{html.escape(p["km"])}</i></a>' for p in ci['places'])
-        blocks+=f'''<section class="eublk c{_bi%6}" id="eu-{ci['key']}"><div><div class="k">{html.escape(c['name'].upper())}</div><h2>Must-See <em>{html.escape(ci['name'])}</em></h2>
-<p>{html.escape(ci['intro'])}</p><p class="kmtxt">{html.escape(ci['introkm'])}</p></div><div class="euc">{cards}</div></section>'''
-hd='Photographs of Europe by Samnang Loy: Amsterdam, Zaandam, the Rhine castles, Strasbourg and Basel, with history in English and Khmer.'
+        blocks+=f'''<section class="eublk c{_bi%8}" id="eu-{ci['key']}"><div><div class="k">{html.escape(c['name'].upper())}</div><h2>Must-See <em>{html.escape(ci['name'])}</em></h2>
+<p>{html.escape(ci['intro'])}</p><p class="kmtxt">{html.escape(ci['introkm'])}</p></div><div class="eusc"><button class="eunav l" aria-label="Scroll left">‹</button><div class="euc">{cards}</div><button class="eunav r" aria-label="Scroll right">›</button></div></section>'''
+hd='Photographs of Europe by Samnang Loy: Amsterdam, Antwerp, the German castles, Strasbourg and Basel, with history in English and Khmer.'
 ld={"@context":"https://schema.org","@type":"CollectionPage","name":"Europe Through My Lens","description":hd,"url":EU_URL,
     "hasPart":[{"@type":"TouristAttraction","name":p['name'],"url":'https://www.angkorlens.com/'+eufile(ci,p)} for (c,ci,p) in ALL]}
 out['europe.html']=head('Europe Through My Lens – Photos | AngkorLens',hd,EU_URL,img(EU['hero'],1200)[0],ld)+EUCSS+f'''
@@ -84,4 +84,4 @@ out['europe.html']=head('Europe Through My Lens – Photos | AngkorLens',hd,EU_U
 <section class="euhero"><img src="{img(EU['hero'],1600)[0]}" alt="Cologne Cathedral and the Hohenzollern Bridge over the Rhine"><div><small>EXPLORE</small><h1>Welcome to <em>Europe</em></h1><p>Rivers, cathedrals and old cities from the Netherlands to Switzerland, photographed by Samnang Loy.<br>ទន្លេ វិហារ និងទីក្រុងចាស់ៗ ពីប្រទេសហូឡង់ ដល់ប្រទេសស្វីស។</p></div></section>
 <div class="eurow">{row}</div>
 {blocks}
-<a class="cta" href="/">← Back to AngkorLens</a></main><footer>© AngkorLens · Samnang Loy</footer></body></html>'''
+<a class="cta" href="/">← Back to AngkorLens</a></main><footer>© AngkorLens · Samnang Loy</footer><script>document.querySelectorAll(".eusc").forEach(function(w){{var c=w.querySelector(".euc");function st(){{var l=w.querySelector(".l"),r=w.querySelector(".r");l.style.display=c.scrollLeft>5?"":"none";r.style.display=c.scrollLeft+c.clientWidth<c.scrollWidth-5?"":"none"}}w.querySelector(".l").onclick=function(){{c.scrollBy({{left:-c.clientWidth*0.8}})}};w.querySelector(".r").onclick=function(){{c.scrollBy({{left:c.clientWidth*0.8}})}};c.addEventListener("scroll",st);addEventListener("resize",st);st()}})</script></body></html>'''

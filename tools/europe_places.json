@@ -198,6 +198,198 @@
    ]
   },
   {
+   "key": "belgium",
+   "name": "Belgium",
+   "km": "បែលហ្ស៊ិក",
+   "cities": [
+    {
+     "key": "antwerp",
+     "name": "Antwerp",
+     "km": "អង់វែរ",
+     "region": "Flanders, Belgium",
+     "intro": "Antwerp is a great port city on the River Scheldt. Its old centre is the Grote Markt, ringed by tall guildhouses and watched over by the cathedral tower.",
+     "introkm": "អង់វែរ ជាទីក្រុងកំពង់ផែធំមួយនៅលើទន្លេ Scheldt។ កណ្តាលទីក្រុងចាស់របស់វាគឺទីលាន Grote Markt ដែលព័ទ្ធជុំវិញដោយអគារសមាគមខ្ពស់ៗ និងប៉មវិហារធំ។",
+     "places": [
+      {
+       "key": "cathedral",
+       "slug": "cathedral-of-our-lady",
+       "n": 8,
+       "name": "Cathedral of Our Lady",
+       "km": "វិហារព្រះនាងម៉ារី",
+       "sub": "Onze-Lieve-Vrouwekathedraal · 1352–1521",
+       "short": "The largest Gothic church in Belgium, with a lace-like stone tower 123 metres high.",
+       "shortkm": "វិហារហ្គោធិកធំជាងគេនៅប្រទេសបែលហ្ស៊ិក ដែលមានប៉មថ្មចម្លាក់ដូចលំអ ខ្ពស់ ១២៣ ម៉ែត្រ។",
+       "facts": [
+        [
+         "Built",
+         "1352–1521"
+        ],
+        [
+         "Architects",
+         "Jan and Pieter Appelmans"
+        ],
+        [
+         "Tower",
+         "123 m"
+        ],
+        [
+         "Inside",
+         "Four paintings by Rubens"
+        ]
+       ],
+       "d": [
+        "Work on the Cathedral of Our Lady began in 1352. After almost 170 years the church was ready in 1521, but it was never fully finished: it was planned with two towers of equal height, and only the north tower was completed.",
+        "It is the largest Gothic church in Belgium. Its one finished spire rises 123 metres, the tallest church tower in the Benelux countries. The main architects were Jan and Pieter Appelmans.",
+        "The church was badly damaged by fire in 1533 and plundered by French revolutionary troops in 1794. Today it holds four great paintings by Peter Paul Rubens, including The Raising of the Cross.",
+        "In my photographs: the tower with its golden clocks seen from the Grote Markt and nearby streets on a grey rainy day, the tower rising above the rooftops, and close views of the carved main doorway, with rows of stone saints on each side."
+       ],
+       "dk": [
+        "ការសាងសង់វិហារព្រះនាងម៉ារី បានចាប់ផ្តើមនៅឆ្នាំ ១៣៥២។ ក្រោយជិត ១៧០ ឆ្នាំ វិហារបានរួចរាល់នៅឆ្នាំ ១៥២១ ប៉ុន្តែមិនដែលបញ្ចប់ទាំងស្រុងទេ៖ គេគ្រោងសង់ប៉មពីរកម្ពស់ស្មើគ្នា ប៉ុន្តែមានតែប៉មខាងជើងប៉ុណ្ណោះដែលសង់ចប់។",
+        "វាជាវិហារហ្គោធិកធំជាងគេនៅបែលហ្ស៊ិក។ កំពូលស្រួចតែមួយដែលសង់ចប់ មានកម្ពស់ ១២៣ ម៉ែត្រ ជាប៉មវិហារខ្ពស់ជាងគេក្នុងប្រទេសបែលហ្ស៊ិក ហូឡង់ និងលុចសំបួ។ ស្ថាបត្យករសំខាន់គឺ Jan និង Pieter Appelmans។",
+        "វិហារត្រូវភ្លើងឆេះខូចខាតធ្ងន់ធ្ងរនៅឆ្នាំ ១៥៣៣ និងត្រូវទាហានបដិវត្តន៍បារាំងប្លន់នៅឆ្នាំ ១៧៩៤។ សព្វថ្ងៃ វាមានគំនូរដ៏អស្ចារ្យបួនផ្ទាំងរបស់វិចិត្រករ Peter Paul Rubens រួមទាំងគំនូរ \"ការលើកឈើឆ្កាង\"។",
+        "ក្នុងរូបថតរបស់ខ្ញុំ៖ ប៉មដែលមាននាឡិកាមាស មើលពីទីលាន Grote Markt និងផ្លូវក្បែរនោះ នៅថ្ងៃភ្លៀងមេឃស្រទំ ប៉មខ្ពស់លើដំបូលផ្ទះ និងរូបជិតនៃទ្វារធំដែលមានចម្លាក់ ជាមួយជួររូបចម្លាក់ថ្មពួកបរិសុទ្ធនៅសងខាង។"
+       ],
+       "src": "Wikipedia, \"Cathedral of Our Lady (Antwerp)\"; Lonely Planet; Barok in Vlaanderen."
+      },
+      {
+       "key": "grotemarkt",
+       "slug": "grote-markt",
+       "n": 8,
+       "name": "Grote Markt",
+       "km": "ទីលាន Grote Markt",
+       "sub": "Main square and guildhouses",
+       "short": "Antwerp's main square, lined with tall 16th-century guildhouses topped with golden statues.",
+       "shortkm": "ទីលានធំរបស់អង់វែរ ដែលមានអគារសមាគមខ្ពស់ៗពីសតវត្សទី ១៦ និងរូបចម្លាក់មាសនៅលើកំពូល។",
+       "facts": [
+        [
+         "Location",
+         "Heart of the old city"
+        ],
+        [
+         "Guildhouses",
+         "Mainly 16th century"
+        ],
+        [
+         "Winter",
+         "Christmas market and ice rink"
+        ]
+       ],
+       "d": [
+        "The Grote Markt, or \"Big Market\", is the central square of Antwerp, in the heart of the old city. The City Hall stands on its western side, with the Brabo Fountain in front of it.",
+        "Around the square stand the guildhouses, where the city's trade guilds once met. Several date from the 16th century, and their tall stepped and scrolled gables are crowned with golden figures, such as the knight on horseback of the guildhall of Sint-Joris. In winter the square holds a Christmas market and an ice rink.",
+        "In my photographs: the row of guildhouses with their golden statues, wet cobblestones after the rain, cafés along the square, and the cathedral tower rising behind the gables."
+       ],
+       "dk": [
+        "Grote Markt ឬ \"ផ្សារធំ\" ជាទីលានកណ្តាលរបស់អង់វែរ ក្នុងបេះដូងនៃទីក្រុងចាស់។ សាលាក្រុងឈរនៅខាងលិចនៃទីលាន ដែលមានទឹកពុ Brabo នៅខាងមុខ។",
+        "ជុំវិញទីលានមានអគារសមាគម ដែលសមាគមពាណិជ្ជករ និងសិប្បករធ្លាប់ប្រជុំគ្នា។ អគារខ្លះមានតាំងពីសតវត្សទី ១៦ ហើយដំបូលខ្ពស់ៗរាងជណ្តើរ និងរាងរមូលរបស់វា មានរូបចម្លាក់មាសនៅលើកំពូល ដូចជារូបអ្នកចម្បាំងជិះសេះ នៃអគារសមាគម Sint-Joris។ នៅរដូវរងា ទីលាននេះមានផ្សារណូអែល និងកន្លែងជិះស្គីលើទឹកកក។",
+        "ក្នុងរូបថតរបស់ខ្ញុំ៖ ជួរអគារសមាគមជាមួយរូបចម្លាក់មាស ថ្មក្រាលផ្លូវសើមក្រោយភ្លៀង ហាងកាហ្វេតាមទីលាន និងប៉មវិហារខ្ពស់នៅពីក្រោយដំបូលអគារ។"
+       ],
+       "src": "Wikipedia, \"Grote Markt, Antwerp\"."
+      },
+      {
+       "key": "brabo",
+       "slug": "brabo-fountain",
+       "n": 4,
+       "name": "Brabo Fountain",
+       "km": "ទឹកពុ Brabo",
+       "sub": "Brabofontein · 1887",
+       "short": "A bronze fountain showing the legend that gave Antwerp its name: a hero throwing a giant's hand into the river.",
+       "shortkm": "ទឹកពុសំរិទ្ធ បង្ហាញរឿងព្រេងដែលផ្តល់ឈ្មោះឲ្យអង់វែរ៖ វីរបុរសម្នាក់កំពុងបោះដៃយក្សចូលទន្លេ។",
+       "facts": [
+        [
+         "Made",
+         "1887"
+        ],
+        [
+         "Sculptor",
+         "Jef Lambeaux"
+        ],
+        [
+         "Height",
+         "10.6 m"
+        ]
+       ],
+       "d": [
+        "The Brabo Fountain stands in the middle of the Grote Markt, in front of the City Hall. It was made by the sculptor Jef Lambeaux and unveiled in 1887.",
+        "It shows an old legend: a giant named Druon Antigoon lived by the River Scheldt and made boatmen pay a toll, cutting off the hand of anyone who refused. The Roman soldier Silvius Brabo killed the giant, cut off his hand and threw it into the river. According to the legend, the city's name comes from the Dutch words for \"hand\" and \"throw\".",
+        "In my photographs: the bronze Brabo standing on a rocky base with the cathedral tower and guildhouses behind, seen from different sides of the rainy square."
+       ],
+       "dk": [
+        "ទឹកពុ Brabo ឈរនៅកណ្តាលទីលាន Grote Markt នៅមុខសាលាក្រុង។ វាត្រូវបានធ្វើដោយជាងចម្លាក់ Jef Lambeaux ហើយសម្ពោធនៅឆ្នាំ ១៨៨៧។",
+        "វាបង្ហាញរឿងព្រេងចាស់មួយ៖ យក្សឈ្មោះ Druon Antigoon រស់នៅមាត់ទន្លេ Scheldt ហើយបង្ខំអ្នកបើកទូកឲ្យបង់ពន្ធ ដោយកាត់ដៃអ្នកដែលមិនព្រមបង់។ ទាហានរ៉ូម៉ាំង Silvius Brabo បានសម្លាប់យក្ស កាត់ដៃវា ហើយបោះចូលទន្លេ។ តាមរឿងព្រេង ឈ្មោះទីក្រុងមកពីពាក្យហូឡង់ថា \"ដៃ\" និង \"បោះ\"។",
+        "ក្នុងរូបថតរបស់ខ្ញុំ៖ រូបចម្លាក់សំរិទ្ធ Brabo ឈរលើគល់ថ្ម ដែលមានប៉មវិហារ និងអគារសមាគមនៅពីក្រោយ មើលពីទិសផ្សេងៗនៃទីលានក្នុងពេលភ្លៀង។"
+       ],
+       "src": "Wikipedia, \"Brabo Fountain\"; Atlas Obscura."
+      },
+      {
+       "key": "cityhall",
+       "slug": "city-hall",
+       "n": 2,
+       "name": "Antwerp City Hall",
+       "km": "សាលាក្រុងអង់វែរ",
+       "sub": "Stadhuis · 1561–1565",
+       "short": "A grand Renaissance city hall mixing Flemish and Italian styles, on the Grote Markt.",
+       "shortkm": "សាលាក្រុងរចនាបថក្រុមហ៊ុនបូរណភាព (Renaissance) ដ៏ធំ ដែលលាយបញ្ចូលរចនាបថផ្លាមិស និងអ៊ីតាលី នៅលើទីលាន Grote Markt។",
+       "facts": [
+        [
+         "Built",
+         "1561–1565"
+        ],
+        [
+         "Architect",
+         "Cornelis Floris de Vriendt and others"
+        ],
+        [
+         "UNESCO",
+         "Part of the Belfries of Belgium and France"
+        ]
+       ],
+       "d": [
+        "Antwerp City Hall stands on the western side of the Grote Markt. It was built between 1561 and 1565 to designs by Cornelis Floris de Vriendt and other architects and artists, in a Renaissance style that mixes Flemish and Italian ideas.",
+        "It stands on the foundations of an older city hall that had burned down. The building is listed by UNESCO as one of the Belfries of Belgium and France.",
+        "In my photographs: the long front with its arcades, flags and decorated centre, seen across the wet square, and a view from the corner with bare spring trees."
+       ],
+       "dk": [
+        "សាលាក្រុងអង់វែរ ឈរនៅខាងលិចនៃទីលាន Grote Markt។ វាត្រូវបានសាងសង់ពីឆ្នាំ ១៥៦១ ដល់ ១៥៦៥ តាមការរចនារបស់ Cornelis Floris de Vriendt និងស្ថាបត្យករ និងសិល្បករផ្សេងទៀត តាមរចនាបថ Renaissance ដែលលាយគំនិតផ្លាមិស និងអ៊ីតាលី។",
+        "វាឈរលើគ្រឹះនៃសាលាក្រុងចាស់មួយដែលត្រូវភ្លើងឆេះ។ អគារនេះត្រូវបាន UNESCO ចុះក្នុងបញ្ជីជាប៉មកណ្តឹងមួយនៃប៉មកណ្តឹងបែលហ្ស៊ិក និងបារាំង។",
+        "ក្នុងរូបថតរបស់ខ្ញុំ៖ មុខអគារវែងដែលមានក្លោងទ្វារ ទង់ និងផ្នែកកណ្តាលតុបតែងលម្អ មើលកាត់ទីលានសើម និងរូបពីជ្រុងមួយដែលមានដើមឈើគ្មានស្លឹកនៅរដូវផ្ការីក។"
+       ],
+       "src": "Wikipedia, \"Antwerp City Hall\" and \"Grote Markt, Antwerp\"."
+      },
+      {
+       "key": "streets",
+       "slug": "old-town-and-riverside",
+       "n": 7,
+       "name": "Old Town and Riverside",
+       "km": "ទីក្រុងចាស់ និងមាត់ទន្លេ",
+       "sub": "Walking around Antwerp",
+       "short": "The long quay along the River Scheldt and the rainy shopping streets of the old town.",
+       "shortkm": "ច្រាំងទន្លេវែងតាមបណ្តោយទន្លេ Scheldt និងផ្លូវទិញទំនិញក្នុងទីក្រុងចាស់ពេលភ្លៀង។",
+       "facts": [
+        [
+         "River",
+         "Scheldt"
+        ],
+        [
+         "Getting around",
+         "On foot"
+        ]
+       ],
+       "d": [
+        "Antwerp grew up on the River Scheldt, and from the water you can see the whole old town lined up along the quay, with the cathedral spire in the middle.",
+        "In my photographs: the long stone quay seen from the river with the cathedral spire on the skyline; modern and old buildings above the riverside railing; and old-town streets in the rain, with bicycles, shops, cafés and a grand white corner building. I have not named these streets because I could not confirm all their names."
+       ],
+       "dk": [
+        "អង់វែរបានរីកចម្រើននៅលើទន្លេ Scheldt ហើយពីលើទឹក អ្នកអាចមើលឃើញទីក្រុងចាស់ទាំងមូលតម្រៀបគ្នាតាមច្រាំង ដែលមានកំពូលវិហារនៅកណ្តាល។",
+        "ក្នុងរូបថតរបស់ខ្ញុំ៖ ច្រាំងថ្មវែងមើលពីទន្លេ ដែលមានកំពូលវិហារនៅលើផ្ទៃមេឃ អគារថ្មី និងចាស់ពីលើរបងមាត់ទន្លេ និងផ្លូវក្នុងទីក្រុងចាស់ពេលភ្លៀង ដែលមានកង់ ហាង ហាងកាហ្វេ និងអគារជ្រុងពណ៌សដ៏ស្អាតមួយ។ ខ្ញុំមិនបានដាក់ឈ្មោះផ្លូវទាំងនេះទេ ព្រោះខ្ញុំមិនអាចបញ្ជាក់ឈ្មោះទាំងអស់បាន។"
+       ],
+       "src": "My own visit."
+      }
+     ]
+    }
+   ]
+  },
+  {
    "key": "germany",
    "name": "Germany",
    "km": "អាល្លឺម៉ង់",
@@ -302,6 +494,226 @@
        "dk": [
         "ទីប្រជុំជនជាច្រើនតាមជ្រលងទន្លេរ៉ាំងកណ្តាល នៅតែមានផ្នែកខ្លះនៃកំពែង និងប៉មទ្វារពីយុគកណ្តាល បែរមុខទៅទន្លេ។ ខ្ញុំថតរូបនេះពីលើទូក ហើយខ្ញុំមិនអាចបញ្ជាក់ថាជាទីប្រជុំជន និងប៉មណាបានទេ ដូច្នេះខ្ញុំមិនដាក់ឈ្មោះ។",
         "ក្នុងរូបថតរបស់ខ្ញុំ៖ ប៉មទ្វារថ្មដែលមានកំពែងរាងធ្មេញ និងផ្លូវក្លោងសម្រាប់រថយន្ត កំពង់ចតទូកដែលមានទង់ និងហាងកាហ្វេមាត់ទន្លេ និងភ្នំបៃតងនៅពីក្រោយ ក្រោមមេឃខៀវស្រឡះ។"
+       ],
+       "src": "My own visit."
+      }
+     ]
+    },
+    {
+     "key": "bensheim",
+     "name": "Bensheim-Auerbach",
+     "km": "បេនស៍ហៃម៍-អោអ៊ែរបាក",
+     "region": "Hesse, Germany",
+     "intro": "Above the town of Bensheim-Auerbach, on the edge of the Odenwald hills, stands the ruined Auerbach Castle, with wide views over the Rhine plain.",
+     "introkm": "ពីលើទីក្រុង Bensheim-Auerbach នៅគែមភ្នំ Odenwald មានប្រាសាទបាក់បែក Auerbach ដែលមានទេសភាពធំទូលាយលើវាលទំនាបទន្លេរ៉ាំង។",
+     "places": [
+      {
+       "key": "castle",
+       "slug": "auerbach-castle",
+       "n": 12,
+       "name": "Auerbach Castle",
+       "km": "ប្រាសាទ Auerbach",
+       "sub": "Schloss Auerbach · 13th century",
+       "short": "A red-stone castle ruin with tall round towers, burned by French troops in 1674.",
+       "shortkm": "ប្រាសាទបាក់បែកធ្វើពីថ្មក្រហម មានប៉មមូលខ្ពស់ៗ ដែលត្រូវកងទ័ពបារាំងដុតនៅឆ្នាំ ១៦៧៤។",
+       "facts": [
+        [
+         "Built",
+         "13th century, probably from 1222"
+        ],
+        [
+         "Builders",
+         "Counts of Katzenelnbogen"
+        ],
+        [
+         "Destroyed",
+         "1674"
+        ],
+        [
+         "Today",
+         "Ruin, free courtyard, restaurant"
+        ]
+       ],
+       "d": [
+        "Auerbach Castle stands on the Urberg hill above Bensheim-Auerbach, on one of the westernmost foothills of the Odenwald. It was built in the 13th century by the Counts of Katzenelnbogen, probably from about 1222 under Count Diether IV, to protect their lands and the tolls along the Bergstrasse, an old north–south trade road.",
+        "The castle was greatly rebuilt in the 14th century. It was captured in 1634 during the Thirty Years' War, and in 1674, during the Franco-Dutch War, French troops under Marshal Turenne stormed it and set it on fire, killing local people who had sheltered inside. After that it remained a ruin.",
+        "In the 19th century the ruins were repaired, and the north tower, which had fallen in 1820, was rebuilt. Today the courtyard is open to visitors and there is a restaurant at the castle.",
+        "In my photographs: the stone stairs up to the gate under the round tower, the ivy-covered walls, the courtyard with its tower and battlements, and the towers and turrets seen from above with misty forest hills behind."
+       ],
+       "dk": [
+        "ប្រាសាទ Auerbach ឈរនៅលើភ្នំ Urberg ពីលើទីក្រុង Bensheim-Auerbach លើជើងភ្នំខាងលិចបំផុតមួយនៃតំបន់ Odenwald។ វាត្រូវបានសាងសង់នៅសតវត្សទី ១៣ ដោយត្រកូលកូនតេ Katzenelnbogen ប្រហែលចាប់ពីឆ្នាំ ១២២២ ក្រោមកូនតេ Diether IV ដើម្បីការពារដីរបស់ពួកគេ និងពន្ធតាមផ្លូវ Bergstrasse ដែលជាផ្លូវពាណិជ្ជកម្មចាស់ពីជើងទៅត្បូង។",
+        "ប្រាសាទត្រូវបានកែលម្អជាច្រើននៅសតវត្សទី ១៤។ វាត្រូវបានគេវាយយកនៅឆ្នាំ ១៦៣៤ ក្នុងសង្គ្រាមសាមសិបឆ្នាំ ហើយនៅឆ្នាំ ១៦៧៤ ក្នុងសង្គ្រាមបារាំង-ហូឡង់ កងទ័ពបារាំងក្រោមការដឹកនាំរបស់សេនាប្រមុខ Turenne បានវាយលុក និងដុតវា ដោយសម្លាប់ប្រជាជនក្នុងតំបន់ដែលបានជ្រកកោននៅខាងក្នុង។ ចាប់ពីពេលនោះមក វានៅតែជាប្រាសាទបាក់បែក។",
+        "នៅសតវត្សទី ១៩ គេបានជួសជុលកំទេចកំទី ហើយប៉មខាងជើងដែលបានរលំនៅឆ្នាំ ១៨២០ ត្រូវបានសង់ឡើងវិញ។ សព្វថ្ងៃ ទីធ្លាបើកឲ្យភ្ញៀវចូលទស្សនា ហើយមានភោជនីយដ្ឋាននៅប្រាសាទ។",
+        "ក្នុងរូបថតរបស់ខ្ញុំ៖ ជណ្តើរថ្មឡើងទៅទ្វារក្រោមប៉មមូល ជញ្ជាំងដែលមានវល្លិព័ទ្ធ ទីធ្លាដែលមានប៉ម និងកំពែង និងប៉ម និងប៉មតូចៗមើលពីលើ ដែលមានភ្នំព្រៃគ្របដោយអ័ព្ទនៅពីក្រោយ។"
+       ],
+       "src": "Hessian State Palaces and Gardens (schloesser-hessen.de), \"Auerbach Castle\"; City of Bensheim; Wikipedia, \"Auerbach Castle\"."
+      },
+      {
+       "key": "pine",
+       "slug": "castle-pine-tree",
+       "n": 3,
+       "name": "The Pine on the Castle Wall",
+       "km": "ដើមស្រល់លើកំពែងប្រាសាទ",
+       "sub": "Auerbach Castle's living landmark",
+       "short": "A centuries-old pine tree growing on top of the castle walls, the true symbol of Auerbach Castle.",
+       "shortkm": "ដើមស្រល់អាយុរាប់សតវត្ស ដុះនៅលើកំពូលកំពែងប្រាសាទ ជានិមិត្តសញ្ញាពិតរបស់ប្រាសាទ Auerbach។",
+       "facts": [
+        [
+         "Tree",
+         "Scots pine"
+        ],
+        [
+         "Where",
+         "On the battlements near the north tower"
+        ]
+       ],
+       "d": [
+        "The real landmark of Auerbach Castle is not a building but a tree: a pine, centuries old, grows on the bare stone of the battlements and has survived wind and weather for generations.",
+        "In my photographs: the pine on the wall walk seen from the tower, with low clouds and mist rising from the forested hills of the Odenwald behind it."
+       ],
+       "dk": [
+        "និមិត្តសញ្ញាពិតរបស់ប្រាសាទ Auerbach មិនមែនជាអគារទេ គឺជាដើមឈើមួយ៖ ដើមស្រល់អាយុរាប់សតវត្ស ដុះលើថ្មទទេនៃកំពែង ហើយបានរស់រានក្នុងខ្យល់ និងអាកាសធាតុជាច្រើនជំនាន់។",
+        "ក្នុងរូបថតរបស់ខ្ញុំ៖ ដើមស្រល់នៅលើផ្លូវដើរលើកំពែង មើលពីលើប៉ម ដែលមានពពកទាប និងអ័ព្ទឡើងពីភ្នំព្រៃ Odenwald នៅពីក្រោយ។"
+       ],
+       "src": "Hessian State Palaces and Gardens (schloesser-hessen.de); Wikipedia, \"Auerbach Castle\"."
+      },
+      {
+       "key": "view",
+       "slug": "view-over-the-rhine-plain",
+       "n": 2,
+       "name": "View over the Rhine Plain",
+       "km": "ទេសភាពលើវាលទំនាបទន្លេរ៉ាំង",
+       "sub": "From the castle tower",
+       "short": "From the castle tower the land opens out over the town and the flat Rhine plain.",
+       "shortkm": "ពីលើប៉មប្រាសាទ ទេសភាពលាតសន្ធឹងលើទីក្រុង និងវាលទំនាបរាបស្មើនៃទន្លេរ៉ាំង។",
+       "facts": [
+        [
+         "Seen from",
+         "Auerbach Castle tower"
+        ]
+       ],
+       "d": [
+        "Auerbach Castle offers a wide view over the Rhine plain. From the tower you look down over the roofs of Bensheim and across the farmland towards the Rhine.",
+        "In my photographs: the town spread out below the wooded hill under heavy clouds, and the houses and fields at the foot of the hill."
+       ],
+       "dk": [
+        "ប្រាសាទ Auerbach មានទេសភាពធំទូលាយលើវាលទំនាបទន្លេរ៉ាំង។ ពីលើប៉ម អ្នកមើលចុះមកលើដំបូលផ្ទះនៃទីក្រុង Bensheim និងឆ្លងកាត់វាលស្រែឆ្ពោះទៅទន្លេរ៉ាំង។",
+        "ក្នុងរូបថតរបស់ខ្ញុំ៖ ទីក្រុងលាតសន្ធឹងនៅក្រោមភ្នំព្រៃ ក្រោមពពកក្រាស់ និងផ្ទះ និងវាលស្រែនៅជើងភ្នំ។"
+       ],
+       "src": "Hessian State Palaces and Gardens (schloesser-hessen.de)."
+      }
+     ]
+    },
+    {
+     "key": "bingen",
+     "name": "Bingen am Rhein",
+     "km": "ប៊ីងហ្គិន",
+     "region": "Rhineland-Palatinate, Germany",
+     "intro": "Bingen stands where the River Nahe meets the Rhine, at the start of the Upper Middle Rhine Valley. Burg Klopp watches over the town from its hill.",
+     "introkm": "ទីក្រុងប៊ីងហ្គិន ឈរត្រង់កន្លែងដែលទន្លេ Nahe ជួបទន្លេរ៉ាំង នៅចំណុចចាប់ផ្តើមនៃជ្រលងទន្លេរ៉ាំងកណ្តាលខាងលើ។ ប្រាសាទ Burg Klopp ឈរមើលទីក្រុងពីលើភ្នំតូចរបស់វា។",
+     "places": [
+      {
+       "key": "klopp",
+       "slug": "burg-klopp",
+       "n": 11,
+       "name": "Burg Klopp",
+       "km": "ប្រាសាទ Burg Klopp",
+       "sub": "Klopp Castle · rebuilt 1853–1879",
+       "short": "Bingen's hilltop castle, destroyed in 1689 and rebuilt in the 19th century; today it is the town hall.",
+       "shortkm": "ប្រាសាទលើភ្នំរបស់ប៊ីងហ្គិន ដែលត្រូវបំផ្លាញនៅឆ្នាំ ១៦៨៩ ហើយសាងសង់ឡើងវិញនៅសតវត្សទី ១៩ សព្វថ្ងៃជាសាលាក្រុង។",
+       "facts": [
+        [
+         "First named",
+         "1277"
+        ],
+        [
+         "Destroyed",
+         "1689 by French troops"
+        ],
+        [
+         "Rebuilt",
+         "1853 and 1875–1879"
+        ],
+        [
+         "Today",
+         "Bingen town hall"
+        ]
+       ],
+       "d": [
+        "Burg Klopp stands on a hill in the middle of Bingen. The castle is first named in 1277, and it belonged to the archbishops of Mainz. It was destroyed in the Thirty Years' War, rebuilt in 1653, and destroyed again by French troops in 1689 during the War of the Palatine Succession.",
+        "The ruins became a favourite stop for travellers in the age of Rhine Romanticism. In 1853 the gatehouse, the bridge over the moat and the walls were rebuilt, and the old keep became a crenellated tower 26 metres high. Between 1875 and 1879 the architect and former mayor Eberhard Soherr added the neo-Gothic main building.",
+        "The town bought the castle in 1897. Today it is Bingen's town hall, with a restaurant, and the courtyard and tower are open to visitors in the warmer months.",
+        "In my photographs: the stone bridge leading to the gate tower with its coat of arms; the square keep with its battlements and flag; the neo-Gothic main building with its stepped gables; ivy-covered towers and walls; rose beds along the castle wall; and a panorama of the town and the Rhine from the castle hill."
+       ],
+       "dk": [
+        "ប្រាសាទ Burg Klopp ឈរលើភ្នំតូចមួយនៅកណ្តាលទីក្រុងប៊ីងហ្គិន។ ឈ្មោះប្រាសាទនេះត្រូវបានកត់ត្រាជាលើកដំបូងនៅឆ្នាំ ១២៧៧ ហើយវាជាកម្មសិទ្ធិរបស់អាចារ្យនៃទីក្រុង Mainz។ វាត្រូវបានបំផ្លាញក្នុងសង្គ្រាមសាមសិបឆ្នាំ សាងសង់ឡើងវិញនៅឆ្នាំ ១៦៥៣ ហើយត្រូវកងទ័ពបារាំងបំផ្លាញម្តងទៀតនៅឆ្នាំ ១៦៨៩។",
+        "កំទេចកំទីរបស់វាបានក្លាយជាកន្លែងឈប់ដែលអ្នកដំណើរចូលចិត្ត ក្នុងសម័យមនោសញ្ចេតនាទន្លេរ៉ាំង។ នៅឆ្នាំ ១៨៥៣ គេបានសាងសង់ទ្វារ ស្ពានឆ្លងប្រឡាយ និងកំពែងឡើងវិញ ហើយប៉មចាស់បានក្លាយជាប៉មមានកំពែងរាងធ្មេញ កម្ពស់ ២៦ ម៉ែត្រ។ ពីឆ្នាំ ១៨៧៥ ដល់ ១៨៧៩ ស្ថាបត្យករ និងអតីតអភិបាលក្រុង Eberhard Soherr បានបន្ថែមអគារធំបែបហ្គោធិកថ្មី។",
+        "ទីក្រុងបានទិញប្រាសាទនេះនៅឆ្នាំ ១៨៩៧។ សព្វថ្ងៃវាជាសាលាក្រុងប៊ីងហ្គិន មានភោជនីយដ្ឋាន ហើយទីធ្លា និងប៉មបើកឲ្យភ្ញៀវទស្សនានៅរដូវក្តៅ។",
+        "ក្នុងរូបថតរបស់ខ្ញុំ៖ ស្ពានថ្មឆ្ពោះទៅប៉មទ្វារដែលមាននិមិត្តសញ្ញា ប៉មការ៉េដែលមានកំពែងរាងធ្មេញ និងទង់ អគារធំបែបហ្គោធិកថ្មីដែលមានដំបូលរាងជណ្តើរ ប៉ម និងជញ្ជាំងដែលមានវល្លិព័ទ្ធ ច្បារផ្កាកុលាបតាមកំពែងប្រាសាទ និងទេសភាពទីក្រុង និងទន្លេរ៉ាំងពីលើភ្នំប្រាសាទ។"
+       ],
+       "src": "Wikipedia, \"Klopp Castle\"; Rheinhessen Tourism; Great Castles."
+      },
+      {
+       "key": "rhineview",
+       "slug": "view-over-the-rhine",
+       "n": 7,
+       "name": "View over the Rhine",
+       "km": "ទេសភាពលើទន្លេរ៉ាំង",
+       "sub": "From Burg Klopp and the castle park",
+       "short": "From the castle you see the Rhine, the vineyards of the Rheingau, the ruined Ehrenfels Castle and the little Mouse Tower.",
+       "shortkm": "ពីលើប្រាសាទ អ្នកអាចមើលឃើញទន្លេរ៉ាំង ចម្ការទំពាំងបាយជូរ ប្រាសាទបាក់បែក Ehrenfels និងប៉មកណ្តុរតូច។",
+       "facts": [
+        [
+         "Across the river",
+         "Rüdesheim and the Rheingau vineyards"
+        ],
+        [
+         "Ehrenfels Castle",
+         "Built about 1220, destroyed 1689"
+        ],
+        [
+         "Mouse Tower",
+         "Toll and watch tower on an island"
+        ]
+       ],
+       "d": [
+        "Bingen sits at the narrow place where the Rhine turns north into its gorge. From Burg Klopp and the park below it you can look across the river to Rüdesheim and the steep Rheingau vineyards.",
+        "On the far bank stand the ruins of Ehrenfels Castle, built for the archbishop of Mainz around 1220 to collect tolls from ships and destroyed by French troops in 1689. On a small rocky island in the river stands the Mäuseturm, or Mouse Tower, a toll and watch tower of the archbishops of Mainz. Its name is linked to a legend about Archbishop Hatto, who was said to have been eaten by mice there.",
+        "In my photographs: the town and the Rhine seen through the battlements of the keep; the river with ships and the vineyards beyond; the Ehrenfels ruins among the vineyard terraces; the Mouse Tower on the water; and the rose garden of the castle park under big summer clouds."
+       ],
+       "dk": [
+        "ប៊ីងហ្គិនស្ថិតនៅត្រង់កន្លែងចង្អៀត ដែលទន្លេរ៉ាំងបត់ទៅខាងជើងចូលក្នុងជ្រលងភ្នំ។ ពីប្រាសាទ Burg Klopp និងសួនខាងក្រោម អ្នកអាចមើលឆ្លងទន្លេទៅទីក្រុង Rüdesheim និងចម្ការទំពាំងបាយជូរដ៏ចោតនៃតំបន់ Rheingau។",
+        "នៅត្រើយម្ខាងមានកំទេចកំទីប្រាសាទ Ehrenfels ដែលសាងសង់សម្រាប់អាចារ្យនៃ Mainz ប្រហែលឆ្នាំ ១២២០ ដើម្បីយកពន្ធពីនាវា ហើយត្រូវកងទ័ពបារាំងបំផ្លាញនៅឆ្នាំ ១៦៨៩។ នៅលើកោះថ្មតូចមួយក្នុងទន្លេ មានប៉ម Mäuseturm ឬ \"ប៉មកណ្តុរ\" ដែលជាប៉មយកពន្ធ និងយាមរបស់អាចារ្យនៃ Mainz។ ឈ្មោះរបស់វាទាក់ទងនឹងរឿងព្រេងអំពីអាចារ្យ Hatto ដែលគេនិយាយថាត្រូវកណ្តុរស៊ីនៅទីនោះ។",
+        "ក្នុងរូបថតរបស់ខ្ញុំ៖ ទីក្រុង និងទន្លេរ៉ាំងមើលកាត់កំពែងប៉ម ទន្លេដែលមាននាវា និងចម្ការទំពាំងបាយជូរនៅត្រើយម្ខាង កំទេចកំទីប្រាសាទ Ehrenfels ក្នុងចំណោមថែវចម្ការ ប៉មកណ្តុរនៅលើទឹក និងសួនផ្កាកុលាបនៃសួនប្រាសាទ ក្រោមពពករដូវក្តៅធំៗ។"
+       ],
+       "src": "Hessian State Palaces and Gardens, \"Ruins of Ehrenfels Castle\"; Rheinhessen Tourism, \"Mäuseturm\"; Fodor's."
+      },
+      {
+       "key": "streets",
+       "slug": "town-and-streets",
+       "n": 14,
+       "name": "Town and Streets",
+       "km": "ទីក្រុង និងផ្លូវ",
+       "sub": "Walking around Bingen",
+       "short": "Steep streets of brick and coloured houses, an old Gothic arch and wide views over the rooftops.",
+       "shortkm": "ផ្លូវចោតៗដែលមានផ្ទះឥដ្ឋ និងផ្ទះចម្រុះពណ៌ ក្លោងទ្វារហ្គោធិកចាស់ និងទេសភាពធំទូលាយលើដំបូលផ្ទះ។",
+       "facts": [
+        [
+         "Rivers",
+         "Rhine and Nahe"
+        ],
+        [
+         "Getting around",
+         "On foot"
+        ]
+       ],
+       "d": [
+        "The streets of Bingen climb from the Rhine up the hillsides towards Burg Klopp. Many houses are built of brick and local stone, and from the paths around the castle hill you look out over the rooftops to the wooded hills and vineyards.",
+        "In my photographs: a pointed stone archway on the street Am Burggraben with steps leading up to the castle hill; a quiet lane with a blue house and an old painted beer advertisement; brick and yellow houses on steep streets; a church tower with a clock above a shopping street; a footpath with white wild flowers; and views over the town, the hills and the old painted sign of the Gaststätte Am Schlossberg. I have not named the churches because I could not confirm which ones they are."
+       ],
+       "dk": [
+        "ផ្លូវក្នុងប៊ីងហ្គិនឡើងពីមាត់ទន្លេរ៉ាំងតាមជម្រាលភ្នំឆ្ពោះទៅប្រាសាទ Burg Klopp។ ផ្ទះជាច្រើនធ្វើពីឥដ្ឋ និងថ្មក្នុងស្រុក ហើយពីផ្លូវដើរជុំវិញភ្នំប្រាសាទ អ្នកអាចមើលលើដំបូលផ្ទះទៅកាន់ភ្នំព្រៃ និងចម្ការទំពាំងបាយជូរ។",
+        "ក្នុងរូបថតរបស់ខ្ញុំ៖ ក្លោងទ្វារថ្មរាងស្រួចនៅផ្លូវ Am Burggraben ដែលមានជណ្តើរឡើងទៅភ្នំប្រាសាទ ផ្លូវតូចស្ងាត់ដែលមានផ្ទះពណ៌ខៀវ និងផ្ទាំងផ្សាយពាណិជ្ជកម្មស្រាបៀរចាស់ ផ្ទះឥដ្ឋ និងផ្ទះពណ៌លឿងលើផ្លូវចោត ប៉មវិហារមាននាឡិកាពីលើផ្លូវទិញទំនិញ ផ្លូវដើរដែលមានផ្កាព្រៃពណ៌ស និងទេសភាពលើទីក្រុង ភ្នំ និងស្លាកលាបពណ៌ចាស់របស់ហាង Gaststätte Am Schlossberg។ ខ្ញុំមិនបានដាក់ឈ្មោះវិហារទេ ព្រោះខ្ញុំមិនអាចបញ្ជាក់បាន។"
        ],
        "src": "My own visit."
       }
