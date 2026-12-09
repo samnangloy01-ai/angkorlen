@@ -22,7 +22,12 @@ EUCSS='''<style>main{max-width:1400px}
 .euc{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
 .euc a{text-decoration:none;color:#221F1C}.euc img{width:100%;aspect-ratio:1/1;object-fit:cover;border-radius:6px;display:block;background:#e8e0d2}
 .euc b{display:block;font-size:21px;margin:12px 0 4px;line-height:1.2}.euc span{display:block;font-size:15px;color:#4a4540}.euc i{display:block;font-style:normal;color:#7A5A1E;font-size:14px;margin-top:4px}
-@media(max-width:900px){.eurow{grid-template-columns:repeat(2,1fr)}.eublk{grid-template-columns:1fr}.euc{grid-template-columns:repeat(2,1fr)}.euhero{min-height:320px}}
+.eublk{padding:30px;border-radius:22px;background:var(--bg);border-left:8px solid var(--ac)}
+.eublk .k{color:var(--ac)!important}.eublk h2 em{color:var(--ac)!important}
+.eublk .euc b,.eublk .euc h3{color:#1f1a17}
+.eublk.c0{--bg:#fbe3df;--ac:#b8321c}.eublk.c1{--bg:#dfeaf8;--ac:#1f5fa8}.eublk.c2{--bg:#e2f1df;--ac:#2f7a2a}
+.eublk.c3{--bg:#fbf0d6;--ac:#a86a00}.eublk.c4{--bg:#ece2f6;--ac:#6b3fa0}.eublk.c5{--bg:#dcf2f0;--ac:#137a72}
+@media(max-width:900px){.eublk{padding:20px}.eurow{grid-template-columns:repeat(2,1fr)}.eublk{grid-template-columns:1fr}.euc{grid-template-columns:repeat(2,1fr)}.euhero{min-height:320px}}
 </style>'''
 EU_URL='https://www.angkorlens.com/europe.html'; SF_URLS.append(EU_URL)
 ALL=[]
@@ -64,11 +69,12 @@ for k,nm,kmn in ALLC:
         row+=f'<a href="#eu-{ci["key"]}"><img loading="lazy" src="{img(f"eu-{ci["key"]}-{p0["key"]}-1.jpg",600)[0]}" alt="{html.escape(nm)}"><b>{html.escape(nm)}</b><i>{html.escape(kmn)} · {html.escape(" · ".join(x["name"] for x in have[k]["cities"]))}</i></a>'
     else:
         row+=f'<a class="eusoon" href="#" onclick="return false"><img loading="lazy" src="{img(EU["hero"],600)[0]}" alt="{html.escape(nm)}"><b>{html.escape(nm)}</b><i>{html.escape(kmn)} · Photos coming soon</i></a>'
-blocks=''
+blocks='';_bi=-1
 for c in EU['countries']:
     for ci in c['cities']:
+        _bi+=1
         cards=''.join(f'<a href="/{eufile(ci,p)}"><img loading="lazy" src="{img(f"eu-{ci["key"]}-{p["key"]}-1.jpg",600)[0]}" alt="{html.escape(p["name"])}, {html.escape(ci["name"])}"><b>{html.escape(p["name"])}</b><span>{html.escape(p["short"])}</span><i>{html.escape(p["km"])}</i></a>' for p in ci['places'])
-        blocks+=f'''<section class="eublk" id="eu-{ci['key']}"><div><div class="k">{html.escape(c['name'].upper())}</div><h2>Must-See <em>{html.escape(ci['name'])}</em></h2>
+        blocks+=f'''<section class="eublk c{_bi%6}" id="eu-{ci['key']}"><div><div class="k">{html.escape(c['name'].upper())}</div><h2>Must-See <em>{html.escape(ci['name'])}</em></h2>
 <p>{html.escape(ci['intro'])}</p><p class="kmtxt">{html.escape(ci['introkm'])}</p></div><div class="euc">{cards}</div></section>'''
 hd='Photographs of Europe by Samnang Loy: Amsterdam, Zaandam, the Rhine castles, Strasbourg and Basel, with history in English and Khmer.'
 ld={"@context":"https://schema.org","@type":"CollectionPage","name":"Europe Through My Lens","description":hd,"url":EU_URL,
