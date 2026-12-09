@@ -3,18 +3,6 @@ EU=json.load(open(S+'europe_places.json'))
 _k=PROMO.index('P=[[WS("al-feature-angkor-wat.jpg")');_k=PROMO.index('];',_k)+2
 PROMO=PROMO[:_k]+'\nif(/^[/]europe/.test(location.pathname))P=[[WS("eu-strasbourg-cathedral-1.jpg"),"Strasbourg Cathedral","/europe-strasbourg-cathedral.html"],[WS("eu-basel-minster-1.jpg"),"Basel Minster","/europe-basel-basel-minster.html"],[WS("eu-amsterdam-canals-1.jpg"),"Amsterdam canals","/europe-amsterdam-canal-ring.html"],[WS("eu-middle-rhine-marksburg-1.jpg"),"Marksburg Castle","/europe-middle-rhine-marksburg-castle.html"],[WS("eu-strasbourg-river-1.jpg"),"Strasbourg, River Ill","/europe-strasbourg-river-ill.html"],[WS("eu-zaandam-gracht-1.jpg"),"Zaandam","/europe-zaandam-gedempte-gracht.html"],[WS("eu-basel-rathaus-1.jpg"),"Basel Town Hall","/europe-basel-basel-town-hall.html"],[WS("eu-strasbourg-christmas-1.jpg"),"Strasbourg Christmas Market","/europe-strasbourg-christmas-market.html"],[WS("eu-middle-rhine-martinsburg-1.jpg"),"Martinsburg Castle","/europe-middle-rhine-martinsburg-castle.html"],[WS("eu-amsterdam-canals-3.jpg"),"Amsterdam canals","/europe-amsterdam-canal-ring.html"],[WS("eu-strasbourg-saintpierre-4.jpg"),"Saint-Pierre-le-Jeune","/europe-strasbourg-saint-pierre-le-jeune-catholic-church.html"],[WS("eu-basel-spalentor-1.jpg"),"Spalentor, Basel","/europe-basel-spalentor-gate.html"]];'+PROMO[_k:]
 EUCSS='''<style>main{max-width:1400px}
-html,body{overflow-x:hidden}
-.euhero{position:relative;overflow:hidden;width:100vw;margin:6px 0 34px calc(50% - 50vw);height:100vh;height:100svh;min-height:480px;display:flex;align-items:flex-end;background:#151515}
-.euhero img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transform:scale(1.08);transition:opacity 1.8s ease;will-change:transform,opacity}
-.euhero img.on{opacity:1;animation:eukb 9s ease-out forwards}
-@keyframes eukb{from{transform:scale(1)}to{transform:scale(1.08)}}
-@media(prefers-reduced-motion:reduce){.euhero img,.euhero img.on{animation:none;transform:none}}
-.euhero:after{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(180deg,rgba(0,0,0,.05) 45%,rgba(0,0,0,.62))}
-.euhero div{position:relative;z-index:2;padding:34px max(34px,calc(50vw - 670px));color:#fff;max-width:1100px}
-.euhero small{letter-spacing:.2em;font-weight:700;font-size:13px}
-.euhero h1{color:#fff;margin:6px 0 4px;font-size:clamp(38px,6vw,72px);line-height:1}
-.euhero h1 em{font-family:Georgia,serif;color:#F2B880}
-.euhero p{margin:10px 0 0;font-size:18px}
 .eurow{display:grid;grid-template-columns:repeat(5,1fr);gap:16px;margin:0 0 44px}
 .eurow a{text-decoration:none;color:#221F1C}.eurow img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:12px;display:block;background:#e8e0d2}
 .eurow b{display:block;font-size:22px;margin-top:8px}.eurow i{font-style:normal;color:#7A5A1E;font-size:14px}
@@ -31,7 +19,7 @@ html,body{overflow-x:hidden}
 .eublk .euc b,.eublk .euc h3{color:#1f1a17}
 .eublk.c0{--bg:#fbe3df;--ac:#b8321c}.eublk.c1{--bg:#dfeaf8;--ac:#1f5fa8}.eublk.c2{--bg:#e2f1df;--ac:#2f7a2a}
 .eublk.c3{--bg:#fbf0d6;--ac:#a86a00}.eublk.c4{--bg:#ece2f6;--ac:#6b3fa0}.eublk.c5{--bg:#dcf2f0;--ac:#137a72}.eublk.c6{--bg:#fde4ef;--ac:#b0306a}.eublk.c7{--bg:#e6ebef;--ac:#34566b}.eublk.c8{--bg:#fdeadb;--ac:#c2551a}.eublk.c9{--bg:#e4f3e6;--ac:#4a7a1d}
-@media(max-width:900px){.eublk{padding:20px}.eurow{grid-template-columns:repeat(2,1fr)}.eublk{grid-template-columns:1fr}.euhero div{padding:24px}}
+@media(max-width:900px){.eublk{padding:20px}.eurow{grid-template-columns:repeat(2,1fr)}.eublk{grid-template-columns:1fr}}
 </style>'''
 EU_URL='https://www.angkorlens.com/europe.html'; SF_URLS.append(EU_URL)
 ALL=[]
@@ -81,14 +69,12 @@ for c in EU['countries']:
         blocks+=f'''<section class="eublk c{_cc}" id="eu-{ci['key']}"><div><div class="k">{html.escape(c['name'].upper())}</div><h2>Must-See <em>{html.escape(ci['name'])}</em></h2>
 <p>{html.escape(ci['intro'])}</p><p class="kmtxt">{html.escape(ci['introkm'])}</p></div><div class="eusc"><button class="eunav l" aria-label="Scroll left">‹</button><div class="euc">{cards}</div><button class="eunav r" aria-label="Scroll right">›</button></div></section>'''
 _hs=EU.get('hero_slides') or [[EU['hero'],'Europe']]
-HERO_IMGS=''.join((f'<img class="on" src="{img(f,1920)[0]}" alt="{html.escape(a)}" fetchpriority="high">' if i==0 else f'<img data-src="{img(f,1920)[0]}" alt="{html.escape(a)}">') for i,(f,a) in enumerate(_hs))
-HERO_JS='<script>(function(){var s=document.querySelectorAll(".euhero img"),i=0;if(s.length<2)return;function ld(k){var m=s[k];if(m.dataset.src&&!m.src){m.src=m.dataset.src}}ld(1);setInterval(function(){var n=(i+1)%s.length;ld(n);ld((n+1)%s.length);if(!s[n].complete)return;s[i].classList.remove("on");void s[n].offsetWidth;s[n].classList.add("on");i=n},6500)})()</script>'
 hd='Photographs of Europe by Samnang Loy: Amsterdam, Antwerp, Cologne, Breisach, the German castles, Strasbourg and Basel, with history in English and Khmer.'
 ld={"@context":"https://schema.org","@type":"CollectionPage","name":"Europe Through My Lens","description":hd,"url":EU_URL,
     "hasPart":[{"@type":"TouristAttraction","name":p['name'],"url":'https://www.angkorlens.com/'+eufile(ci,p)} for (c,ci,p) in ALL]}
-out['europe.html']=head('Europe Through My Lens – Photos | AngkorLens',hd,EU_URL,img(EU['hero'],1200)[0],ld)+EUCSS+f'''
+out['europe.html']=head('Europe Through My Lens – Photos | AngkorLens',hd,EU_URL,img(EU['hero'],1200)[0],ld)+EUCSS+HERO_CSS+f'''
 <p class="crumb"><a href="/">Home</a> › Europe</p>
-<section class="euhero">{HERO_IMGS}<div><small>EXPLORE</small><h1>Welcome to <em>Europe</em></h1><p>Rivers, cathedrals and old cities from the Netherlands to Switzerland, photographed by Samnang Loy.<br>ទន្លេ វិហារ និងទីក្រុងចាស់ៗ ពីប្រទេសហូឡង់ ដល់ប្រទេសស្វីស។</p></div></section>
+{hero_html(_hs,'Europe','Rivers, cathedrals and old cities from the Netherlands to Switzerland, photographed by Samnang Loy.<br>ទន្លេ វិហារ និងទីក្រុងចាស់ៗ ពីប្រទេសហូឡង់ ដល់ប្រទេសស្វីស។')}
 <div class="eurow">{row}</div>
 {blocks}
 <a class="cta" href="/">← Back to AngkorLens</a></main><footer>© AngkorLens · Samnang Loy</footer><script>document.querySelectorAll(".eusc").forEach(function(w){{var c=w.querySelector(".euc");function st(){{var l=w.querySelector(".l"),r=w.querySelector(".r");l.style.display=c.scrollLeft>5?"":"none";r.style.display=c.scrollLeft+c.clientWidth<c.scrollWidth-5?"":"none"}}w.querySelector(".l").onclick=function(){{c.scrollBy({{left:-c.clientWidth*0.8}})}};w.querySelector(".r").onclick=function(){{c.scrollBy({{left:c.clientWidth*0.8}})}};c.addEventListener("scroll",st);addEventListener("resize",st);st()}})</script>{HERO_JS}</body></html>'''

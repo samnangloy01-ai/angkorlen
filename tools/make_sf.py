@@ -41,6 +41,26 @@ for j,p in enumerate(SF):
 <a class="cta" href="/san-francisco.html">← All San Francisco places</a>
 <h2 style="font-family:Georgia,serif;margin-top:34px">More in San Francisco</h2><nav class="more">{more}</nav>
 </main><footer>© AngkorLens · Samnang Loy</footer>'''+LB+'</body></html>'
+# Shared full-screen moving banner (owner 2026-12-09: Europe, San Francisco and Reno look the same)
+HERO_CSS='''<style>html,body{overflow-x:hidden}
+.euhero{position:relative;overflow:hidden;width:100vw;margin:6px 0 34px calc(50% - 50vw);height:100vh;height:100svh;min-height:480px;display:flex;align-items:flex-end;background:#151515}
+.euhero img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transform:scale(1.08);transition:opacity 1.8s ease;will-change:transform,opacity}
+.euhero img.on{opacity:1;animation:eukb 9s ease-out forwards}
+@keyframes eukb{from{transform:scale(1)}to{transform:scale(1.08)}}
+@media(prefers-reduced-motion:reduce){.euhero img,.euhero img.on{animation:none;transform:none}}
+.euhero:after{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(180deg,rgba(0,0,0,.05) 45%,rgba(0,0,0,.62))}
+.euhero div{position:relative;z-index:2;padding:34px max(34px,calc(50vw - 670px));color:#fff;max-width:1100px}
+.euhero small{letter-spacing:.2em;font-weight:700;font-size:13px}
+.euhero h1{color:#fff;margin:6px 0 4px;font-size:clamp(38px,6vw,72px);line-height:1}
+.euhero h1 em{font-family:Georgia,serif;color:#F2B880}
+.euhero p{margin:10px 0 0;font-size:18px}
+@media(max-width:900px){.euhero div{padding:24px}}
+</style>'''
+HERO_JS='<script>(function(){var s=document.querySelectorAll(".euhero img"),i=0;if(s.length<2)return;function ld(k){var m=s[k];if(m.dataset.src&&!m.src){m.src=m.dataset.src}}ld(1);setInterval(function(){var n=(i+1)%s.length;ld(n);ld((n+1)%s.length);if(!s[n].complete)return;s[i].classList.remove("on");void s[n].offsetWidth;s[n].classList.add("on");i=n},6500)})()</script>'
+def hero_html(slides,name,ptext):
+    ims=''.join((f'<img class="on" src="{img(f,1920)[0]}" alt="{html.escape(a)}" fetchpriority="high">' if i==0 else f'<img data-src="{img(f,1920)[0]}" alt="{html.escape(a)}">') for i,(f,a) in enumerate(slides))
+    return f'<section class="euhero">{ims}<div><small>EXPLORE</small><h1>Welcome to <em>{html.escape(name)}</em></h1><p>{ptext}</p></div></section>'
+SF_SLIDES=[["sf-goldengate-1.jpg","The Golden Gate Bridge"],["sf-painted-1.jpg","The Painted Ladies and the city skyline"],["sf-coit-5.jpg","Downtown San Francisco from Coit Tower"],["sf-lombard-3.jpg","Lombard Street"],["sf-palace-1.jpg","Palace of Fine Arts"],["sf-cityhall-14.jpg","San Francisco City Hall lit up at night"],["sf-teagarden-1.jpg","Japanese Tea Garden"],["sf-goldengate-13.jpg","The Golden Gate Bridge"]]
 cards=''.join(f'<a class="c" href="/san-francisco-{p["slug"]}.html"><img loading="lazy" src="{img(f"sf-{p["key"]}-1.jpg",480)[0]}" alt="{html.escape(p["name"])}, San Francisco"><b>{html.escape(p["name"])}</b><i>{html.escape(p["km"])}</i><span>{html.escape(p["sub"])} · {p["n"]} photos</span></a>' for p in SF)
 hd='Photographs of San Francisco by Samnang Loy: Golden Gate Bridge, Painted Ladies, Lombard Street, Chinatown, City Hall, Palace of Fine Arts and more, in English and Khmer.'
 ld={"@context":"https://schema.org","@type":"CollectionPage","name":"San Francisco Through My Lens","description":hd,"url":SF_URLS[0],
@@ -48,11 +68,10 @@ ld={"@context":"https://schema.org","@type":"CollectionPage","name":"San Francis
 out['san-francisco.html']=head('San Francisco Through My Lens – Photos of 15 Places | AngkorLens',hd,SF_URLS[0],img('sf-goldengate-1.jpg',1200)[0],ld)+f'''
 <style>main{{max-width:1500px}}.list{{grid-template-columns:repeat(4,1fr);gap:18px}}.c img{{height:auto;aspect-ratio:4/3}}.c b{{font-size:19px}}
 @media(max-width:900px){{.list{{grid-template-columns:repeat(2,1fr);gap:12px}}.c b{{font-size:16px}}}}</style>
-<p class="crumb"><a href="/">Home</a> › San Francisco</p>
-<h1>San Francisco Through My Lens</h1><p class="km">សាន់ហ្វ្រាន់ស៊ីស្កូ តាមកែវថតរបស់ខ្ញុំ</p>
-<p class="sub">{len(SF)} places in San Francisco, California, photographed by Samnang Loy. Tap a place to see its photos and story in English and Khmer.<br>ចុចលើកន្លែងណាមួយ ដើម្បីមើលរូបថត និងរឿងរ៉ាវជាភាសាអង់គ្លេស និងខ្មែរ។</p>
+{HERO_CSS}<p class="crumb"><a href="/">Home</a> › San Francisco</p>
+{hero_html(SF_SLIDES,'San Francisco','<strong>San Francisco Through My Lens</strong> · សាន់ហ្វ្រាន់ស៊ីស្កូ តាមកែវថតរបស់ខ្ញុំ<br>'+str(len(SF))+' places in San Francisco, California, photographed by Samnang Loy. Tap a place to see its photos and story in English and Khmer.<br>ចុចលើកន្លែងណាមួយ ដើម្បីមើលរូបថត និងរឿងរ៉ាវជាភាសាអង់គ្លេស និងខ្មែរ។')}
 <div class="list">{cards}</div>
-<a class="cta" href="/">← Back to AngkorLens</a></main><footer>© AngkorLens · Samnang Loy</footer></body></html>'''
+<a class="cta" href="/">← Back to AngkorLens</a></main><footer>© AngkorLens · Samnang Loy</footer>{HERO_JS}</body></html>'''
 
 exec(open(S+'make_reno.py').read())
 exec(open(S+'make_europe.py').read())
