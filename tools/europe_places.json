@@ -718,6 +718,202 @@
        "src": "My own visit."
       }
      ]
+    },
+    {
+     "key": "breisach",
+     "name": "Breisach am Rhein",
+     "km": "ប្រៃសាក",
+     "region": "Baden-Württemberg, Germany",
+     "intro": "Breisach stands on a rocky hill beside the Rhine, on the border with France. Its great minster looks out over the old town, the Kaiserstuhl vineyards and the Black Forest.",
+     "introkm": "ទីក្រុងប្រៃសាក ឈរលើភ្នំថ្មក្បែរទន្លេរ៉ាំង នៅព្រំដែនជាមួយប្រទេសបារាំង។ វិហារធំរបស់វាមើលចុះមកលើទីក្រុងចាស់ ចម្ការទំពាំងបាយជូរ Kaiserstuhl និងព្រៃខ្មៅ (Black Forest)។",
+     "places": [
+      {
+       "key": "munster",
+       "slug": "st-stephansmunster",
+       "n": 8,
+       "name": "St. Stephansmünster",
+       "km": "វិហារ St. Stephansmünster",
+       "sub": "Minster of St. Stephen · 12th–15th century",
+       "short": "Breisach's landmark: a Romanesque and Gothic church on the hilltop, with two different towers beside its choir.",
+       "shortkm": "និមិត្តសញ្ញារបស់ប្រៃសាក៖ វិហាររចនាបថរ៉ូម៉ាណេស្ក និងហ្គោធិក លើកំពូលភ្នំ ដែលមានប៉មពីរខុសគ្នានៅសងខាងផ្នែកខាងក្នុង។",
+       "facts": [
+        [
+         "Built",
+         "Late 12th to 15th century"
+        ],
+        [
+         "Style",
+         "Romanesque and Gothic"
+        ],
+        [
+         "Inside",
+         "Schongauer's Last Judgement (1488–91), carved high altar (1523–26)"
+        ],
+        [
+         "War damage",
+         "Heavily damaged 1945, rebuilt by 1956"
+        ]
+       ],
+       "d": [
+        "St. Stephansmünster is the landmark of Breisach. It was built from the late 12th century into the 15th century: the nave, transept and the two towers beside the choir are Romanesque, while the high choir is Gothic. The two towers are different from each other.",
+        "Inside are the huge wall painting of the Last Judgement by Martin Schongauer, painted between about 1488 and 1491, and a carved high altar finished in 1526 by a master who signed only with the initials H.L.",
+        "During the Second World War much of Breisach was destroyed, and the minster was heavily damaged in 1945. Rebuilding took until 1956.",
+        "In my photographs: the two towers rising above the colourful houses of the lower town; a close view of the towers and the Gothic choir; the long south side with its tall Gothic window and red sandstone corners; the Romanesque tower with its clock seen from below; and the square in front of the church on a bright summer day."
+       ],
+       "dk": [
+        "វិហារ St. Stephansmünster ជានិមិត្តសញ្ញារបស់ប្រៃសាក។ វាត្រូវបានសាងសង់ពីចុងសតវត្សទី ១២ ដល់សតវត្សទី ១៥៖ ផ្នែកកណ្តាល និងប៉មពីរនៅសងខាងផ្នែកខាងក្នុងជារចនាបថរ៉ូម៉ាណេស្ក ចំណែកផ្នែកខាងក្នុងខ្ពស់ (choir) ជារចនាបថហ្គោធិក។ ប៉មទាំងពីរមានរូបរាងខុសគ្នា។",
+        "នៅខាងក្នុងមានគំនូរជញ្ជាំងដ៏ធំ \"ការវិនិច្ឆ័យចុងក្រោយ\" របស់វិចិត្រករ Martin Schongauer គូរប្រហែលឆ្នាំ ១៤៨៨–១៤៩១ និងអាសនៈចម្លាក់ឈើធំ បញ្ចប់នៅឆ្នាំ ១៥២៦ ដោយជាងម្នាក់ដែលចុះហត្ថលេខាត្រឹមអក្សរ H.L.។",
+        "ក្នុងសង្គ្រាមលោកលើកទីពីរ ទីក្រុងប្រៃសាកភាគច្រើនត្រូវបានបំផ្លាញ ហើយវិហារត្រូវខូចខាតធ្ងន់ធ្ងរនៅឆ្នាំ ១៩៤៥។ ការសាងសង់ឡើងវិញបានចប់នៅឆ្នាំ ១៩៥៦។",
+        "ក្នុងរូបថតរបស់ខ្ញុំ៖ ប៉មទាំងពីរខ្ពស់ពីលើផ្ទះចម្រុះពណ៌នៃទីក្រុងខាងក្រោម រូបជិតនៃប៉ម និងផ្នែកហ្គោធិក ជញ្ជាំងខាងត្បូងវែងជាមួយបង្អួចហ្គោធិកខ្ពស់ និងជ្រុងថ្មភក់ក្រហម ប៉មរ៉ូម៉ាណេស្កដែលមាននាឡិកាមើលពីក្រោម និងទីលានមុខវិហារនៅថ្ងៃរដូវក្តៅ។"
+       ],
+       "src": "Wikipedia, \"Breisach\"; ADAC; Lonely Planet; maqnify (Breisach Minster); Münsterbauverein Breisach, \"unser Münster\"."
+      },
+      {
+       "key": "gate",
+       "slug": "gutgesellentor",
+       "n": 3,
+       "name": "Gutgesellentor",
+       "km": "ទ្វារក្រុង Gutgesellentor",
+       "sub": "City gate · first named 1319",
+       "short": "A tall medieval stone gate tower at the foot of the minster hill.",
+       "shortkm": "ប៉មទ្វារក្រុងថ្មខ្ពស់ពីយុគកណ្តាល នៅជើងភ្នំវិហារ។",
+       "facts": [
+        [
+         "First mentioned",
+         "1319"
+        ],
+        [
+         "Leads to",
+         "The climb up the Münsterberg"
+        ]
+       ],
+       "d": [
+        "The Gutgesellentor is the gate at the start of the climb up the Münsterberg, the hill of the minster. It is first mentioned in 1319.",
+        "According to local history, in 1415 the antipope John XXIII was arrested here after he fled from the Council of Constance to Breisach. Today the gate houses a guild room and a museum of the Breisach carnival guild.",
+        "In my photographs: the dark stone tower with its small corner turret and iron wall anchors, the cobbled street seen through the arch, and the gate across the square from a café terrace, with a bicycle in front."
+       ],
+       "dk": [
+        "Gutgesellentor ជាទ្វារនៅចំណុចចាប់ផ្តើមឡើងភ្នំ Münsterberg ដែលជាភ្នំរបស់វិហារ។ ឈ្មោះវាត្រូវបានកត់ត្រាជាលើកដំបូងនៅឆ្នាំ ១៣១៩។",
+        "តាមប្រវត្តិក្នុងតំបន់ នៅឆ្នាំ ១៤១៥ សម្តេចប៉ាបក្លែង (antipope) John XXIII ត្រូវបានចាប់ខ្លួននៅទីនេះ ក្រោយពេលគាត់រត់ចេញពីមហាសន្និបាត Constance មកប្រៃសាក។ សព្វថ្ងៃ ទ្វារនេះមានបន្ទប់សមាគម និងសារមន្ទីរសមាគមពិធីបុណ្យរបាំបិទមុខនៃប្រៃសាក។",
+        "ក្នុងរូបថតរបស់ខ្ញុំ៖ ប៉មថ្មពណ៌ខ្មៅដែលមានប៉មតូចនៅជ្រុង និងដែកភ្ជាប់ជញ្ជាំង ផ្លូវក្រាលថ្មមើលកាត់ក្លោងទ្វារ និងទ្វារមើលកាត់ទីលានពីរានហាលហាងកាហ្វេ ដែលមានកង់នៅខាងមុខ។"
+       ],
+       "src": "Komoot, \"Gutgesellentor (Breisach City Gate)\"; Google Arts & Culture."
+      },
+      {
+       "key": "tower",
+       "slug": "upper-gate-tower",
+       "n": 4,
+       "name": "Gate Tower on the Minster Hill",
+       "km": "ប៉មទ្វារលើភ្នំវិហារ",
+       "sub": "Old town walls",
+       "short": "A white gate tower with dark stone corners and coats of arms, on the old wall at the top of the hill.",
+       "shortkm": "ប៉មទ្វារពណ៌សដែលមានជ្រុងថ្មខ្មៅ និងនិមិត្តសញ្ញា នៅលើកំពែងចាស់លើកំពូលភ្នំ។",
+       "facts": [
+        [
+         "Where",
+         "Top of the Münsterberg, on the old wall"
+        ]
+       ],
+       "d": [
+        "On the cobbled lane along the old wall at the top of the hill stands a white gate tower with dark stone corners, a pointed arch and painted coats of arms. From the wall beside it there is a wide view over the lower town to the Eckartsberg and the Black Forest. I could not confirm the name of this tower, so I have not given one here.",
+        "In my photographs: the tower at the top of the steep cobbled lane, people walking through the arch, the green and yellow houses beside it, and the view from the wall walk."
+       ],
+       "dk": [
+        "នៅលើផ្លូវក្រាលថ្មតាមកំពែងចាស់ លើកំពូលភ្នំ មានប៉មទ្វារពណ៌សដែលមានជ្រុងថ្មខ្មៅ ក្លោងទ្វារស្រួច និងនិមិត្តសញ្ញាលាបពណ៌។ ពីកំពែងក្បែរនោះ អាចមើលឃើញទេសភាពធំទូលាយលើទីក្រុងខាងក្រោម ទៅកាន់ភ្នំ Eckartsberg និងព្រៃខ្មៅ។ ខ្ញុំមិនអាចបញ្ជាក់ឈ្មោះប៉មនេះបានទេ ដូច្នេះខ្ញុំមិនដាក់ឈ្មោះ។",
+        "ក្នុងរូបថតរបស់ខ្ញុំ៖ ប៉មនៅកំពូលផ្លូវក្រាលថ្មចោត មនុស្សដើរកាត់ក្លោងទ្វារ ផ្ទះពណ៌បៃតង និងលឿងក្បែរនោះ និងទេសភាពពីផ្លូវដើរលើកំពែង។"
+       ],
+       "src": "My own visit."
+      },
+      {
+       "key": "eckartsberg",
+       "slug": "eckartsberg",
+       "n": 4,
+       "name": "Eckartsberg",
+       "km": "ភ្នំ Eckartsberg",
+       "sub": "Second hill of Breisach",
+       "short": "A small rocky hill with old castle walls, a tall pine tree and vineyards, facing the minster hill.",
+       "shortkm": "ភ្នំថ្មតូចមួយដែលមានកំពែងប្រាសាទចាស់ ដើមស្រល់ខ្ពស់ និងចម្ការទំពាំងបាយជូរ ទល់មុខភ្នំវិហារ។",
+       "facts": [
+        [
+         "Fortified",
+         "Part of the town walls from the 14th century"
+        ],
+        [
+         "Today",
+         "Ruined walls, vineyard and viewpoint"
+        ]
+       ],
+       "d": [
+        "The Eckartsberg is Breisach's second hill, north of the minster hill. From the 14th century it was included in the town's fortifications, and part of that wall can still be seen on its west side.",
+        "Today the top of the hill holds the ruined walls of old fortifications, a tall pine tree and a flag, with vineyards on its slopes.",
+        "In my photographs: the ruined walls and the pine on top of the rocky hill, seen across the red roofs of the town with the Black Forest mountains behind."
+       ],
+       "dk": [
+        "Eckartsberg ជាភ្នំទីពីររបស់ប្រៃសាក នៅខាងជើងភ្នំវិហារ។ ចាប់ពីសតវត្សទី ១៤ វាត្រូវបានបញ្ចូលក្នុងកំពែងការពារទីក្រុង ហើយផ្នែកខ្លះនៃកំពែងនោះនៅតែឃើញនៅខាងលិចរបស់វា។",
+        "សព្វថ្ងៃ លើកំពូលភ្នំមានកំពែងបាក់បែកនៃបន្ទាយចាស់ ដើមស្រល់ខ្ពស់ និងទង់ ហើយមានចម្ការទំពាំងបាយជូរនៅជម្រាល។",
+        "ក្នុងរូបថតរបស់ខ្ញុំ៖ កំពែងបាក់បែក និងដើមស្រល់លើកំពូលភ្នំថ្ម មើលកាត់ដំបូលក្រហមនៃទីក្រុង ដែលមានភ្នំព្រៃខ្មៅនៅពីក្រោយ។"
+       ],
+       "src": "Historical Marker Database, \"Der Eckartsberg im 17. Jahrhundert\"."
+      },
+      {
+       "key": "streets",
+       "slug": "old-town-streets",
+       "n": 4,
+       "name": "Old Town Streets",
+       "km": "ផ្លូវក្នុងទីក្រុងចាស់",
+       "sub": "Up and down the hill",
+       "short": "Steep cobbled streets of colourful houses running down from the minster hill.",
+       "shortkm": "ផ្លូវក្រាលថ្មចោតៗ ដែលមានផ្ទះចម្រុះពណ៌ ចុះពីភ្នំវិហារ។",
+       "facts": [
+        [
+         "Getting around",
+         "On foot, steep cobbles"
+        ]
+       ],
+       "d": [
+        "Steep cobbled streets lead down from the minster hill to the lower town. Their houses are painted yellow, orange, pink and green, with shutters and flower boxes.",
+        "In my photographs: the cobbled street running downhill between colourful houses towards an old orange gate tower with dark stone corners, with the Black Forest on the horizon. I believe this is the town side of the Gutgesellentor, but I have not confirmed it."
+       ],
+       "dk": [
+        "ផ្លូវក្រាលថ្មចោតៗចុះពីភ្នំវិហារទៅទីក្រុងខាងក្រោម។ ផ្ទះរបស់វាលាបពណ៌លឿង ទឹកក្រូច ផ្កាឈូក និងបៃតង ដែលមានបង្អួចបិទ និងប្រអប់ផ្កា។",
+        "ក្នុងរូបថតរបស់ខ្ញុំ៖ ផ្លូវក្រាលថ្មចុះតាមជម្រាលរវាងផ្ទះចម្រុះពណ៌ ឆ្ពោះទៅប៉មទ្វារចាស់ពណ៌ទឹកក្រូចដែលមានជ្រុងថ្មខ្មៅ ហើយមានព្រៃខ្មៅនៅជើងមេឃ។ ខ្ញុំគិតថាវាជាខាងក្នុងនៃទ្វារ Gutgesellentor ប៉ុន្តែមិនទាន់បានបញ្ជាក់។"
+       ],
+       "src": "My own visit."
+      },
+      {
+       "key": "views",
+       "slug": "views-from-the-minster-hill",
+       "n": 15,
+       "name": "Views from the Minster Hill",
+       "km": "ទេសភាពពីភ្នំវិហារ",
+       "sub": "Rooftops, Black Forest and the Rhine",
+       "short": "A sea of red and brown roofs below the minster, with the Black Forest, the Kaiserstuhl and the Rhine all around.",
+       "shortkm": "សមុទ្រដំបូលក្រហម និងត្នោតនៅក្រោមវិហារ ព័ទ្ធជុំវិញដោយព្រៃខ្មៅ ភ្នំ Kaiserstuhl និងទន្លេរ៉ាំង។",
+       "facts": [
+        [
+         "East",
+         "Black Forest mountains"
+        ],
+        [
+         "North",
+         "Kaiserstuhl vineyards"
+        ],
+        [
+         "West",
+         "The Rhine and France"
+        ]
+       ],
+       "d": [
+        "From the walls and gardens around the minster you can see in every direction: east across the plain to the Black Forest, north to the vineyards of the Kaiserstuhl hills, and west over the Rhine towards France.",
+        "In my photographs: the steep tiled roofs of the lower town in summer sun, the Eckartsberg with its pine tree, gardens and fruit trees on the hillside, the Kaiserstuhl vineyards, and the Rhine with a river cruise ship moored on its bank."
+       ],
+       "dk": [
+        "ពីកំពែង និងសួនជុំវិញវិហារ អ្នកអាចមើលឃើញគ្រប់ទិស៖ ខាងកើតឆ្លងវាលទំនាបទៅព្រៃខ្មៅ ខាងជើងទៅចម្ការទំពាំងបាយជូរលើភ្នំ Kaiserstuhl និងខាងលិចឆ្លងទន្លេរ៉ាំងទៅប្រទេសបារាំង។",
+        "ក្នុងរូបថតរបស់ខ្ញុំ៖ ដំបូលក្បឿងចោតនៃទីក្រុងខាងក្រោមក្នុងពន្លឺថ្ងៃរដូវក្តៅ ភ្នំ Eckartsberg ជាមួយដើមស្រល់ សួន និងដើមឈើហូបផ្លែលើជម្រាលភ្នំ ចម្ការទំពាំងបាយជូរ Kaiserstuhl និងទន្លេរ៉ាំងដែលមាននាវាទេសចរណ៍ចតនៅច្រាំង។"
+       ],
+       "src": "My own visit."
+      }
+     ]
     }
    ]
   },

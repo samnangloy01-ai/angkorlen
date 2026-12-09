@@ -26,7 +26,7 @@ EUCSS='''<style>main{max-width:1400px}
 .eublk .k{color:var(--ac)!important}.eublk h2 em{color:var(--ac)!important}
 .eublk .euc b,.eublk .euc h3{color:#1f1a17}
 .eublk.c0{--bg:#fbe3df;--ac:#b8321c}.eublk.c1{--bg:#dfeaf8;--ac:#1f5fa8}.eublk.c2{--bg:#e2f1df;--ac:#2f7a2a}
-.eublk.c3{--bg:#fbf0d6;--ac:#a86a00}.eublk.c4{--bg:#ece2f6;--ac:#6b3fa0}.eublk.c5{--bg:#dcf2f0;--ac:#137a72}.eublk.c6{--bg:#fde4ef;--ac:#b0306a}.eublk.c7{--bg:#e6ebef;--ac:#34566b}
+.eublk.c3{--bg:#fbf0d6;--ac:#a86a00}.eublk.c4{--bg:#ece2f6;--ac:#6b3fa0}.eublk.c5{--bg:#dcf2f0;--ac:#137a72}.eublk.c6{--bg:#fde4ef;--ac:#b0306a}.eublk.c7{--bg:#e6ebef;--ac:#34566b}.eublk.c8{--bg:#fdeadb;--ac:#c2551a}.eublk.c9{--bg:#e4f3e6;--ac:#4a7a1d}
 @media(max-width:900px){.eublk{padding:20px}.eurow{grid-template-columns:repeat(2,1fr)}.eublk{grid-template-columns:1fr}.euhero{min-height:320px}}
 </style>'''
 EU_URL='https://www.angkorlens.com/europe.html'; SF_URLS.append(EU_URL)
@@ -74,9 +74,9 @@ for c in EU['countries']:
     for ci in c['cities']:
         _bi+=1
         cards=''.join(f'<a href="/{eufile(ci,p)}"><img loading="lazy" src="{img(f"eu-{ci["key"]}-{p["key"]}-1.jpg",600)[0]}" alt="{html.escape(p["name"])}, {html.escape(ci["name"])}"><b>{html.escape(p["name"])}</b><span>{html.escape(p["short"])}</span><i>{html.escape(p["km"])}</i></a>' for p in ci['places'])
-        blocks+=f'''<section class="eublk c{_bi%8}" id="eu-{ci['key']}"><div><div class="k">{html.escape(c['name'].upper())}</div><h2>Must-See <em>{html.escape(ci['name'])}</em></h2>
+        blocks+=f'''<section class="eublk c{_bi%10}" id="eu-{ci['key']}"><div><div class="k">{html.escape(c['name'].upper())}</div><h2>Must-See <em>{html.escape(ci['name'])}</em></h2>
 <p>{html.escape(ci['intro'])}</p><p class="kmtxt">{html.escape(ci['introkm'])}</p></div><div class="eusc"><button class="eunav l" aria-label="Scroll left">‹</button><div class="euc">{cards}</div><button class="eunav r" aria-label="Scroll right">›</button></div></section>'''
-hd='Photographs of Europe by Samnang Loy: Amsterdam, Antwerp, the German castles, Strasbourg and Basel, with history in English and Khmer.'
+hd='Photographs of Europe by Samnang Loy: Amsterdam, Antwerp, Breisach, the German castles, Strasbourg and Basel, with history in English and Khmer.'
 ld={"@context":"https://schema.org","@type":"CollectionPage","name":"Europe Through My Lens","description":hd,"url":EU_URL,
     "hasPart":[{"@type":"TouristAttraction","name":p['name'],"url":'https://www.angkorlens.com/'+eufile(ci,p)} for (c,ci,p) in ALL]}
 out['europe.html']=head('Europe Through My Lens – Photos | AngkorLens',hd,EU_URL,img(EU['hero'],1200)[0],ld)+EUCSS+f'''
