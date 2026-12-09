@@ -1173,7 +1173,7 @@
       {
        "key": "minster",
        "slug": "basel-minster",
-       "n": 5,
+       "n": 18,
        "name": "Basel Minster",
        "km": "វិហារធំបាស៊ែល (Münster)",
        "sub": "Basler Münster · 1019–1500",
@@ -1201,20 +1201,59 @@
         "Basel Minster stands on the hill above the Rhine. It was first a Catholic cathedral and is today a Reformed Protestant church. The first building was consecrated in 1019, and work went on in Romanesque and Gothic styles until about 1500.",
         "The great Basel earthquake of 1356 destroyed its five towers and much of the vaulting. The church was rebuilt afterwards, and the two west towers are named after Saint George and Saint Martin.",
         "The scholar Erasmus of Rotterdam, who died in Basel in 1536, is buried in the church.",
-        "In my photographs: the choir and the two spires seen from across the Rhine, framed by yellow mullein flowers, and a closer view of the patterned tile roof under a blue summer sky."
+        "In my photographs: the choir and the two spires seen from across the Rhine, framed by yellow flowers; the patterned tile roof under a blue summer sky; the Minster high on its terrace above the river, seen from the water; close views of the two lace-like stone spires; the west front on the cobbled Münsterplatz, with the stone horsemen beside the doors; the tower with its sundial seen from the square; and a Christmas market mug held up in front of the tower in winter."
        ],
        "dk": [
         "វិហារធំបាស៊ែល ឈរនៅលើភ្នំតូចមួយពីលើទន្លេរ៉ាំង។ ដំបូងឡើយវាជាវិហារកាតូលិក ហើយសព្វថ្ងៃជាវិហារប្រូតេស្តង់។ អគារដំបូងត្រូវបានសម្ពោធនៅឆ្នាំ ១០១៩ ហើយការសាងសង់បានបន្តតាមរចនាបថរ៉ូម៉ាណេស្ក និងហ្គោធិក រហូតដល់ប្រហែលឆ្នាំ ១៥០០។",
         "រញ្ជួយដីដ៏ធំនៅបាស៊ែលឆ្នាំ ១៣៥៦ បានបំផ្លាញប៉មទាំងប្រាំ និងពិដានជាច្រើន។ វិហារត្រូវបានសាងសង់ឡើងវិញ ហើយប៉មទាំងពីរខាងលិចមានឈ្មោះតាមព្រះនាម Saint George និង Saint Martin។",
         "អ្នកប្រាជ្ញ Erasmus នៃទីក្រុង Rotterdam ដែលបានទទួលមរណភាពនៅបាស៊ែលឆ្នាំ ១៥៣៦ ត្រូវបានបញ្ចុះនៅក្នុងវិហារនេះ។",
-        "ក្នុងរូបថតរបស់ខ្ញុំ៖ ផ្នែកខាងក្រោយ និងកំពូលស្រួចទាំងពីរ មើលពីត្រើយម្ខាងទន្លេរ៉ាំង ដែលមានផ្កាលឿងនៅខាងមុខ និងរូបជិតនៃដំបូលក្បឿងចម្រុះពណ៌ ក្រោមមេឃខៀវរដូវក្តៅ។"
+        "ក្នុងរូបថតរបស់ខ្ញុំ៖ ផ្នែកខាងក្រោយ និងកំពូលស្រួចទាំងពីរមើលពីត្រើយម្ខាងទន្លេរ៉ាំង ដែលមានផ្កាលឿងនៅខាងមុខ ដំបូលក្បឿងចម្រុះពណ៌ក្រោមមេឃខៀវ វិហារខ្ពស់លើរានហាលថ្មពីលើទន្លេ មើលពីលើទឹក រូបជិតនៃកំពូលថ្មចម្លាក់ទាំងពីរ មុខវិហារខាងលិចនៅលើទីលាន Münsterplatz ដែលមានរូបចម្លាក់អ្នកជិះសេះ ប៉មដែលមាននាឡិកាថ្ងៃមើលពីទីលាន និងពែងផ្សារណូអែលលើកនៅមុខប៉មក្នុងរដូវរងា។"
        ],
        "src": "Wikipedia, \"Basel Minster\"; Frommer's; Mahler Foundation."
       },
       {
+       "key": "cloister",
+       "slug": "minster-cloister",
+       "n": 3,
+       "name": "Minster Cloister",
+       "km": "ថែវវិហារធំបាស៊ែល",
+       "sub": "Kreuzgang · 15th century",
+       "short": "A quiet Gothic double cloister beside the Minster, with stone tracery windows around a green garden.",
+       "shortkm": "ថែវហ្គោធិកពីរជាន់ស្ងាត់ស្ងៀមក្បែរវិហារធំ ដែលមានបង្អួចថ្មចម្លាក់ព័ទ្ធជុំវិញសួនបៃតង។",
+       "facts": [
+        [
+         "Built",
+         "15th century"
+        ],
+        [
+         "Great cloister",
+         "1429–1462"
+        ],
+        [
+         "Small cloister",
+         "1467–1487"
+        ],
+        [
+         "Use",
+         "Burial place until the 19th century"
+        ]
+       ],
+       "d": [
+        "On the south side of Basel Minster lies a Gothic double cloister: a large and a small cloister, with a hall between them. The large cloister was built in the late Gothic style between 1429 and 1462, and the small cloister between 1467 and the 1480s.",
+        "The cloister has net vaulting and windows with many kinds of curving stone tracery looking onto the garden. It was used as a burial place, and the custom continued in Reformed Basel until the 19th century, so its walls are lined with grave slabs and memorial plaques.",
+        "In my photographs: the long vaulted walk with carved memorials on the wall and the open gate at the end; the corner of the cloister, with sunlight throwing the shapes of the tracery onto the floor; and the cloister garden with roses, the pink sandstone arches and a small tower with a pointed tile roof."
+       ],
+       "dk": [
+        "នៅខាងត្បូងវិហារធំបាស៊ែល មានថែវហ្គោធិកពីរ៖ ថែវធំមួយ និងថែវតូចមួយ ដែលមានសាលមួយនៅចន្លោះ។ ថែវធំត្រូវបានសាងសង់តាមរចនាបថហ្គោធិកចុងក្រោយ ពីឆ្នាំ ១៤២៩ ដល់ ១៤៦២ ហើយថែវតូចពីឆ្នាំ ១៤៦៧ ដល់ទសវត្សរ៍ ១៤៨០។",
+        "ថែវនេះមានពិដានក្លោងរាងសំណាញ់ និងបង្អួចដែលមានចម្លាក់ថ្មរាងកោងច្រើនបែប បែរមុខទៅសួន។ គេធ្លាប់ប្រើវាជាកន្លែងបញ្ចុះសព ហើយទម្លាប់នេះបានបន្តនៅបាស៊ែលរហូតដល់សតវត្សទី ១៩ ដូច្នេះជញ្ជាំងរបស់វាពោរពេញដោយផ្ទាំងថ្មផ្នូរ និងស្លាករំលឹក។",
+        "ក្នុងរូបថតរបស់ខ្ញុំ៖ ផ្លូវដើរក្រោមពិដានក្លោងវែង ដែលមានផ្ទាំងរំលឹកចម្លាក់នៅលើជញ្ជាំង និងទ្វារបើកនៅចុងផ្លូវ ជ្រុងនៃថែវ ដែលពន្លឺថ្ងៃបញ្ចាំងរូបរាងចម្លាក់បង្អួចលើកម្រាល និងសួនក្នុងថែវដែលមានផ្កាកុលាប ក្លោងថ្មភក់ពណ៌ផ្កាឈូក និងប៉មតូចមួយដែលមានដំបូលក្បឿងស្រួច។"
+       ],
+       "src": "Notre Dame Architecture Library (Basel Cathedral cloister); Komoot, \"Cloister of Basel Minster\"."
+      },
+      {
        "key": "rathaus",
        "slug": "basel-town-hall",
-       "n": 2,
+       "n": 7,
        "name": "Basel Town Hall",
        "km": "សាលាក្រុងបាស៊ែល (Rathaus)",
        "sub": "Rathaus · 1504–1514",
@@ -1241,12 +1280,12 @@
        "d": [
         "Basel joined the Swiss Confederation in 1501. To mark this, the Grand Council decided in 1503 to build a new town hall, and the main building with its three arches was built between 1504 and 1514. The coats of arms of the Swiss cantons on the battlements date from this time.",
         "Hans Holbein the Younger later painted the council chamber. The building was enlarged in 1899–1901, when the tall tower was added. Today the parliament and government of the canton of Basel-Stadt meet here.",
-        "In my photographs: the whole painted front on the Marktplatz with its clock and golden spire, and a close view of the red tower, the golden spire and the figure holding the Basel flag."
+        "In my photographs: the whole painted front on the Marktplatz with its clock and golden spire; the red tower with the figure holding the Basel flag; a close view of the golden spire above the coloured tile roof; the building on a bright autumn day while the square was being repaved; and the red front lit up at night on the empty square."
        ],
        "dk": [
         "បាស៊ែលបានចូលរួមជាមួយសហព័ន្ធស្វីសនៅឆ្នាំ ១៥០១។ ដើម្បីរំលឹកដល់ព្រឹត្តិការណ៍នេះ ក្រុមប្រឹក្សាធំបានសម្រេចនៅឆ្នាំ ១៥០៣ ឲ្យសាងសង់សាលាក្រុងថ្មី ហើយអគារធំដែលមានក្លោងទ្វារបី ត្រូវបានសាងសង់ពីឆ្នាំ ១៥០៤ ដល់ ១៥១៤។ និមិត្តសញ្ញារបស់ខេត្ត (canton) ស្វីសនៅលើកំពែង ក៏មានតាំងពីពេលនោះមក។",
         "ក្រោយមក វិចិត្រករ Hans Holbein the Younger បានគូររូបក្នុងបន្ទប់ប្រជុំ។ អគារត្រូវបានពង្រីកនៅឆ្នាំ ១៨៩៩–១៩០១ ពេលដែលគេបន្ថែមប៉មខ្ពស់។ សព្វថ្ងៃ សភា និងរដ្ឋាភិបាលនៃខេត្ត Basel-Stadt ប្រជុំនៅទីនេះ។",
-        "ក្នុងរូបថតរបស់ខ្ញុំ៖ មុខអគារលាបគំនូរទាំងមូលនៅលើទីលាន Marktplatz ដែលមាននាឡិកា និងកំពូលមាស និងរូបជិតនៃប៉មក្រហម កំពូលមាស និងរូបចម្លាក់កាន់ទង់បាស៊ែល។"
+        "ក្នុងរូបថតរបស់ខ្ញុំ៖ មុខអគារលាបគំនូរទាំងមូលនៅលើទីលាន Marktplatz ដែលមាននាឡិកា និងកំពូលមាស ប៉មក្រហមដែលមានរូបចម្លាក់កាន់ទង់បាស៊ែល រូបជិតនៃកំពូលមាសពីលើដំបូលក្បឿងចម្រុះពណ៌ អគារនៅថ្ងៃរដូវស្លឹកឈើជ្រុះមេឃស្រឡះ ពេលគេកំពុងជួសជុលទីលាន និងមុខអគារពណ៌ក្រហមភ្លឺពេលយប់លើទីលានស្ងាត់។"
        ],
        "src": "Canton of Basel-Stadt (bs.ch), \"Das Basler Rathaus\"; Wikipedia, \"Basel Town Hall\"."
       },
@@ -1286,9 +1325,120 @@
        "src": "Basel Tourism (basel.com); MySwitzerland; Wikipedia, \"Walls of Basel\"."
       },
       {
+       "key": "johannstor",
+       "slug": "st-johanns-tor",
+       "n": 4,
+       "name": "St. Johanns-Tor",
+       "km": "ទ្វារក្រុង St. Johanns-Tor",
+       "sub": "City gate · after 1356",
+       "short": "A tall white gate tower with red stone corners, one of Basel's three surviving city gates.",
+       "shortkm": "ប៉មទ្វារក្រុងពណ៌សខ្ពស់ ដែលមានជ្រុងថ្មក្រហម ជាទ្វារក្រុងមួយក្នុងចំណោមទ្វារទាំងបីដែលនៅសល់របស់បាស៊ែល។",
+       "facts": [
+        [
+         "Built",
+         "After the earthquake of 1356"
+        ],
+        [
+         "Part of",
+         "Basel's outer city wall"
+        ],
+        [
+         "Today",
+         "Listed heritage site"
+        ]
+       ],
+       "d": [
+        "St. Johanns-Tor is one of the three gates that survive from the outer walls built around Basel shortly after the great earthquake of 1356. It stands at the north-western edge of the old city, on the road towards Alsace, near the Rhine.",
+        "When most of Basel's walls were pulled down in the 19th century, this gate was kept, together with the Spalentor and the St. Alban-Tor. Today it is a listed heritage site and the symbol of the St. Johann quarter.",
+        "In my photographs: the gate on a hot summer day, with a tree beside it and the street seen through the arch; and the tower above the snowy slope of the old wall, with ivy, autumn leaves and fresh snow. I believe the tower in the snow photos is St. Johanns-Tor from the outside, but I have not confirmed it."
+       ],
+       "dk": [
+        "St. Johanns-Tor ជាទ្វារក្រុងមួយក្នុងចំណោមទ្វារទាំងបី ដែលនៅសល់ពីកំពែងក្រៅ ដែលគេសាងសង់ព័ទ្ធជុំវិញបាស៊ែល ក្រោយរញ្ជួយដីធំឆ្នាំ ១៣៥៦ បន្តិច។ វាឈរនៅគែមខាងជើងឆៀងខាងលិចនៃទីក្រុងចាស់ លើផ្លូវទៅតំបន់អាល់សាស ក្បែរទន្លេរ៉ាំង។",
+        "ពេលដែលកំពែងភាគច្រើនរបស់បាស៊ែលត្រូវបានរុះចោលនៅសតវត្សទី ១៩ ទ្វារនេះត្រូវបានរក្សាទុក រួមជាមួយ Spalentor និង St. Alban-Tor។ សព្វថ្ងៃ វាជាបេតិកភណ្ឌការពារ និងជានិមិត្តសញ្ញានៃសង្កាត់ St. Johann។",
+        "ក្នុងរូបថតរបស់ខ្ញុំ៖ ទ្វារក្រុងនៅថ្ងៃរដូវក្តៅ ដែលមានដើមឈើនៅក្បែរ និងផ្លូវមើលឃើញកាត់ក្លោងទ្វារ និងប៉មពីលើជម្រាលកំពែងចាស់ដែលមានព្រិល ជាមួយវល្លិ ស្លឹកឈើរដូវស្លឹកជ្រុះ និងព្រិលថ្មី។ ខ្ញុំគិតថាប៉មក្នុងរូបព្រិលគឺ St. Johanns-Tor មើលពីខាងក្រៅ ប៉ុន្តែខ្ញុំមិនទាន់បានបញ្ជាក់ទេ។"
+       ],
+       "src": "Basel Tourism (basel.com), \"St. Johanns-Tor\"; MySwitzerland; Wikipedia, \"Walls of Basel\"."
+      },
+      {
+       "key": "matthaus",
+       "slug": "matthaus-church",
+       "n": 3,
+       "name": "Matthäuskirche",
+       "km": "វិហារ Matthäuskirche",
+       "sub": "Reformed church · 1893–1895",
+       "short": "A tall neo-Gothic church with one front tower and colourful clocks, standing in a tree-lined square in Kleinbasel.",
+       "shortkm": "វិហារបែបហ្គោធិកថ្មីខ្ពស់ ដែលមានប៉មខាងមុខមួយ និងនាឡិកាចម្រុះពណ៌ ឈរក្នុងទីលានមានដើមឈើនៅ Kleinbasel។",
+       "facts": [
+        [
+         "Built",
+         "1893–1895"
+        ],
+        [
+         "Architect",
+         "Felix Henry of Breslau"
+        ],
+        [
+         "Style",
+         "Neo-Gothic"
+        ],
+        [
+         "Renovated",
+         "Outside, 2001"
+        ]
+       ],
+       "d": [
+        "The Matthäuskirche is a Reformed church in the Matthäus quarter of Kleinbasel, on the north side of the Rhine. It was built between 1893 and 1895 to the design of Felix Henry, an architect from Breslau (today Wrocław), who won an international competition.",
+        "It is built in the neo-Gothic style, with a single tower at the front, and it fills a whole block on a square planted with trees. The outside was thoroughly renovated in 2001.",
+        "In my photographs: the church from the lawn under a deep blue summer sky, the tower and its red and gold clocks seen from the crossroads, and a close view of the tower and spire.",
+        "I recognised this church from its shape and setting. Please tell me if you know it is a different church."
+       ],
+       "dk": [
+        "Matthäuskirche ជាវិហារប្រូតេស្តង់ នៅសង្កាត់ Matthäus នៃ Kleinbasel ខាងជើងទន្លេរ៉ាំង។ វាត្រូវបានសាងសង់ពីឆ្នាំ ១៨៩៣ ដល់ ១៨៩៥ តាមការរចនារបស់លោក Felix Henry ស្ថាបត្យករមកពីទីក្រុង Breslau (សព្វថ្ងៃ Wrocław) ដែលបានឈ្នះការប្រកួតអន្តរជាតិ។",
+        "វាត្រូវបានសាងសង់តាមរចនាបថហ្គោធិកថ្មី មានប៉មតែមួយនៅខាងមុខ ហើយកាន់កាប់ប្លុកទាំងមូលលើទីលានដែលមានដើមឈើ។ ផ្នែកខាងក្រៅត្រូវបានជួសជុលទាំងស្រុងនៅឆ្នាំ ២០០១។",
+        "ក្នុងរូបថតរបស់ខ្ញុំ៖ វិហារមើលពីស្មៅបៃតង ក្រោមមេឃខៀវរដូវក្តៅ ប៉ម និងនាឡិកាពណ៌ក្រហម និងមាស មើលពីផ្លូវបំបែក និងរូបជិតនៃប៉ម និងកំពូលស្រួច។",
+        "ខ្ញុំស្គាល់វិហារនេះពីរូបរាង និងទីតាំងរបស់វា។ បើបងដឹងថាជាវិហារផ្សេង សូមប្រាប់ខ្ញុំ។"
+       ],
+       "src": "Waymarking, \"Matthäuskirche – Basel\"; GPSmyCity; Swiss inventory of cultural property (KGS)."
+      },
+      {
+       "key": "rhine",
+       "slug": "rhine-and-riverside",
+       "n": 9,
+       "name": "The Rhine and the Riverside",
+       "km": "ទន្លេរ៉ាំង និងមាត់ទន្លេ",
+       "sub": "Grossbasel and Kleinbasel",
+       "short": "The wide green Rhine between the two halves of Basel, crossed by bridges and by ferries that run on the current alone.",
+       "shortkm": "ទន្លេរ៉ាំងបៃតងធំទូលាយ នៅចន្លោះពាក់កណ្តាលទាំងពីរនៃបាស៊ែល ដែលមានស្ពាន និងទូកចម្លងដែលរត់ដោយកម្លាំងទឹកហូរតែប៉ុណ្ណោះ។",
+       "facts": [
+        [
+         "River",
+         "Rhine"
+        ],
+        [
+         "Two halves",
+         "Grossbasel and Kleinbasel, united in 1392"
+        ],
+        [
+         "Ferries",
+         "Four, driven only by the current"
+        ]
+       ],
+       "d": [
+        "The Rhine divides Basel into Grossbasel, the old centre on the south bank where the Minster stands, and Kleinbasel on the north bank. The two halves were united into one city in 1392.",
+        "Besides the bridges, four small ferries cross the river. Each hangs from a steel cable stretched across the water and is pushed along only by the current, with no engine. The Münster ferry, \"Leu\", crosses just below the Minster.",
+        "In my photographs: the river and a long arched bridge seen from above, with the tall white Roche towers on the skyline; the Kleinbasel riverside with its old buildings, a church tower and a red tower with battlements; the Kleinbasel bank with a ferry at the landing and two modern towers behind; and rooftops of the old town with a church spire. Also: the river on a rainy day with a cruise ship moored and the Minster spires on the skyline; the long row of old houses high on the Grossbasel bank; a church with a green spire and a golden rooster above the riverside houses; and a ferry crossing in front of the Kleinbasel bank. I have not named the buildings and churches on the far bank because I could not confirm each one."
+       ],
+       "dk": [
+        "ទន្លេរ៉ាំងបែងចែកបាស៊ែលជាពីរ គឺ Grossbasel ដែលជាទីក្រុងចាស់នៅច្រាំងខាងត្បូង ដែលវិហារធំឈរ និង Kleinbasel នៅច្រាំងខាងជើង។ ផ្នែកទាំងពីរត្រូវបានបង្រួបបង្រួមជាទីក្រុងតែមួយនៅឆ្នាំ ១៣៩២។",
+        "ក្រៅពីស្ពាន មានទូកចម្លងតូចៗបួន ឆ្លងទន្លេ។ ទូកនីមួយៗព្យួរពីខ្សែដែកដែលលាតសន្ធឹងឆ្លងទឹក ហើយរុញទៅមុខដោយកម្លាំងទឹកហូរតែប៉ុណ្ណោះ គ្មានម៉ាស៊ីនទេ។ ទូកចម្លង Münster ឈ្មោះ \"Leu\" ឆ្លងនៅក្រោមវិហារធំបន្តិច។",
+        "ក្នុងរូបថតរបស់ខ្ញុំ៖ ទន្លេ និងស្ពានក្លោងវែងមើលពីលើ ដែលមានអគារខ្ពស់ពណ៌សរបស់ Roche នៅលើផ្ទៃមេឃ មាត់ទន្លេ Kleinbasel ជាមួយអគារចាស់ៗ ប៉មវិហារ និងប៉មក្រហមមានកំពែងរាងធ្មេញ ច្រាំង Kleinbasel ដែលមានទូកចម្លងនៅកំពង់ចត និងអគារទំនើបពីរនៅពីក្រោយ និងដំបូលផ្ទះក្នុងទីក្រុងចាស់ដែលមានកំពូលវិហារ។ ព្រមទាំងទន្លេនៅថ្ងៃភ្លៀង ដែលមាននាវាទេសចរណ៍ចត និងកំពូលវិហារធំនៅលើផ្ទៃមេឃ ជួរផ្ទះចាស់ៗខ្ពស់លើច្រាំង Grossbasel វិហារមួយដែលមានកំពូលពណ៌បៃតង និងរូបមាន់មាស ពីលើផ្ទះមាត់ទន្លេ និងទូកចម្លងមួយឆ្លងនៅមុខច្រាំង Kleinbasel។ ខ្ញុំមិនបានដាក់ឈ្មោះអគារ និងវិហារនៅត្រើយម្ខាងទេ ព្រោះខ្ញុំមិនអាចបញ្ជាក់បានទាំងអស់។"
+       ],
+       "src": "Basel Tourism (basel.com), \"Ferries\"; MySwitzerland, \"Rhine ferries\"; Christian Science Monitor."
+      },
+      {
        "key": "streets",
        "slug": "old-town-streets",
-       "n": 2,
+       "n": 9,
        "name": "Old Town Streets",
        "km": "ផ្លូវក្នុងទីក្រុងចាស់",
        "sub": "Walking around Basel",
@@ -1306,11 +1456,36 @@
        ],
        "d": [
         "Basel's old town is easy to explore on foot. Many streets keep their tall old houses with painted wooden shutters, and trams run through the wider streets.",
-        "In my photographs: a sloping street lined with white houses, bicycles and potted plants, with a church tower in the distance, and a long street with tram tracks, flower boxes and Swiss flags under a cloudy blue sky. I have not named these streets because I could not confirm their names."
+        "In my photographs: a sloping street lined with white houses, bicycles and potted plants; a long street with tram tracks, flower boxes and Swiss flags; white houses with green shutters almost covered by climbing vines, with an iron garden gate and a bicycle with a wicker basket; and a quiet street with the first snow, at sunset, with the two tall Roche towers in the distance. Also: a busy shopping street of old houses with green and grey shutters, and a decorated yellow apartment house with curved iron balconies. I have not named these streets because I could not confirm their names."
        ],
        "dk": [
         "ទីក្រុងចាស់របស់បាស៊ែល ងាយស្រួលដើរមើល។ ផ្លូវជាច្រើននៅតែមានផ្ទះចាស់ខ្ពស់ៗ ដែលមានបង្អួចឈើលាបពណ៌ ហើយរថភ្លើងរត់កាត់ផ្លូវធំៗ។",
-        "ក្នុងរូបថតរបស់ខ្ញុំ៖ ផ្លូវជម្រាលមួយដែលមានផ្ទះពណ៌ស កង់ និងផើងផ្កា មានប៉មវិហារនៅពីចម្ងាយ និងផ្លូវវែងមួយដែលមានផ្លូវរថភ្លើង ប្រអប់ផ្កា និងទង់ជាតិស្វីស ក្រោមមេឃខៀវមានពពក។ ខ្ញុំមិនបានដាក់ឈ្មោះផ្លូវទាំងនេះទេ ព្រោះខ្ញុំមិនអាចបញ្ជាក់ឈ្មោះបាន។"
+        "ក្នុងរូបថតរបស់ខ្ញុំ៖ ផ្លូវជម្រាលមួយដែលមានផ្ទះពណ៌ស កង់ និងផើងផ្កា ផ្លូវវែងមួយដែលមានផ្លូវរថភ្លើង ប្រអប់ផ្កា និងទង់ស្វីស ផ្ទះពណ៌សមានបង្អួចបិទពណ៌បៃតង ដែលស្ទើរតែគ្របដោយវល្លិ ជាមួយទ្វារដែកចូលសួន និងកង់មានកន្ត្រកវល្លិ និងផ្លូវស្ងាត់មួយដែលមានព្រិលដំបូង ពេលថ្ងៃលិច ដែលមានអគារខ្ពស់ពីររបស់ Roche នៅពីចម្ងាយ។ ព្រមទាំងផ្លូវទិញទំនិញមមាញឹកដែលមានផ្ទះចាស់ៗបង្អួចបិទពណ៌បៃតង និងប្រផេះ និងផ្ទះល្វែងពណ៌លឿងតុបតែងលម្អដែលមានរានហាលដែករាងកោង។ ខ្ញុំមិនបានដាក់ឈ្មោះផ្លូវទាំងនេះទេ ព្រោះខ្ញុំមិនអាចបញ្ជាក់ឈ្មោះបាន។"
+       ],
+       "src": "My own visit."
+      },
+      {
+       "key": "seasons",
+       "slug": "gardens-and-seasons",
+       "n": 7,
+       "name": "Gardens and Seasons",
+       "km": "សួនច្បារ និងរដូវកាល",
+       "sub": "Basel through the year",
+       "short": "Red vines in autumn, Japanese maples, an ivy-covered gate and the first snow of winter.",
+       "shortkm": "វល្លិក្រហមរដូវស្លឹកឈើជ្រុះ ដើមម៉េផលជប៉ុន ទ្វារគ្របដោយវល្លិ និងព្រិលដំបូងនៃរដូវរងា។",
+       "facts": [
+        [
+         "Where",
+         "Courtyards, gardens and parks around Basel"
+        ]
+       ],
+       "d": [
+        "Walking through Basel at different times of year, I found small gardens and courtyards full of colour, and in late autumn the first snow lying on the grass among the fallen leaves.",
+        "In my photographs: a white wall and iron gate almost hidden under green ivy, with a courtyard behind; bright red Virginia creeper hanging over a balcony and a garage door, next to a red door with the number 25; a Japanese maple glowing red, orange and yellow; a copper beech with dark red leaves beside an old house; and melting snow on the grass of a park and a strip of lawn in autumn. I have not named these places because I could not confirm the streets."
+       ],
+       "dk": [
+        "ពេលដើរក្នុងបាស៊ែលនៅរដូវផ្សេងៗ ខ្ញុំបានឃើញសួនតូចៗ និងទីធ្លាពោរពេញដោយពណ៌ ហើយនៅចុងរដូវស្លឹកឈើជ្រុះ មានព្រិលដំបូងធ្លាក់លើស្មៅក្នុងចំណោមស្លឹកឈើជ្រុះ។",
+        "ក្នុងរូបថតរបស់ខ្ញុំ៖ ជញ្ជាំងពណ៌ស និងទ្វារដែក ស្ទើរតែកប់ក្រោមវល្លិបៃតង ដែលមានទីធ្លានៅខាងក្រោយ វល្លិពណ៌ក្រហមឆ្អៅព្យួរលើរានហាល និងទ្វារយានដ្ឋាន ក្បែរទ្វារក្រហមលេខ ២៥ ដើមម៉េផលជប៉ុនពណ៌ក្រហម ទឹកក្រូច និងលឿង ដើមឈើស្លឹកក្រហមចាស់ក្បែរផ្ទះចាស់ និងព្រិលកំពុងរលាយលើស្មៅក្នុងសួន និងលើស្មៅតាមផ្លូវនៅរដូវស្លឹកឈើជ្រុះ។ ខ្ញុំមិនបានដាក់ឈ្មោះកន្លែងទាំងនេះទេ ព្រោះខ្ញុំមិនអាចបញ្ជាក់ផ្លូវបាន។"
        ],
        "src": "My own visit."
       }
