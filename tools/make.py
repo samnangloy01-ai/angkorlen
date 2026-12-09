@@ -55,8 +55,8 @@ for old,new in MERGE.items():
 <link rel="canonical" href="https://www.angkorlens.com/temple-{new}.html"><meta name="robots" content="noindex">
 <meta http-equiv="refresh" content="0; url=/temple-{new}.html"><script>location.replace('/temple-{new}.html'+location.hash)</script></head>
 <body><p>This page has moved: <a href="/temple-{new}.html">continue</a>.</p></body></html>''')
-# Old Preah Vihear page: its photos moved into the Preah Vihear group (owner, 2026-12-07). Old URL redirects to the group page.
-for old,url in {'preah-vihear':'/group-preah-vihear-group.html'}.items():
+# Old Preah Vihear pages (and the 'more' part, removed 2026-12-08): their photos moved into the Preah Vihear group (owner, 2026-12-07). Old URL redirects to the group page.
+for old,url in {'preah-vihear':'/group-preah-vihear-group.html','preah-vihear-more':'/group-preah-vihear-group.html'}.items():
     pages.pop(old,None)
     open(R+f'temple-{old}.html','w').write(f'''<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><title>Moved – AngkorLens</title>
 <link rel="canonical" href="https://www.angkorlens.com{url}"><meta name="robots" content="noindex">
