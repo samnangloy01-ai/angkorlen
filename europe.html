@@ -35,18 +35,6 @@ document.body.appendChild(b);
 function set(v){try{localStorage.setItem('angkorLensCookieConsent',v)}catch(e){}b.remove();if(v==='accepted')alLoadGA();}
 document.getElementById('alCkOk').onclick=function(){set('accepted')};document.getElementById('alCkClose').onclick=function(){set('dismissed')};});</script></head><body>
 <header><a href="/">AngkorLens</a></header><main><style>main{max-width:1400px}
-html,body{overflow-x:hidden}
-.euhero{position:relative;overflow:hidden;width:100vw;margin:6px 0 34px calc(50% - 50vw);height:100vh;height:100svh;min-height:480px;display:flex;align-items:flex-end;background:#151515}
-.euhero img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transform:scale(1.08);transition:opacity 1.8s ease;will-change:transform,opacity}
-.euhero img.on{opacity:1;animation:eukb 9s ease-out forwards}
-@keyframes eukb{from{transform:scale(1)}to{transform:scale(1.08)}}
-@media(prefers-reduced-motion:reduce){.euhero img,.euhero img.on{animation:none;transform:none}}
-.euhero:after{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(180deg,rgba(0,0,0,.05) 45%,rgba(0,0,0,.62))}
-.euhero div{position:relative;z-index:2;padding:34px max(34px,calc(50vw - 670px));color:#fff;max-width:1100px}
-.euhero small{letter-spacing:.2em;font-weight:700;font-size:13px}
-.euhero h1{color:#fff;margin:6px 0 4px;font-size:clamp(38px,6vw,72px);line-height:1}
-.euhero h1 em{font-family:Georgia,serif;color:#F2B880}
-.euhero p{margin:10px 0 0;font-size:18px}
 .eurow{display:grid;grid-template-columns:repeat(5,1fr);gap:16px;margin:0 0 44px}
 .eurow a{text-decoration:none;color:#221F1C}.eurow img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:12px;display:block;background:#e8e0d2}
 .eurow b{display:block;font-size:22px;margin-top:8px}.eurow i{font-style:normal;color:#7A5A1E;font-size:14px}
@@ -63,7 +51,20 @@ html,body{overflow-x:hidden}
 .eublk .euc b,.eublk .euc h3{color:#1f1a17}
 .eublk.c0{--bg:#fbe3df;--ac:#b8321c}.eublk.c1{--bg:#dfeaf8;--ac:#1f5fa8}.eublk.c2{--bg:#e2f1df;--ac:#2f7a2a}
 .eublk.c3{--bg:#fbf0d6;--ac:#a86a00}.eublk.c4{--bg:#ece2f6;--ac:#6b3fa0}.eublk.c5{--bg:#dcf2f0;--ac:#137a72}.eublk.c6{--bg:#fde4ef;--ac:#b0306a}.eublk.c7{--bg:#e6ebef;--ac:#34566b}.eublk.c8{--bg:#fdeadb;--ac:#c2551a}.eublk.c9{--bg:#e4f3e6;--ac:#4a7a1d}
-@media(max-width:900px){.eublk{padding:20px}.eurow{grid-template-columns:repeat(2,1fr)}.eublk{grid-template-columns:1fr}.euhero div{padding:24px}}
+@media(max-width:900px){.eublk{padding:20px}.eurow{grid-template-columns:repeat(2,1fr)}.eublk{grid-template-columns:1fr}}
+</style><style>html,body{overflow-x:hidden}
+.euhero{position:relative;overflow:hidden;width:100vw;margin:6px 0 34px calc(50% - 50vw);height:100vh;height:100svh;min-height:480px;display:flex;align-items:flex-end;background:#151515}
+.euhero img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transform:scale(1.08);transition:opacity 1.8s ease;will-change:transform,opacity}
+.euhero img.on{opacity:1;animation:eukb 9s ease-out forwards}
+@keyframes eukb{from{transform:scale(1)}to{transform:scale(1.08)}}
+@media(prefers-reduced-motion:reduce){.euhero img,.euhero img.on{animation:none;transform:none}}
+.euhero:after{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(180deg,rgba(0,0,0,.05) 45%,rgba(0,0,0,.62))}
+.euhero div{position:relative;z-index:2;padding:34px max(34px,calc(50vw - 670px));color:#fff;max-width:1100px}
+.euhero small{letter-spacing:.2em;font-weight:700;font-size:13px}
+.euhero h1{color:#fff;margin:6px 0 4px;font-size:clamp(38px,6vw,72px);line-height:1}
+.euhero h1 em{font-family:Georgia,serif;color:#F2B880}
+.euhero p{margin:10px 0 0;font-size:18px}
+@media(max-width:900px){.euhero div{padding:24px}}
 </style>
 <p class="crumb"><a href="/">Home</a> › Europe</p>
 <section class="euhero"><img class="on" src="https://wsrv.nl/?url=https%3A%2F%2Fangkorlens-photos.samnangloy01.workers.dev%2Feu-cologne-towerview-1.jpg&w=1920&q=75&output=jpg" alt="Cologne Cathedral spire and the Hohenzollern Bridge over the Rhine" fetchpriority="high"><img data-src="https://wsrv.nl/?url=https%3A%2F%2Fangkorlens-photos.samnangloy01.workers.dev%2Feu-cologne-grossstmartin-2.jpg&w=1920&q=75&output=jpg" alt="Cologne Old Town with Great St. Martin at sunset"><img data-src="https://wsrv.nl/?url=https%3A%2F%2Fangkorlens-photos.samnangloy01.workers.dev%2Feu-middle-rhine-lahneck-1.jpg&w=1920&q=75&output=jpg" alt="Lahneck Castle above Lahnstein"><img data-src="https://wsrv.nl/?url=https%3A%2F%2Fangkorlens-photos.samnangloy01.workers.dev%2Feu-cologne-hohenzollern-1.jpg&w=1920&q=75&output=jpg" alt="Hohenzollern Bridge and Cologne Cathedral"><img data-src="https://wsrv.nl/?url=https%3A%2F%2Fangkorlens-photos.samnangloy01.workers.dev%2Feu-basel-rathaus-1.jpg&w=1920&q=75&output=jpg" alt="Basel Town Hall"><img data-src="https://wsrv.nl/?url=https%3A%2F%2Fangkorlens-photos.samnangloy01.workers.dev%2Feu-cologne-rhinenight-1.jpg&w=1920&q=75&output=jpg" alt="Cologne Cathedral and the Hohenzollern Bridge at night"><img data-src="https://wsrv.nl/?url=https%3A%2F%2Fangkorlens-photos.samnangloy01.workers.dev%2Feu-breisach-views-3.jpg&w=1920&q=75&output=jpg" alt="View over Breisach"><div><small>EXPLORE</small><h1>Welcome to <em>Europe</em></h1><p>Rivers, cathedrals and old cities from the Netherlands to Switzerland, photographed by Samnang Loy.<br>ទន្លេ វិហារ និងទីក្រុងចាស់ៗ ពីប្រទេសហូឡង់ ដល់ប្រទេសស្វីស។</p></div></section>
