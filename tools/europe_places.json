@@ -2,6 +2,314 @@
  "hero": "europe-1.jpg",
  "countries": [
   {
+   "key": "netherlands",
+   "name": "The Netherlands",
+   "km": "ហូឡង់",
+   "cities": [
+    {
+     "key": "amsterdam",
+     "name": "Amsterdam",
+     "km": "អាំស្ទែរដាំ",
+     "region": "North Holland, Netherlands",
+     "intro": "Amsterdam grew from a dam on the Amstel river into a great trading city. Its ring of 17th-century canals is a UNESCO World Heritage Site.",
+     "introkm": "អាំស្ទែរដាំ បានរីកចម្រើនពីទំនប់មួយលើទន្លេ Amstel ក្លាយជាទីក្រុងពាណិជ្ជកម្មដ៏ធំ។ ខ្សែប្រឡាយពីសតវត្សទី ១៧ របស់វា ជាបេតិកភណ្ឌពិភពលោករបស់ UNESCO។",
+     "places": [
+      {
+       "key": "canals",
+       "slug": "canal-ring",
+       "n": 5,
+       "name": "The Canal Ring",
+       "km": "ខ្សែប្រឡាយអាំស្ទែរដាំ",
+       "sub": "Grachtengordel · 17th century",
+       "short": "Tree-lined canals, narrow gabled houses, houseboats and bicycles on every bridge.",
+       "shortkm": "ប្រឡាយដែលមានដើមឈើតាមមាត់ ផ្ទះតូចខ្ពស់ៗ ផ្ទះទូក និងកង់នៅលើស្ពានគ្រប់កន្លែង។",
+       "facts": [
+        [
+         "Dug",
+         "17th century, Dutch Golden Age"
+        ],
+        [
+         "Main canals",
+         "Herengracht, Keizersgracht, Prinsengracht"
+        ],
+        [
+         "UNESCO",
+         "World Heritage Site since 2010"
+        ]
+       ],
+       "d": [
+        "During the Dutch Golden Age of the 17th century, Amsterdam dug three main canals, the Herengracht, the Keizersgracht and the Prinsengracht, in rings around the old city. About 1,550 listed historic buildings line them.",
+        "The canal ring was planned as a new port city, with merchant houses that were also used as warehouses and offices. It was added to the UNESCO World Heritage List in 2010.",
+        "In my photographs: canal houses on the Herengracht with a blue houseboat; a red bicycle and a black one against a bridge railing; a bicycle covered in white flowers on a bridge, with a tour boat passing below; a bridge full of parked bicycles; and a small boat with a Dutch flag passing under an arched bridge."
+       ],
+       "dk": [
+        "ក្នុងយុគមាសរបស់ហូឡង់ សតវត្សទី ១៧ ទីក្រុងអាំស្ទែរដាំបានជីកប្រឡាយធំបី គឺ Herengracht, Keizersgracht និង Prinsengracht ជារង្វង់ព័ទ្ធជុំវិញទីក្រុងចាស់។ មានអគារប្រវត្តិសាស្ត្រប្រមាណ ១.៥៥០ នៅតាមបណ្តោយប្រឡាយទាំងនេះ។",
+        "ខ្សែប្រឡាយនេះត្រូវបានរៀបចំជាទីក្រុងកំពង់ផែថ្មី ដែលមានផ្ទះពាណិជ្ជករ ដែលគេប្រើជាឃ្លាំង និងការិយាល័យផងដែរ។ វាត្រូវបានចុះក្នុងបញ្ជីបេតិកភណ្ឌពិភពលោករបស់ UNESCO នៅឆ្នាំ ២០១០។",
+        "ក្នុងរូបថតរបស់ខ្ញុំ៖ ផ្ទះតាមប្រឡាយ Herengracht ជាមួយផ្ទះទូកពណ៌ខៀវ កង់ក្រហម និងកង់ខ្មៅផ្អែកលើបង្កាន់ដៃស្ពាន កង់មួយដែលគ្របដោយផ្កាពណ៌សនៅលើស្ពាន ដែលមានទូកទេសចរណ៍ឆ្លងកាត់ពីក្រោម ស្ពានមួយពោរពេញដោយកង់ និងទូកតូចមួយដែលមានទង់ហូឡង់ ឆ្លងកាត់ក្រោមស្ពានក្លោង។"
+       ],
+       "src": "UNESCO World Heritage Centre, \"Seventeenth-Century Canal Ring Area of Amsterdam inside the Singelgracht\"; Wikipedia, \"Canals of Amsterdam\"."
+      },
+      {
+       "key": "posthoornkerk",
+       "slug": "posthoornkerk",
+       "n": 1,
+       "name": "Posthoornkerk",
+       "km": "វិហារ Posthoornkerk",
+       "sub": "Haarlemmerstraat · 1860–1889",
+       "short": "A neo-Gothic church whose slender spires rise above the busy Haarlemmerstraat.",
+       "shortkm": "វិហារបែបហ្គោធិកថ្មី ដែលកំពូលស្រួចស្តើងៗរបស់វា ខ្ពស់លើផ្លូវ Haarlemmerstraat ដ៏មមាញឹក។",
+       "facts": [
+        [
+         "Architect",
+         "Pierre Cuypers"
+        ],
+        [
+         "Built",
+         "1860–1863, front 1887–1889"
+        ],
+        [
+         "Style",
+         "Neo-Gothic"
+        ]
+       ],
+       "d": [
+        "The Posthoornkerk is a neo-Gothic church on the Haarlemmerstraat. It was the first building in Amsterdam designed by Pierre Cuypers, the architect who later designed Amsterdam Central Station and the Rijksmuseum.",
+        "It was built in two stages: the choir, transept and nave in 1860–1863, and the front with its towers in 1887–1889. It replaced an older hidden Catholic church called De Posthoorn. The church was saved from demolition and is now used for events.",
+        "In my photograph: the Haarlemmerstraat lined with parked bicycles and shops, with the church spires rising above the houses on the right."
+       ],
+       "dk": [
+        "Posthoornkerk ជាវិហារបែបហ្គោធិកថ្មីនៅលើផ្លូវ Haarlemmerstraat។ វាជាអគារដំបូងគេនៅអាំស្ទែរដាំ ដែលរចនាដោយលោក Pierre Cuypers ជាស្ថាបត្យករដែលក្រោយមកបានរចនាស្ថានីយរថភ្លើងកណ្តាលអាំស្ទែរដាំ និងសារមន្ទីរ Rijksmuseum។",
+        "វាត្រូវបានសាងសង់ជាពីរដំណាក់កាល៖ ផ្នែកខាងក្នុងនៅឆ្នាំ ១៨៦០–១៨៦៣ និងមុខវិហារជាមួយប៉មនៅឆ្នាំ ១៨៨៧–១៨៨៩។ វាជំនួសវិហារកាតូលិកលាក់កំបាំងចាស់មួយឈ្មោះ De Posthoorn។ វិហារនេះត្រូវបានសង្គ្រោះពីការរុះរើ ហើយសព្វថ្ងៃប្រើសម្រាប់កម្មវិធីផ្សេងៗ។",
+        "ក្នុងរូបថតរបស់ខ្ញុំ៖ ផ្លូវ Haarlemmerstraat ដែលមានកង់ចតជាជួរ និងហាងនានា ហើយកំពូលស្រួចនៃវិហារខ្ពស់លើផ្ទះនៅខាងស្តាំ។"
+       ],
+       "src": "I amsterdam, \"Posthoornkerk\"; Stadsherstel Amsterdam; archimon.nl."
+      },
+      {
+       "key": "nieuwendijk",
+       "slug": "nieuwendijk",
+       "n": 5,
+       "name": "Nieuwendijk",
+       "km": "ផ្លូវ Nieuwendijk",
+       "sub": "Shopping street · medieval",
+       "short": "One of Amsterdam's oldest streets, now a busy shopping street with flags hanging overhead.",
+       "shortkm": "ផ្លូវមួយក្នុងចំណោមផ្លូវចាស់ជាងគេនៅអាំស្ទែរដាំ សព្វថ្ងៃជាផ្លូវទិញទំនិញដ៏មមាញឹក ដែលមានទង់ព្យួរពីលើ។",
+       "facts": [
+        [
+         "Name",
+         "\"New dike\""
+        ],
+        [
+         "Oldest houses",
+         "Around 1225"
+        ],
+        [
+         "Shops",
+         "About 200"
+        ],
+        [
+         "Pedestrian street",
+         "Fully since 2013"
+        ]
+       ],
+       "d": [
+        "The Nieuwendijk, meaning \"new dike\", is one of the oldest streets in Amsterdam. Together with the Kalverstraat it began as a dike on the western side of the early medieval town, and traces of the city's oldest houses, from the late 12th and 13th centuries, were found here.",
+        "It was already a shopping street in the 17th century. Today it has about 200 shops and has been fully closed to traffic since 2013.",
+        "In my photographs: the narrow street from the corner of the Martelaarsgracht, with rainbow flags hung across it, crowds of shoppers, old gabled buildings, and the souvenir shops and cafés along the way."
+       ],
+       "dk": [
+        "Nieuwendijk មានន័យថា \"ទំនប់ថ្មី\" ជាផ្លូវមួយក្នុងចំណោមផ្លូវចាស់ជាងគេនៅអាំស្ទែរដាំ។ រួមជាមួយផ្លូវ Kalverstraat វាចាប់ផ្តើមជាទំនប់នៅខាងលិចនៃទីក្រុងដើមយុគកណ្តាល ហើយគេបានរកឃើញដានផ្ទះចាស់ជាងគេរបស់ទីក្រុង ពីចុងសតវត្សទី ១២ និងសតវត្សទី ១៣ នៅទីនេះ។",
+        "វាជាផ្លូវទិញទំនិញរួចទៅហើយតាំងពីសតវត្សទី ១៧។ សព្វថ្ងៃមានហាងប្រហែល ២០០ ហើយត្រូវបានបិទមិនឲ្យរថយន្តឆ្លងកាត់ទាំងស្រុងតាំងពីឆ្នាំ ២០១៣។",
+        "ក្នុងរូបថតរបស់ខ្ញុំ៖ ផ្លូវតូចចង្អៀតពីជ្រុងប្រឡាយ Martelaarsgracht ដែលមានទង់ឥន្ទធនូព្យួរឆ្លងផ្លូវ មនុស្សច្រើនកំពុងដើរទិញទំនិញ អគារចាស់ៗ និងហាងវត្ថុអនុស្សាវរីយ៍ និងហាងកាហ្វេតាមផ្លូវ។"
+       ],
+       "src": "Wikipedia, \"Nieuwendijk, Amsterdam\"; I amsterdam, \"Amsterdam beneath your feet\"."
+      }
+     ]
+    },
+    {
+     "key": "zaandam",
+     "name": "Zaandam",
+     "km": "ហ្សានដាំ",
+     "region": "North Holland, Netherlands",
+     "intro": "Zaandam lies just north of Amsterdam on the river Zaan. In its centre a canal that was filled in during the 1850s has been dug out again.",
+     "introkm": "ហ្សានដាំ ស្ថិតនៅខាងជើងអាំស្ទែរដាំបន្តិច លើទន្លេ Zaan។ នៅកណ្តាលទីក្រុង ប្រឡាយមួយដែលគេបានចាក់ដីលុបនៅទសវត្សរ៍ ១៨៥០ ត្រូវបានជីកឡើងវិញ។",
+     "places": [
+      {
+       "key": "gracht",
+       "slug": "gedempte-gracht",
+       "n": 5,
+       "name": "Gedempte Gracht",
+       "km": "ប្រឡាយ Gedempte Gracht",
+       "sub": "Zaandam's shopping canal",
+       "short": "Zaandam's main shopping street, with a canal, green bridges, flower boxes and a stone fountain.",
+       "shortkm": "ផ្លូវទិញទំនិញសំខាន់របស់ហ្សានដាំ ដែលមានប្រឡាយ ស្ពានពណ៌បៃតង ប្រអប់ផ្កា និងទឹកពុថ្ម។",
+       "facts": [
+        [
+         "Old ditch",
+         "Medieval"
+        ],
+        [
+         "Filled in",
+         "1850s"
+        ],
+        [
+         "Water returned",
+         "After about 150 years"
+        ]
+       ],
+       "d": [
+        "The Gedempte Gracht began as a ditch between two paths, dating back to the Middle Ages. In the 1850s it was filled in, and the new street was named Gedempte Gracht, meaning \"filled-in canal\". It grew into Zaandam's most important shopping street.",
+        "As part of the redevelopment of the town centre, the canal was dug out again, so that water flows here once more after about 150 years. The town decided to keep the old name.",
+        "In my photographs: the stone fountain shaped like leaves with the canal and bridges behind it; a green bridge with hanging flowers; a white boat moored on the canal behind red and purple flowers; the canal seen through red flowers; and old brick houses with stepped gables reflected in the water."
+       ],
+       "dk": [
+        "Gedempte Gracht ចាប់ផ្តើមជាប្រឡាយតូចមួយរវាងផ្លូវដើរពីរ តាំងពីយុគកណ្តាល។ នៅទសវត្សរ៍ ១៨៥០ គេបានចាក់ដីលុបវា ហើយផ្លូវថ្មីត្រូវបានដាក់ឈ្មោះថា Gedempte Gracht មានន័យថា \"ប្រឡាយដែលបានលុប\"។ វាបានក្លាយជាផ្លូវទិញទំនិញសំខាន់បំផុតរបស់ហ្សានដាំ។",
+        "ក្នុងគម្រោងកែលម្អកណ្តាលទីក្រុង គេបានជីកប្រឡាយឡើងវិញ ដូច្នេះទឹកបានហូរនៅទីនេះម្តងទៀត ក្រោយរយៈពេលប្រហែល ១៥០ ឆ្នាំ។ ទីក្រុងបានសម្រេចរក្សាឈ្មោះចាស់។",
+        "ក្នុងរូបថតរបស់ខ្ញុំ៖ ទឹកពុថ្មរាងស្លឹកឈើ ជាមួយប្រឡាយ និងស្ពាននៅពីក្រោយ ស្ពានពណ៌បៃតងដែលមានផ្កាព្យួរ ទូកពណ៌សចតនៅលើប្រឡាយពីក្រោយផ្កាក្រហម និងស្វាយ ប្រឡាយមើលកាត់ផ្កាក្រហម និងផ្ទះឥដ្ឋចាស់ៗដែលមានដំបូលរាងជណ្តើរ ឆ្លុះលើទឹក។"
+       ],
+       "src": "Gemeente Zaanstad plan documents (Gedempte Gracht); NH Nieuws; GPSmyCity."
+      },
+      {
+       "key": "town",
+       "slug": "town-centre",
+       "n": 2,
+       "name": "Around the Town Centre",
+       "km": "ជុំវិញកណ្តាលទីក្រុង",
+       "sub": "Walking in Zaandam",
+       "short": "A brick church tower with a golden rooster rises above the streets of the town centre.",
+       "shortkm": "ប៉មវិហារឥដ្ឋដែលមានរូបមាន់មាសនៅលើកំពូល ខ្ពស់លើផ្លូវនានាក្នុងកណ្តាលទីក្រុង។",
+       "facts": [
+        [
+         "Area",
+         "Zaandam town centre"
+        ]
+       ],
+       "d": [
+        "Near the canal, a tall brick church tower with a clock and a slim spire topped by a golden rooster can be seen from several streets. I could not confirm the name of this church, so I have not given one here.",
+        "In my photographs: the tower rising behind a pancake restaurant under big white clouds, and the same tower at the end of a small street hung with orange flags."
+       ],
+       "dk": [
+        "នៅជិតប្រឡាយ គេអាចមើលឃើញប៉មវិហារឥដ្ឋខ្ពស់មួយ ដែលមាននាឡិកា និងកំពូលស្រួចស្តើងមានរូបមាន់មាស ពីផ្លូវជាច្រើន។ ខ្ញុំមិនអាចបញ្ជាក់ឈ្មោះវិហារនេះបានទេ ដូច្នេះខ្ញុំមិនដាក់ឈ្មោះនៅទីនេះទេ។",
+        "ក្នុងរូបថតរបស់ខ្ញុំ៖ ប៉មខ្ពស់នៅពីក្រោយភោជនីយដ្ឋាននំផេនខេក ក្រោមពពកសធំៗ និងប៉មដដែលនៅចុងផ្លូវតូចមួយ ដែលមានទង់ពណ៌ទឹកក្រូចព្យួរ។"
+       ],
+       "src": "My own visit."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "germany",
+   "name": "Germany",
+   "km": "អាល្លឺម៉ង់",
+   "cities": [
+    {
+     "key": "middle-rhine",
+     "name": "Middle Rhine",
+     "km": "ជ្រលងទន្លេរ៉ាំងកណ្តាល",
+     "region": "Rhineland-Palatinate, Germany",
+     "intro": "Between Bingen and Koblenz the Rhine flows through a deep valley of vineyards, small towns and hilltop castles. I saw these from the river.",
+     "introkm": "ចន្លោះទីក្រុង Bingen និង Koblenz ទន្លេរ៉ាំងហូរកាត់ជ្រលងភ្នំជ្រៅ ដែលមានចម្ការទំពាំងបាយជូរ ទីប្រជុំជនតូចៗ និងប្រាសាទលើកំពូលភ្នំ។ ខ្ញុំបានឃើញកន្លែងទាំងនេះពីលើទន្លេ។",
+     "places": [
+      {
+       "key": "marksburg",
+       "slug": "marksburg-castle",
+       "n": 1,
+       "name": "Marksburg Castle",
+       "km": "ប្រាសាទ Marksburg",
+       "sub": "Above Braubach · medieval",
+       "short": "A white hilltop castle above Braubach, the only hilltop castle on the Rhine never destroyed.",
+       "shortkm": "ប្រាសាទពណ៌សលើកំពូលភ្នំពីលើទីក្រុង Braubach ជាប្រាសាទលើភ្នំតែមួយគត់នៅលើទន្លេរ៉ាំង ដែលមិនដែលត្រូវបានបំផ្លាញ។",
+       "facts": [
+        [
+         "Location",
+         "Above Braubach, right bank of the Rhine"
+        ],
+        [
+         "Built by",
+         "Lords of Eppstein, 12th–13th century"
+        ],
+        [
+         "Special",
+         "Never destroyed"
+        ]
+       ],
+       "d": [
+        "The Marksburg stands on a rocky hill above the town of Braubach. It was built by the lords of Eppstein, and in its early centuries it was called Braubach Castle.",
+        "Of the many hilltop castles along the Rhine between Bingen and Koblenz, the Marksburg is the only one that has never been destroyed. It is part of the Upper Middle Rhine Valley UNESCO World Heritage Site and is home to the German Castles Association.",
+        "In my photograph: the castle with its slender tower high on a green hill, the town and church spire of Braubach below, and a river cruise ship on the wide Rhine."
+       ],
+       "dk": [
+        "ប្រាសាទ Marksburg ឈរនៅលើភ្នំថ្មពីលើទីក្រុង Braubach។ វាត្រូវបានសាងសង់ដោយត្រកូល Eppstein ហើយក្នុងសតវត្សដំបូងៗ គេហៅវាថា ប្រាសាទ Braubach។",
+        "ក្នុងចំណោមប្រាសាទលើភ្នំជាច្រើនតាមទន្លេរ៉ាំង ចន្លោះ Bingen និង Koblenz ប្រាសាទ Marksburg ជាប្រាសាទតែមួយគត់ដែលមិនដែលត្រូវបានបំផ្លាញ។ វាជាផ្នែកមួយនៃបេតិកភណ្ឌពិភពលោក UNESCO ជ្រលងទន្លេរ៉ាំងកណ្តាលខាងលើ ហើយជាទីស្នាក់ការនៃសមាគមប្រាសាទអាល្លឺម៉ង់។",
+        "ក្នុងរូបថតរបស់ខ្ញុំ៖ ប្រាសាទដែលមានប៉មស្តើងខ្ពស់លើភ្នំបៃតង ទីក្រុង និងកំពូលវិហារ Braubach នៅខាងក្រោម និងនាវាទេសចរណ៍មួយនៅលើទន្លេរ៉ាំងដ៏ធំទូលាយ។"
+       ],
+       "src": "Marksburg (marksburg.de); Welterbe Oberes Mittelrheintal; Rheinsteig; Wikipedia, \"Marksburg\"."
+      },
+      {
+       "key": "martinsburg",
+       "slug": "martinsburg-castle",
+       "n": 1,
+       "name": "Martinsburg Castle",
+       "km": "ប្រាសាទ Martinsburg",
+       "sub": "Lahnstein · built 1298",
+       "short": "A former toll castle on the riverbank at Lahnstein, with a strong tower and a white Baroque wing.",
+       "shortkm": "អតីតប្រាសាទយកពន្ធនៅមាត់ទន្លេនៅ Lahnstein ដែលមានប៉មរឹងមាំ និងអគារពណ៌សបែបបារ៉ូក។",
+       "facts": [
+        [
+         "Built",
+         "1298"
+        ],
+        [
+         "Purpose",
+         "Rhine toll castle for the archbishops of Mainz"
+        ],
+        [
+         "Baroque wing",
+         "1719–1721"
+        ]
+       ],
+       "d": [
+        "Martinsburg Castle in Lahnstein was built in 1298 as a customs castle for the archbishops of Mainz, to protect the collection of tolls from boats on the Rhine. It was first called Lahnstein Castle.",
+        "Between 1719 and 1721 a three-storey Baroque building was added between the old residential tower and the keep. It is one of the few castles on the Middle Rhine that was never destroyed, and it is now privately owned.",
+        "In my photograph: the castle seen from the Rhine on a clear summer day, with the white Baroque wing with red window frames and the tall stone tower with its slate roof."
+       ],
+       "dk": [
+        "ប្រាសាទ Martinsburg នៅ Lahnstein ត្រូវបានសាងសង់នៅឆ្នាំ ១២៩៨ ជាប្រាសាទយកពន្ធសម្រាប់អាចារ្យនៃទីក្រុង Mainz ដើម្បីការពារការប្រមូលពន្ធពីទូកនៅលើទន្លេរ៉ាំង។ ដំបូងគេហៅវាថា ប្រាសាទ Lahnstein។",
+        "ពីឆ្នាំ ១៧១៩ ដល់ ១៧២១ គេបានបន្ថែមអគារបីជាន់បែបបារ៉ូក នៅចន្លោះប៉មស្នាក់នៅចាស់ និងប៉មធំ។ វាជាប្រាសាទមួយក្នុងចំណោមប្រាសាទតិចតួចនៅជ្រលងទន្លេរ៉ាំងកណ្តាល ដែលមិនដែលត្រូវបានបំផ្លាញ ហើយសព្វថ្ងៃជាកម្មសិទ្ធិឯកជន។",
+        "ក្នុងរូបថតរបស់ខ្ញុំ៖ ប្រាសាទមើលពីទន្លេរ៉ាំងនៅថ្ងៃរដូវក្តៅមេឃស្រឡះ ជាមួយអគារបារ៉ូកពណ៌សដែលមានស៊ុមបង្អួចក្រហម និងប៉មថ្មខ្ពស់ដែលមានដំបូលថ្មក្តារ។"
+       ],
+       "src": "Rheinsteig and Romantischer Rhein, \"Schloss Martinsburg\"; Waymarking."
+      },
+      {
+       "key": "riverbank",
+       "slug": "rhine-riverbank",
+       "n": 1,
+       "name": "Riverside Gate Tower",
+       "km": "ប៉មទ្វារមាត់ទន្លេ",
+       "sub": "On the Rhine",
+       "short": "An old stone gate tower with battlements beside a boat landing on the Rhine.",
+       "shortkm": "ប៉មទ្វារថ្មចាស់ដែលមានកំពែងរាងធ្មេញ នៅក្បែរកំពង់ចតទូកលើទន្លេរ៉ាំង។",
+       "facts": [
+        [
+         "Seen from",
+         "A Rhine river boat"
+        ]
+       ],
+       "d": [
+        "Many towns along the Middle Rhine still have parts of their medieval walls and gate towers facing the river. I took this photograph from the boat, and I could not confirm which town and which tower this is, so I have not given a name.",
+        "In my photograph: a stone gate tower with battlements and an arched road passage, a boat landing with flags and a riverside café, and green hills behind under a bright blue sky."
+       ],
+       "dk": [
+        "ទីប្រជុំជនជាច្រើនតាមជ្រលងទន្លេរ៉ាំងកណ្តាល នៅតែមានផ្នែកខ្លះនៃកំពែង និងប៉មទ្វារពីយុគកណ្តាល បែរមុខទៅទន្លេ។ ខ្ញុំថតរូបនេះពីលើទូក ហើយខ្ញុំមិនអាចបញ្ជាក់ថាជាទីប្រជុំជន និងប៉មណាបានទេ ដូច្នេះខ្ញុំមិនដាក់ឈ្មោះ។",
+        "ក្នុងរូបថតរបស់ខ្ញុំ៖ ប៉មទ្វារថ្មដែលមានកំពែងរាងធ្មេញ និងផ្លូវក្លោងសម្រាប់រថយន្ត កំពង់ចតទូកដែលមានទង់ និងហាងកាហ្វេមាត់ទន្លេ និងភ្នំបៃតងនៅពីក្រោយ ក្រោមមេឃខៀវស្រឡះ។"
+       ],
+       "src": "My own visit."
+      }
+     ]
+    }
+   ]
+  },
+  {
    "key": "france",
    "name": "France",
    "km": "បារាំង",
@@ -17,7 +325,7 @@
       {
        "key": "cathedral",
        "slug": "cathedral",
-       "n": 7,
+       "n": 12,
        "name": "Strasbourg Cathedral",
        "km": "វិហារស្ត្រាសបួរ",
        "sub": "Cathédrale Notre-Dame de Strasbourg · 1015–1439",
@@ -49,13 +357,13 @@
         "Work on a Romanesque cathedral began here in 1015. Only its crypt and its footprint survive; the church you see today was rebuilt in the Gothic style over the following centuries.",
         "The single tower on the north side carries the famous open-work spire, finished in 1439 by Johannes Hültz of Cologne. At 142 metres, Strasbourg Cathedral was the tallest building in the world from 1647 until 1874. A matching south tower was planned but never built, which gives the cathedral its one-sided shape.",
         "Inside is a famous astronomical clock. Its present mechanism dates from 1842, and every day at 12:30 its figures parade, including the apostles passing before Christ. The south transept portal, from around 1225, has the well-known statues of the Church and the Synagogue.",
-        "In my photographs: the cathedral seen across Place du Château, with the Christmas market huts going up; the tower and spire from several sides; the long south side with its flying buttresses; a close look at a corner of the tower with its carved horses; and the carved stone arches above the main doorway."
+        "In my photographs: the cathedral seen across Place du Château, with the Christmas market huts going up; the west front at the end of Rue Mercière; the tower and spire from several sides, including from the river and at sunset; the long south side with its flying buttresses; a corner of the tower with its carved horses; and close-ups of the main doorway: the carved arches, the tympanum with the Crucifixion, and the tall statues of prophets beside the door."
        ],
        "dk": [
         "ការសាងសង់វិហាររ៉ូម៉ាណេស្កនៅទីនេះ បានចាប់ផ្តើមនៅឆ្នាំ ១០១៥។ នៅសល់តែបន្ទប់ក្រោមដី និងស្នាមគ្រឹះរបស់វាប៉ុណ្ណោះ។ វិហារដែលយើងឃើញសព្វថ្ងៃ ត្រូវបានសាងសង់ឡើងវិញតាមរចនាបថហ្គោធិក ក្នុងរយៈពេលជាច្រើនសតវត្សបន្ទាប់។",
         "ប៉មតែមួយនៅខាងជើង មានកំពូលស្រួចដ៏ល្បីល្បាញ ដែលលោក Johannes Hültz មកពីក្រុងខឹឡូញ បានសាងសង់ចប់នៅឆ្នាំ ១៤៣៩។ ដោយមានកម្ពស់ ១៤២ ម៉ែត្រ វិហារស្ត្រាសបួរ ជាអគារខ្ពស់ជាងគេលើពិភពលោក ចាប់ពីឆ្នាំ ១៦៤៧ ដល់ឆ្នាំ ១៨៧៤។ គេបានគ្រោងសាងប៉មមួយទៀតនៅខាងត្បូង ប៉ុន្តែមិនដែលបានសាងសង់ទេ ដូច្នេះវិហារនេះមានប៉មតែម្ខាង។",
         "នៅខាងក្នុង មាននាឡិកាតារាសាស្ត្រដ៏ល្បី។ គ្រឿងម៉ាស៊ីនបច្ចុប្បន្នរបស់វា ធ្វើនៅឆ្នាំ ១៨៤២ ហើយរៀងរាល់ថ្ងៃនៅម៉ោង ១២:៣០ រូបចម្លាក់តូចៗរបស់វានឹងដើរក្បួន រួមទាំងសាវ័កដើរកាត់មុខព្រះយេស៊ូ។ ទ្វារខាងត្បូង ដែលសាងសង់ប្រហែលឆ្នាំ ១២២៥ មានរូបចម្លាក់ដ៏ល្បីតំណាងឲ្យសាសនាចក្រ និងសាលាប្រជុំសាសនាយូដា។",
-        "ក្នុងរូបថតរបស់ខ្ញុំ៖ វិហារមើលពីទីលាន Place du Château ពេលគេកំពុងដំឡើងតូបផ្សារណូអែល ប៉ម និងកំពូលស្រួចពីទិសផ្សេងៗ ជញ្ជាំងខាងត្បូងដ៏វែងជាមួយទ្រនាប់ថ្ម ជ្រុងមួយនៃប៉មដែលមានរូបចម្លាក់សេះ និងក្លោងទ្វារចម្លាក់ថ្មនៅពីលើទ្វារធំ។"
+        "ក្នុងរូបថតរបស់ខ្ញុំ៖ វិហារមើលពីទីលាន Place du Château ពេលគេកំពុងដំឡើងតូបផ្សារណូអែល មុខវិហារនៅចុងផ្លូវ Rue Mercière ប៉ម និងកំពូលស្រួចពីទិសផ្សេងៗ រួមទាំងពីមាត់ទន្លេ និងពេលថ្ងៃលិច ជញ្ជាំងខាងត្បូងដ៏វែងជាមួយទ្រនាប់ថ្ម ជ្រុងមួយនៃប៉មដែលមានរូបចម្លាក់សេះ និងរូបជិតនៃទ្វារធំ៖ ក្លោងទ្វារចម្លាក់ ផ្ទាំងចម្លាក់ឆ្កាងព្រះយេស៊ូ និងរូបចម្លាក់ព្យាការីខ្ពស់ៗនៅក្បែរទ្វារ។"
        ],
        "src": "Wikipedia, \"Strasbourg Cathedral\"; City of Strasbourg (strasbourg.eu), \"The Cathedral\"; Visit Strasbourg; Lonely Planet."
       },
@@ -138,7 +446,7 @@
       {
        "key": "saintpaul",
        "slug": "saint-paul-church",
-       "n": 1,
+       "n": 2,
        "name": "Saint-Paul Church",
        "km": "វិហារសាំងប៉ូល",
        "sub": "Église Saint-Paul · 1892–1897",
@@ -165,14 +473,135 @@
        "d": [
         "Saint-Paul Church was built between 1892 and 1897, when Strasbourg was part of the German Empire, as a Protestant church for the soldiers of the German garrison. The architect was Louis Müller, and the style is neo-Gothic.",
         "Its two matching spires rise 76 metres, and it stands at the southern tip of an island in the River Ill, so visitors often mistake it for the cathedral. Today it is a Reformed church, and it has been a listed historic monument since 1998.",
-        "In my photograph: the church seen down the river, with the bridge in front and autumn trees on both banks."
+        "In my photographs: the church seen down the river, with the bridge in front and autumn trees on both banks, and its twin spires glowing orange at sunset."
        ],
        "dk": [
         "វិហារសាំងប៉ូល ត្រូវបានសាងសង់ពីឆ្នាំ ១៨៩២ ដល់ ១៨៩៧ នៅពេលដែលក្រុងស្ត្រាសបួរ ជាផ្នែកមួយនៃចក្រភពអាល្លឺម៉ង់ ដើម្បីជាវិហារប្រូតេស្តង់សម្រាប់ទាហាននៃកងយោធាអាល្លឺម៉ង់។ ស្ថាបត្យករគឺលោក Louis Müller ហើយរចនាបថគឺហ្គោធិកថ្មី។",
         "កំពូលភ្លោះទាំងពីររបស់វា មានកម្ពស់ ៧៦ ម៉ែត្រ ហើយវាឈរនៅចុងខាងត្បូងនៃកោះមួយលើទន្លេ Ill ដូច្នេះភ្ញៀវទេសចរជាញឹកញាប់គិតថាវាជាវិហារធំ។ សព្វថ្ងៃ វាជាវិហារនិកាយរេហ្វម ហើយត្រូវបានចុះបញ្ជីជាវិមានប្រវត្តិសាស្ត្រតាំងពីឆ្នាំ ១៩៩៨។",
-        "ក្នុងរូបថតរបស់ខ្ញុំ៖ វិហារមើលតាមដងទន្លេ មានស្ពាននៅខាងមុខ និងដើមឈើរដូវស្លឹកឈើជ្រុះនៅលើច្រាំងទាំងសងខាង។"
+        "ក្នុងរូបថតរបស់ខ្ញុំ៖ វិហារមើលតាមដងទន្លេ មានស្ពាននៅខាងមុខ និងដើមឈើរដូវស្លឹកឈើជ្រុះនៅលើច្រាំងទាំងសងខាង និងកំពូលភ្លោះរបស់វាដែលភ្លឺពណ៌ទឹកក្រូចពេលថ្ងៃលិច។"
        ],
        "src": "Wikipedia, \"St. Paul's Church, Strasbourg\"; Visit Strasbourg, \"St. Paul's Church\"; Musée protestant."
+      },
+      {
+       "key": "saintpierre",
+       "slug": "saint-pierre-le-jeune-catholic-church",
+       "n": 4,
+       "name": "Saint-Pierre-le-Jeune Catholic Church",
+       "km": "វិហារកាតូលិក សាំងព្យែរឡឺហ្សឺន",
+       "sub": "Église Saint-Pierre-le-Jeune catholique · 1889–1893",
+       "short": "A pink sandstone church crowned by a great green dome, the largest dome in Alsace.",
+       "shortkm": "វិហារថ្មភក់ពណ៌ផ្កាឈូក ដែលមានដំបូលមូលពណ៌បៃតងធំ ជាដំបូលមូលធំជាងគេក្នុងតំបន់អាល់សាស។",
+       "facts": [
+        [
+         "Built",
+         "1889–1893"
+        ],
+        [
+         "Architects",
+         "August Hartel and Skjold Neckelmann"
+        ],
+        [
+         "Style",
+         "Romanesque Revival"
+        ],
+        [
+         "Dome",
+         "18.5 m wide, 50 m high inside"
+        ]
+       ],
+       "d": [
+        "Saint-Pierre-le-Jeune Catholic Church was built between 1889 and 1893, after Strasbourg became part of the German Empire. It was designed by the architects August Hartel and Skjold Neckelmann in a Romanesque Revival style, using pink and red sandstone.",
+        "Its dome is the largest in Alsace: about 18.5 metres across and 50 metres high inside. Before this church was built, Catholics and Lutherans had shared the medieval church of the same name in the old town.",
+        "It stands beside the Palais de Justice, which Neckelmann also designed.",
+        "In my photographs: the church across the canal, with the lion statue on the bridge in front; the church next to the Palais de Justice; me standing in front of it; and the front in late afternoon light under a blue sky."
+       ],
+       "dk": [
+        "វិហារកាតូលិក Saint-Pierre-le-Jeune ត្រូវបានសាងសង់ពីឆ្នាំ ១៨៨៩ ដល់ ១៨៩៣ ក្រោយពេលក្រុងស្ត្រាសបួរ ក្លាយជាផ្នែកមួយនៃចក្រភពអាល្លឺម៉ង់។ វាត្រូវបានរចនាដោយស្ថាបត្យករ August Hartel និង Skjold Neckelmann តាមរចនាបថរ៉ូម៉ាណេស្កថ្មី ដោយប្រើថ្មភក់ពណ៌ផ្កាឈូក និងក្រហម។",
+        "ដំបូលមូលរបស់វាធំជាងគេនៅតំបន់អាល់សាស៖ ទទឹងប្រហែល ១៨,៥ ម៉ែត្រ និងកម្ពស់ ៥០ ម៉ែត្រនៅខាងក្នុង។ មុនពេលសាងសង់វិហារនេះ ពួកកាតូលិក និងលូធើរ៉ាន បានប្រើវិហារបុរាណដែលមានឈ្មោះដូចគ្នានៅក្នុងទីក្រុងចាស់ជាមួយគ្នា។",
+        "វាឈរនៅក្បែរវាំងយុត្តិធម៌ (Palais de Justice) ដែលលោក Neckelmann ក៏ជាអ្នករចនាដែរ។",
+        "ក្នុងរូបថតរបស់ខ្ញុំ៖ វិហារមើលកាត់ប្រឡាយ មានរូបចម្លាក់សិង្ហនៅលើស្ពានខាងមុខ វិហារនៅក្បែរវាំងយុត្តិធម៌ រូបខ្ញុំឈរនៅខាងមុខវា និងមុខវិហារក្នុងពន្លឺពេលរសៀល ក្រោមមេឃពណ៌ខៀវ។"
+       ],
+       "src": "Wikipedia, \"Saint-Pierre-le-Jeune Catholic Church\"; Visit Strasbourg."
+      },
+      {
+       "key": "justice",
+       "slug": "palais-de-justice",
+       "n": 4,
+       "name": "Palais de Justice",
+       "km": "វាំងយុត្តិធម៌",
+       "sub": "Strasbourg courthouse · 1894–1898",
+       "short": "A neo-Greek courthouse of grey sandstone, with a green copper roof lantern and a figure of Justice above the columns.",
+       "shortkm": "តុលាការបែបក្រិកថ្មី ធ្វើពីថ្មភក់ពណ៌ប្រផេះ មានដំបូលស្ពាន់ពណ៌បៃតង និងរូបចម្លាក់យុត្តិធម៌នៅពីលើសសរ។",
+       "facts": [
+        [
+         "Built",
+         "1894–1898"
+        ],
+        [
+         "Architect",
+         "Skjold Neckelmann"
+        ],
+        [
+         "Style",
+         "Neo-Greek"
+        ],
+        [
+         "Renovated",
+         "Completed 2016"
+        ]
+       ],
+       "d": [
+        "The Palais de Justice houses Strasbourg's main court. It was built between 1894 and 1898 by the Danish architect Skjold Neckelmann, after the death of his partner August Hartel, and was his last major work.",
+        "It is built in a neo-Greek style, with some Egyptian touches such as sphinxes. It was renovated and extended by the Spanish architect Jordi Garcés, and the work was completed in 2016.",
+        "In my photographs: the front with its columns and the words PALAIS DE JUSTICE, the copper lantern and flag on the roof, and the building seen across the canal next to Saint-Pierre-le-Jeune."
+       ],
+       "dk": [
+        "វាំងយុត្តិធម៌ ជាទីតាំងតុលាការធំរបស់ក្រុងស្ត្រាសបួរ។ វាត្រូវបានសាងសង់ពីឆ្នាំ ១៨៩៤ ដល់ ១៨៩៨ ដោយស្ថាបត្យករជនជាតិដាណឺម៉ាក Skjold Neckelmann ក្រោយពេលដៃគូរបស់គាត់ គឺលោក August Hartel បានទទួលមរណភាព ហើយវាជាស្នាដៃធំចុងក្រោយរបស់គាត់។",
+        "វាត្រូវបានសាងសង់តាមរចនាបថក្រិកថ្មី ដោយមានលក្ខណៈអេហ្ស៊ីបខ្លះៗ ដូចជារូបសិង្ហមុខមនុស្ស (sphinx)។ វាត្រូវបានជួសជុល និងពង្រីកដោយស្ថាបត្យករជនជាតិអេស្ប៉ាញ Jordi Garcés ហើយការងារបានបញ្ចប់នៅឆ្នាំ ២០១៦។",
+        "ក្នុងរូបថតរបស់ខ្ញុំ៖ មុខអគារដែលមានសសរ និងពាក្យ PALAIS DE JUSTICE ដំបូលស្ពាន់ និងទង់ជាតិនៅលើដំបូល និងអគារមើលកាត់ប្រឡាយ នៅក្បែរវិហារ Saint-Pierre-le-Jeune។"
+       ],
+       "src": "Wikipedia, \"Palais de Justice, Strasbourg\"; City of Strasbourg (strasbourg.eu)."
+      },
+      {
+       "key": "templeneuf",
+       "slug": "temple-neuf",
+       "n": 1,
+       "name": "Temple Neuf",
+       "km": "វិហារ Temple Neuf",
+       "sub": "Lutheran church · rebuilt 1874–1877",
+       "short": "A Lutheran church of pink sandstone, rebuilt after the old Dominican church burned in the siege of 1870.",
+       "shortkm": "វិហារលូធើរ៉ានធ្វើពីថ្មភក់ពណ៌ផ្កាឈូក ដែលសាងសង់ឡើងវិញ ក្រោយពេលវិហារដូមីនីកាំងចាស់ត្រូវភ្លើងឆេះក្នុងសង្គ្រាមឆ្នាំ ១៨៧០។",
+       "facts": [
+        [
+         "First built",
+         "1260 (Dominican convent)"
+        ],
+        [
+         "Destroyed",
+         "August 1870"
+        ],
+        [
+         "Rebuilt",
+         "1874–1877"
+        ],
+        [
+         "Architect",
+         "Émile Salomon"
+        ]
+       ],
+       "d": [
+        "Temple Neuf is a Lutheran church built on the site of a Dominican convent founded in 1260, where the medieval thinker Meister Eckhart studied.",
+        "The old church held the city library in its former choir. On the night of 24–25 August 1870, during the siege of Strasbourg in the Franco-Prussian War, it was destroyed by shelling, and the city and university libraries burned with it.",
+        "The present church was built between 1874 and 1877 by the architect Émile Salomon, in pink sandstone and a neo-Romanesque style.",
+        "In my photograph: the front of the church at dusk, with the wooden huts of the Christmas market in front of it."
+       ],
+       "dk": [
+        "Temple Neuf ជាវិហារលូធើរ៉ាន ដែលសាងសង់លើទីតាំងអារាមដូមីនីកាំងមួយ ដែលបានបង្កើតឡើងនៅឆ្នាំ ១២៦០ ជាកន្លែងដែលអ្នកគិតល្បីនៃយុគកណ្តាល Meister Eckhart ធ្លាប់រៀន។",
+        "វិហារចាស់ ធ្លាប់ដាក់បណ្ណាល័យទីក្រុងនៅក្នុងផ្នែកខាងក្នុងរបស់វា។ នៅយប់ថ្ងៃទី ២៤ ដល់ ២៥ ខែសីហា ឆ្នាំ ១៨៧០ ក្នុងពេលព័ទ្ធក្រុងស្ត្រាសបួរ ក្នុងសង្គ្រាមបារាំង-ព្រុស្ស៊ី វាត្រូវបានបំផ្លាញដោយគ្រាប់កាំភ្លើងធំ ហើយបណ្ណាល័យទីក្រុង និងបណ្ណាល័យសាកលវិទ្យាល័យ ក៏ត្រូវឆេះជាមួយដែរ។",
+        "វិហារបច្ចុប្បន្ន ត្រូវបានសាងសង់ពីឆ្នាំ ១៨៧៤ ដល់ ១៨៧៧ ដោយស្ថាបត្យករ Émile Salomon ធ្វើពីថ្មភក់ពណ៌ផ្កាឈូក តាមរចនាបថរ៉ូម៉ាណេស្កថ្មី។",
+        "ក្នុងរូបថតរបស់ខ្ញុំ៖ មុខវិហារពេលព្រលប់ ដែលមានតូបឈើនៃផ្សារណូអែលនៅខាងមុខ។"
+       ],
+       "src": "Wikipedia, \"Temple Neuf, Strasbourg\"; Musée protestant, \"The New Temple\"."
       },
       {
        "key": "saintetienne",
@@ -210,9 +639,81 @@
        "src": "Wikipedia, \"Saint Stephen's Church, Strasbourg\"; Structurae."
       },
       {
+       "key": "christmas",
+       "slug": "christmas-market",
+       "n": 3,
+       "name": "Christmas Market",
+       "km": "ផ្សារបុណ្យណូអែល",
+       "sub": "Christkindelsmärik · since 1570",
+       "short": "One of the oldest Christmas markets in Europe, with a giant Christmas tree on Place Kléber.",
+       "shortkm": "ផ្សារណូអែលមួយក្នុងចំណោមផ្សារចាស់ជាងគេនៅអឺរ៉ុប ដែលមានដើមណូអែលយក្សនៅលើទីលាន Place Kléber។",
+       "facts": [
+        [
+         "First held",
+         "1570"
+        ],
+        [
+         "Name",
+         "Christkindelsmärik, \"market of the Christ Child\""
+        ],
+        [
+         "Great tree",
+         "About 30 m, on Place Kléber"
+        ]
+       ],
+       "d": [
+        "Strasbourg's Christmas market, called the Christkindelsmärik in the Alsatian dialect, began in 1570 and is one of the oldest Christmas markets in Europe. It was first held at the foot of the cathedral and moved around the city before settling on Place Broglie in 1871.",
+        "Today the market spreads across many squares in the old town. Every year a fir tree about 30 metres tall is set up and decorated on Place Kléber.",
+        "In my photographs: the great Christmas tree and the market huts on Place Kléber, with the spire of Temple Neuf and the cathedral spire behind, and a painted house front decorated with teddy bears riding in golden hot-air balloons."
+       ],
+       "dk": [
+        "ផ្សារបុណ្យណូអែលរបស់ក្រុងស្ត្រាសបួរ ដែលហៅជាគ្រាមភាសាអាល់សាសថា Christkindelsmärik បានចាប់ផ្តើមនៅឆ្នាំ ១៥៧០ ហើយជាផ្សារណូអែលមួយក្នុងចំណោមផ្សារចាស់ជាងគេនៅអឺរ៉ុប។ ដំបូងឡើយ វាត្រូវបានរៀបចំនៅជើងវិហារ ហើយបានផ្លាស់ទីលំនៅជុំវិញទីក្រុង មុនពេលតាំងនៅលើទីលាន Place Broglie នៅឆ្នាំ ១៨៧១។",
+        "សព្វថ្ងៃ ផ្សារនេះលាតសន្ធឹងលើទីលានជាច្រើនក្នុងទីក្រុងចាស់។ រៀងរាល់ឆ្នាំ គេដំឡើង និងតុបតែងដើមស្រល់ខ្ពស់ប្រហែល ៣០ ម៉ែត្រ នៅលើទីលាន Place Kléber។",
+        "ក្នុងរូបថតរបស់ខ្ញុំ៖ ដើមណូអែលធំ និងតូបផ្សារនៅលើទីលាន Place Kléber ដែលមានកំពូលស្រួចនៃវិហារ Temple Neuf និងវិហារធំនៅពីក្រោយ និងមុខផ្ទះដែលលាបពណ៌ ដែលតុបតែងដោយតុក្កតាខ្លាឃ្មុំជិះប៉េងប៉ោងមាស។"
+       ],
+       "src": "City of Strasbourg, \"Strasbourg, Capital of Christmas – Our history\"; Wikipedia, \"Christkindelsmärik\"; Visit Strasbourg."
+      },
+      {
+       "key": "river",
+       "slug": "river-ill",
+       "n": 7,
+       "name": "Along the River Ill",
+       "km": "តាមដងទន្លេ Ill",
+       "sub": "Quays, bridges and old houses",
+       "short": "The River Ill and its canals wrap around the old city, past the Historical Museum, the Lycée des Pontonniers and rows of old houses.",
+       "shortkm": "ទន្លេ Ill និងប្រឡាយរបស់វា ព័ទ្ធជុំវិញទីក្រុងចាស់ កាត់តាមសារមន្ទីរប្រវត្តិសាស្ត្រ សាលា Lycée des Pontonniers និងជួរផ្ទះចាស់ៗ។",
+       "facts": [
+        [
+         "River",
+         "Ill, a tributary of the Rhine"
+        ],
+        [
+         "Historical Museum building",
+         "1586–1588"
+        ],
+        [
+         "Lycée des Pontonniers",
+         "1902"
+        ]
+       ],
+       "d": [
+        "The old centre of Strasbourg is an island surrounded by the River Ill and its canal. Walking and cycling along the quays is one of the best ways to see the city.",
+        "On the bank near the Pont du Corbeau stands the Grande Boucherie, the city's old butchers' hall, built in 1586–1588. Since 1920 it has housed the Historical Museum of Strasbourg.",
+        "Further along is the Lycée des Pontonniers, a school whose building was finished in 1902 to designs by Johann Karl Ott, in a style inspired by German architecture of the 15th and 16th centuries.",
+        "In my photographs: the canal with a glass tour boat beside the Historical Museum and half-timbered houses on the right; the Lycée des Pontonniers above the water; sunset over the river with a tram crossing the bridge; the river with the dome of Saint-Pierre-le-Jeune in the distance; old houses on the quay with a café boat and a speedboat; and a church tower seen across the water."
+       ],
+       "dk": [
+        "មជ្ឈមណ្ឌលចាស់នៃក្រុងស្ត្រាសបួរ ជាកោះមួយដែលព័ទ្ធជុំវិញដោយទន្លេ Ill និងប្រឡាយរបស់វា។ ការដើរ និងជិះកង់តាមមាត់ទន្លេ ជាវិធីល្អបំផុតមួយដើម្បីមើលទីក្រុង។",
+        "នៅលើច្រាំងជិតស្ពាន Pont du Corbeau មានអគារ Grande Boucherie ដែលជាសាលលក់សាច់ចាស់របស់ទីក្រុង សាងសង់នៅឆ្នាំ ១៥៨៦–១៥៨៨។ ចាប់ពីឆ្នាំ ១៩២០ វាជាទីតាំងសារមន្ទីរប្រវត្តិសាស្ត្រនៃក្រុងស្ត្រាសបួរ។",
+        "បន្តទៅមុខទៀត គឺសាលារៀន Lycée des Pontonniers ដែលអគាររបស់វាសាងសង់ចប់នៅឆ្នាំ ១៩០២ តាមការរចនារបស់លោក Johann Karl Ott តាមរចនាបថដែលយកគំរូពីស្ថាបត្យកម្មអាល្លឺម៉ង់នៃសតវត្សទី ១៥ និង ១៦។",
+        "ក្នុងរូបថតរបស់ខ្ញុំ៖ ប្រឡាយដែលមានទូកទេសចរណ៍កញ្ចក់ នៅក្បែរសារមន្ទីរប្រវត្តិសាស្ត្រ និងផ្ទះឈើបុរាណនៅខាងស្តាំ សាលា Lycée des Pontonniers នៅលើមាត់ទឹក ថ្ងៃលិចលើទន្លេ ដែលមានរថភ្លើងឆ្លងស្ពាន ទន្លេដែលមានដំបូលមូលនៃវិហារ Saint-Pierre-le-Jeune នៅពីចម្ងាយ ផ្ទះចាស់ៗនៅលើច្រាំង ជាមួយទូកកាហ្វេ និងទូកល្បឿនលឿន និងប៉មវិហារមួយមើលកាត់ទឹក។"
+       ],
+       "src": "City of Strasbourg (strasbourg.eu), \"Les Grandes Boucheries\"; Wikipedia, \"Musée historique de Strasbourg\" and \"Pontonniers International High School\"."
+      },
+      {
        "key": "streets",
        "slug": "city-streets",
-       "n": 3,
+       "n": 9,
        "name": "Around the City",
        "km": "ជុំវិញទីក្រុង",
        "sub": "Streets and churches of Strasbourg",
@@ -230,13 +731,174 @@
        ],
        "d": [
         "Strasbourg is an easy city to cross by bicycle and tram. Many of its wide avenues have tram tracks on both sides and a bicycle path running down the middle under a double row of trees.",
-        "On Rue de l'Université I found a small church built of brown sandstone, with round arches, a carved doorway and a stone cross on top. I could not confirm its name, so I have not given one here.",
-        "In my photographs: the sandstone church at the corner of Rue de l'Université, an avenue with tram tracks and a bicycle path under bare autumn trees, and me with my bicycle on Rue Mercière, with the cathedral's west front and spire behind me and the Christmas lights already up."
+        "On Rue de l'Université I found a small church built of brown sandstone, with round arches, a carved doorway and a stone cross on top. I could not confirm its name, so I have not given one here. Other buildings I passed, whose names I could not confirm, include a neo-Gothic church with red doors, a grand villa behind a flower garden, and a stone building with a tall clock tower near the port, marked \"Capitainerie\" on the bus stop.",
+        "In my photographs: the sandstone church on Rue de l'Université; an avenue with tram tracks and a bicycle path under bare autumn trees; me with my bicycle on Rue Mercière, with the cathedral behind me; me in front of a blue tram with a church tower behind; brick arches with a large bronze head; a stone statue of a fisherman pulling his net on a bridge; and the other buildings named above."
        ],
        "dk": [
         "ក្រុងស្ត្រាសបួរ ជាទីក្រុងដែលងាយស្រួលធ្វើដំណើរដោយកង់ និងរថភ្លើង។ មហាវិថីធំៗជាច្រើន មានផ្លូវរថភ្លើងនៅសងខាង និងផ្លូវកង់នៅកណ្តាល ក្រោមជួរដើមឈើពីរជួរ។",
-        "នៅលើផ្លូវ Rue de l'Université ខ្ញុំបានឃើញវិហារតូចមួយធ្វើពីថ្មភក់ពណ៌ត្នោត មានក្លោងទ្វាររាងមូល ទ្វារចម្លាក់ និងឈើឆ្កាងថ្មនៅលើកំពូល។ ខ្ញុំមិនអាចបញ្ជាក់ឈ្មោះរបស់វាបានទេ ដូច្នេះខ្ញុំមិនដាក់ឈ្មោះនៅទីនេះទេ។",
-        "ក្នុងរូបថតរបស់ខ្ញុំ៖ វិហារថ្មភក់នៅកែងផ្លូវ Rue de l'Université មហាវិថីមួយដែលមានផ្លូវរថភ្លើង និងផ្លូវកង់ ក្រោមដើមឈើស្លឹកជ្រុះ និងរូបខ្ញុំជាមួយកង់របស់ខ្ញុំនៅលើផ្លូវ Rue Mercière ដែលមានមុខវិហារ និងកំពូលស្រួចនៅពីក្រោយ និងភ្លើងបុណ្យណូអែលដែលគេបានដំឡើងរួចហើយ។"
+        "នៅលើផ្លូវ Rue de l'Université ខ្ញុំបានឃើញវិហារតូចមួយធ្វើពីថ្មភក់ពណ៌ត្នោត មានក្លោងទ្វាររាងមូល ទ្វារចម្លាក់ និងឈើឆ្កាងថ្មនៅលើកំពូល។ ខ្ញុំមិនអាចបញ្ជាក់ឈ្មោះរបស់វាបានទេ ដូច្នេះខ្ញុំមិនដាក់ឈ្មោះនៅទីនេះទេ។ អគារផ្សេងទៀតដែលខ្ញុំបានដើរកាត់ ហើយមិនអាចបញ្ជាក់ឈ្មោះបាន រួមមាន វិហារបែបហ្គោធិកថ្មីដែលមានទ្វារក្រហម វិមានធំមួយនៅពីក្រោយសួនផ្កា និងអគារថ្មមួយដែលមានប៉មនាឡិកាខ្ពស់ នៅជិតកំពង់ផែ ដែលស្លាកចំណតឡានក្រុងសរសេរថា \"Capitainerie\"។",
+        "ក្នុងរូបថតរបស់ខ្ញុំ៖ វិហារថ្មភក់នៅផ្លូវ Rue de l'Université មហាវិថីដែលមានផ្លូវរថភ្លើង និងផ្លូវកង់ក្រោមដើមឈើស្លឹកជ្រុះ រូបខ្ញុំជាមួយកង់នៅផ្លូវ Rue Mercière ដែលមានវិហារនៅពីក្រោយ រូបខ្ញុំនៅមុខរថភ្លើងពណ៌ខៀវ ដែលមានប៉មវិហារនៅពីក្រោយ ក្លោងទ្វារឥដ្ឋជាមួយក្បាលរូបចម្លាក់សំរិទ្ធធំ រូបចម្លាក់ថ្មអ្នកនេសាទកំពុងទាញសំណាញ់លើស្ពាន និងអគារផ្សេងៗដែលបានរៀបរាប់ខាងលើ។"
+       ],
+       "src": "My own visit."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "switzerland",
+   "name": "Switzerland",
+   "km": "ស្វីស",
+   "cities": [
+    {
+     "key": "basel",
+     "name": "Basel",
+     "km": "បាស៊ែល",
+     "region": "Basel-Stadt, Switzerland",
+     "intro": "Basel sits on the Rhine where Switzerland, France and Germany meet. Its old town is full of red sandstone, painted façades and tiled roofs.",
+     "introkm": "ទីក្រុងបាស៊ែល ស្ថិតនៅលើទន្លេរ៉ាំង ត្រង់កន្លែងដែលប្រទេសស្វីស បារាំង និងអាល្លឺម៉ង់ជួបគ្នា។ ទីក្រុងចាស់របស់វាពោរពេញដោយថ្មភក់ក្រហម មុខអគារលាបពណ៌ និងដំបូលក្បឿងចម្រុះពណ៌។",
+     "places": [
+      {
+       "key": "minster",
+       "slug": "basel-minster",
+       "n": 5,
+       "name": "Basel Minster",
+       "km": "វិហារធំបាស៊ែល (Münster)",
+       "sub": "Basler Münster · 1019–1500",
+       "short": "A red sandstone cathedral with twin Gothic towers and a roof of coloured tiles, high above the Rhine.",
+       "shortkm": "វិហារថ្មភក់ក្រហម មានប៉មហ្គោធិកភ្លោះ និងដំបូលក្បឿងចម្រុះពណ៌ ឈរខ្ពស់លើទន្លេរ៉ាំង។",
+       "facts": [
+        [
+         "Consecrated",
+         "1019"
+        ],
+        [
+         "Built",
+         "1019–1500"
+        ],
+        [
+         "Style",
+         "Romanesque and Gothic"
+        ],
+        [
+         "Today",
+         "Reformed Protestant church"
+        ]
+       ],
+       "d": [
+        "Basel Minster stands on the hill above the Rhine. It was first a Catholic cathedral and is today a Reformed Protestant church. The first building was consecrated in 1019, and work went on in Romanesque and Gothic styles until about 1500.",
+        "The great Basel earthquake of 1356 destroyed its five towers and much of the vaulting. The church was rebuilt afterwards, and the two west towers are named after Saint George and Saint Martin.",
+        "The scholar Erasmus of Rotterdam, who died in Basel in 1536, is buried in the church.",
+        "In my photographs: the choir and the two spires seen from across the Rhine, framed by yellow mullein flowers, and a closer view of the patterned tile roof under a blue summer sky."
+       ],
+       "dk": [
+        "វិហារធំបាស៊ែល ឈរនៅលើភ្នំតូចមួយពីលើទន្លេរ៉ាំង។ ដំបូងឡើយវាជាវិហារកាតូលិក ហើយសព្វថ្ងៃជាវិហារប្រូតេស្តង់។ អគារដំបូងត្រូវបានសម្ពោធនៅឆ្នាំ ១០១៩ ហើយការសាងសង់បានបន្តតាមរចនាបថរ៉ូម៉ាណេស្ក និងហ្គោធិក រហូតដល់ប្រហែលឆ្នាំ ១៥០០។",
+        "រញ្ជួយដីដ៏ធំនៅបាស៊ែលឆ្នាំ ១៣៥៦ បានបំផ្លាញប៉មទាំងប្រាំ និងពិដានជាច្រើន។ វិហារត្រូវបានសាងសង់ឡើងវិញ ហើយប៉មទាំងពីរខាងលិចមានឈ្មោះតាមព្រះនាម Saint George និង Saint Martin។",
+        "អ្នកប្រាជ្ញ Erasmus នៃទីក្រុង Rotterdam ដែលបានទទួលមរណភាពនៅបាស៊ែលឆ្នាំ ១៥៣៦ ត្រូវបានបញ្ចុះនៅក្នុងវិហារនេះ។",
+        "ក្នុងរូបថតរបស់ខ្ញុំ៖ ផ្នែកខាងក្រោយ និងកំពូលស្រួចទាំងពីរ មើលពីត្រើយម្ខាងទន្លេរ៉ាំង ដែលមានផ្កាលឿងនៅខាងមុខ និងរូបជិតនៃដំបូលក្បឿងចម្រុះពណ៌ ក្រោមមេឃខៀវរដូវក្តៅ។"
+       ],
+       "src": "Wikipedia, \"Basel Minster\"; Frommer's; Mahler Foundation."
+      },
+      {
+       "key": "rathaus",
+       "slug": "basel-town-hall",
+       "n": 2,
+       "name": "Basel Town Hall",
+       "km": "សាលាក្រុងបាស៊ែល (Rathaus)",
+       "sub": "Rathaus · 1504–1514",
+       "short": "A bright red town hall on the Marktplatz, covered with paintings and topped by a tall tower.",
+       "shortkm": "សាលាក្រុងពណ៌ក្រហមភ្លឺ នៅលើទីលានផ្សារ Marktplatz ដែលពោរពេញដោយគំនូរ និងមានប៉មខ្ពស់។",
+       "facts": [
+        [
+         "Main building",
+         "1504–1514"
+        ],
+        [
+         "Tower",
+         "1899–1901"
+        ],
+        [
+         "Material",
+         "Red sandstone"
+        ],
+        [
+         "Today",
+         "Seat of the cantonal parliament and government"
+        ]
+       ],
+       "d": [
+        "Basel joined the Swiss Confederation in 1501. To mark this, the Grand Council decided in 1503 to build a new town hall, and the main building with its three arches was built between 1504 and 1514. The coats of arms of the Swiss cantons on the battlements date from this time.",
+        "Hans Holbein the Younger later painted the council chamber. The building was enlarged in 1899–1901, when the tall tower was added. Today the parliament and government of the canton of Basel-Stadt meet here.",
+        "In my photographs: the whole painted front on the Marktplatz with its clock and golden spire, and a close view of the red tower, the golden spire and the figure holding the Basel flag."
+       ],
+       "dk": [
+        "បាស៊ែលបានចូលរួមជាមួយសហព័ន្ធស្វីសនៅឆ្នាំ ១៥០១។ ដើម្បីរំលឹកដល់ព្រឹត្តិការណ៍នេះ ក្រុមប្រឹក្សាធំបានសម្រេចនៅឆ្នាំ ១៥០៣ ឲ្យសាងសង់សាលាក្រុងថ្មី ហើយអគារធំដែលមានក្លោងទ្វារបី ត្រូវបានសាងសង់ពីឆ្នាំ ១៥០៤ ដល់ ១៥១៤។ និមិត្តសញ្ញារបស់ខេត្ត (canton) ស្វីសនៅលើកំពែង ក៏មានតាំងពីពេលនោះមក។",
+        "ក្រោយមក វិចិត្រករ Hans Holbein the Younger បានគូររូបក្នុងបន្ទប់ប្រជុំ។ អគារត្រូវបានពង្រីកនៅឆ្នាំ ១៨៩៩–១៩០១ ពេលដែលគេបន្ថែមប៉មខ្ពស់។ សព្វថ្ងៃ សភា និងរដ្ឋាភិបាលនៃខេត្ត Basel-Stadt ប្រជុំនៅទីនេះ។",
+        "ក្នុងរូបថតរបស់ខ្ញុំ៖ មុខអគារលាបគំនូរទាំងមូលនៅលើទីលាន Marktplatz ដែលមាននាឡិកា និងកំពូលមាស និងរូបជិតនៃប៉មក្រហម កំពូលមាស និងរូបចម្លាក់កាន់ទង់បាស៊ែល។"
+       ],
+       "src": "Canton of Basel-Stadt (bs.ch), \"Das Basler Rathaus\"; Wikipedia, \"Basel Town Hall\"."
+      },
+      {
+       "key": "spalentor",
+       "slug": "spalentor-gate",
+       "n": 2,
+       "name": "Spalentor",
+       "km": "ទ្វារក្រុង Spalentor",
+       "sub": "City gate · about 1400",
+       "short": "The finest of Basel's three surviving city gates, with a tall tiled roof and two round towers.",
+       "shortkm": "ទ្វារក្រុងស្អាតបំផុតក្នុងចំណោមទ្វារក្រុងទាំងបីដែលនៅសល់របស់បាស៊ែល មានដំបូលក្បឿងខ្ពស់ និងប៉មមូលពីរ។",
+       "facts": [
+        [
+         "Built",
+         "About 1400"
+        ],
+        [
+         "Part of",
+         "Outer city wall, after the 1356 earthquake"
+        ],
+        [
+         "Figures",
+         "Madonna and two prophets, about 1400–1420"
+        ]
+       ],
+       "d": [
+        "The Spalentor is the most impressive of the three city gates that survive from Basel's outer walls of around 1400. Goods coming from Alsace entered the city through this gate.",
+        "It has a square main tower with two round towers on the side facing away from the city. The outer side is decorated with three 15th-century figures: the Madonna and two prophets. Most of the walls were pulled down in the 1800s, but this gate was saved.",
+        "In my photographs: the gate seen from the old-town street, with its patterned tile roof and clock, once with people walking under the arch and once with a colourful tram passing beside it."
+       ],
+       "dk": [
+        "Spalentor ជាទ្វារក្រុងដ៏អស្ចារ្យបំផុត ក្នុងចំណោមទ្វារក្រុងទាំងបី ដែលនៅសល់ពីកំពែងក្រៅរបស់បាស៊ែល ពីប្រហែលឆ្នាំ ១៤០០។ ទំនិញដែលមកពីតំបន់អាល់សាស បានចូលទីក្រុងតាមទ្វារនេះ។",
+        "វាមានប៉មធំរាងការ៉េ និងប៉មមូលពីរនៅខាងក្រៅទីក្រុង។ ផ្នែកខាងក្រៅត្រូវបានតុបតែងដោយរូបចម្លាក់បីពីសតវត្សទី ១៥៖ ព្រះនាងម៉ារី និងព្យាការីពីរនាក់។ កំពែងភាគច្រើនត្រូវបានរុះចោលក្នុងសតវត្សទី ១៩ ប៉ុន្តែទ្វារនេះត្រូវបានរក្សាទុក។",
+        "ក្នុងរូបថតរបស់ខ្ញុំ៖ ទ្វារក្រុងមើលពីផ្លូវក្នុងទីក្រុងចាស់ ជាមួយដំបូលក្បឿងមានលំនាំ និងនាឡិកា ម្តងមានមនុស្សដើរក្រោមក្លោងទ្វារ និងម្តងទៀតមានរថភ្លើងចម្រុះពណ៌ឆ្លងកាត់ក្បែរ។"
+       ],
+       "src": "Basel Tourism (basel.com); MySwitzerland; Wikipedia, \"Walls of Basel\"."
+      },
+      {
+       "key": "streets",
+       "slug": "old-town-streets",
+       "n": 2,
+       "name": "Old Town Streets",
+       "km": "ផ្លូវក្នុងទីក្រុងចាស់",
+       "sub": "Walking around Basel",
+       "short": "Quiet streets of old houses with wooden shutters, flower boxes and tram lines.",
+       "shortkm": "ផ្លូវស្ងាត់ៗ ដែលមានផ្ទះចាស់ៗ បង្អួចឈើ ប្រអប់ផ្កា និងផ្លូវរថភ្លើង។",
+       "facts": [
+        [
+         "Area",
+         "Grossbasel old town"
+        ],
+        [
+         "Getting around",
+         "Tram and on foot"
+        ]
+       ],
+       "d": [
+        "Basel's old town is easy to explore on foot. Many streets keep their tall old houses with painted wooden shutters, and trams run through the wider streets.",
+        "In my photographs: a sloping street lined with white houses, bicycles and potted plants, with a church tower in the distance, and a long street with tram tracks, flower boxes and Swiss flags under a cloudy blue sky. I have not named these streets because I could not confirm their names."
+       ],
+       "dk": [
+        "ទីក្រុងចាស់របស់បាស៊ែល ងាយស្រួលដើរមើល។ ផ្លូវជាច្រើននៅតែមានផ្ទះចាស់ខ្ពស់ៗ ដែលមានបង្អួចឈើលាបពណ៌ ហើយរថភ្លើងរត់កាត់ផ្លូវធំៗ។",
+        "ក្នុងរូបថតរបស់ខ្ញុំ៖ ផ្លូវជម្រាលមួយដែលមានផ្ទះពណ៌ស កង់ និងផើងផ្កា មានប៉មវិហារនៅពីចម្ងាយ និងផ្លូវវែងមួយដែលមានផ្លូវរថភ្លើង ប្រអប់ផ្កា និងទង់ជាតិស្វីស ក្រោមមេឃខៀវមានពពក។ ខ្ញុំមិនបានដាក់ឈ្មោះផ្លូវទាំងនេះទេ ព្រោះខ្ញុំមិនអាចបញ្ជាក់ឈ្មោះបាន។"
        ],
        "src": "My own visit."
       }

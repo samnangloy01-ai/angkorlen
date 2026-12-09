@@ -1,5 +1,7 @@
 # Europe hub + place pages (owner, 2026-12-08). Run from make_sf.py (uses head, img, out, html, json, quote, S, PROMO, LB, SF_URLS).
 EU=json.load(open(S+'europe_places.json'))
+_k=PROMO.index('P=[[WS("al-feature-angkor-wat.jpg")');_k=PROMO.index('];',_k)+2
+PROMO=PROMO[:_k]+'\nif(/^[/]europe/.test(location.pathname))P=[[WS("eu-strasbourg-cathedral-1.jpg"),"Strasbourg Cathedral","/europe-strasbourg-cathedral.html"],[WS("eu-basel-minster-1.jpg"),"Basel Minster","/europe-basel-basel-minster.html"],[WS("eu-amsterdam-canals-1.jpg"),"Amsterdam canals","/europe-amsterdam-canal-ring.html"],[WS("eu-middle-rhine-marksburg-1.jpg"),"Marksburg Castle","/europe-middle-rhine-marksburg-castle.html"],[WS("eu-strasbourg-river-1.jpg"),"Strasbourg, River Ill","/europe-strasbourg-river-ill.html"],[WS("eu-zaandam-gracht-1.jpg"),"Zaandam","/europe-zaandam-gedempte-gracht.html"],[WS("eu-basel-rathaus-1.jpg"),"Basel Town Hall","/europe-basel-basel-town-hall.html"],[WS("eu-strasbourg-christmas-1.jpg"),"Strasbourg Christmas Market","/europe-strasbourg-christmas-market.html"],[WS("eu-middle-rhine-martinsburg-1.jpg"),"Martinsburg Castle","/europe-middle-rhine-martinsburg-castle.html"],[WS("eu-amsterdam-canals-3.jpg"),"Amsterdam canals","/europe-amsterdam-canal-ring.html"],[WS("eu-strasbourg-saintpierre-4.jpg"),"Saint-Pierre-le-Jeune","/europe-strasbourg-saint-pierre-le-jeune-catholic-church.html"],[WS("eu-basel-spalentor-1.jpg"),"Spalentor, Basel","/europe-basel-spalentor-gate.html"]];'+PROMO[_k:]
 EUCSS='''<style>main{max-width:1400px}
 .euhero{position:relative;border-radius:22px;overflow:hidden;min-height:440px;display:flex;align-items:flex-end;margin:6px 0 34px;background:#2b2b2b}
 .euhero img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
@@ -37,7 +39,7 @@ for j,(c,ci,p) in enumerate(ALL):
     facts=''.join(f'<span><strong>{html.escape(a)}:</strong> {html.escape(b)}</span>' for a,b in p['facts'])
     en=''.join(f'<p>{html.escape(x)}</p>' for x in p['d']); km=''.join(f'<p>{html.escape(x)}</p>' for x in p['dk'])
     thumbs=''.join(f'<figure class="ph"><img loading="lazy" decoding="async" draggable="false" src="{img(s0,480)[0]}" alt="{html.escape(n)}, {ci["name"]} – photo {i+2}"><span class="wm">© AngkorLens</span></figure>' for i,s0 in enumerate(ims[1:]))
-    more=''.join(f'<a href="/{eufile(ci2,o)}">{html.escape(o["name"])}</a>' for (_,ci2,o) in ALL if o is not p)
+    more=''.join(f'<a href="/{eufile(ci2,o)}">{html.escape(o["name"])}</a>' for (_,ci2,o) in ALL if o is not p and ci2 is ci)
     maps='https://www.google.com/maps/search/?api=1&query='+quote(n+', '+ci['name']+', '+c['name'])
     out[eufile(ci,p)]=head(f"{n}, {ci['name']} ({p['km']}) – Photos | AngkorLens",desc,url,ogi,ld)+f'''
 <p class="crumb"><a href="/">Home</a> › <a href="/europe.html">Europe</a> › {html.escape(ci['name'])} › {html.escape(n)}</p>
@@ -59,7 +61,7 @@ row=''
 for k,nm,kmn in ALLC:
     if k in have:
         ci=have[k]['cities'][0]; p0=ci['places'][0]
-        row+=f'<a href="#eu-{ci["key"]}"><img loading="lazy" src="{img(f"eu-{ci["key"]}-{p0["key"]}-1.jpg",600)[0]}" alt="{html.escape(nm)}"><b>{html.escape(nm)}</b><i>{html.escape(kmn)} · {html.escape(ci["name"])}</i></a>'
+        row+=f'<a href="#eu-{ci["key"]}"><img loading="lazy" src="{img(f"eu-{ci["key"]}-{p0["key"]}-1.jpg",600)[0]}" alt="{html.escape(nm)}"><b>{html.escape(nm)}</b><i>{html.escape(kmn)} · {html.escape(" · ".join(x["name"] for x in have[k]["cities"]))}</i></a>'
     else:
         row+=f'<a class="eusoon" href="#" onclick="return false"><img loading="lazy" src="{img(EU["hero"],600)[0]}" alt="{html.escape(nm)}"><b>{html.escape(nm)}</b><i>{html.escape(kmn)} · Photos coming soon</i></a>'
 blocks=''
@@ -68,7 +70,7 @@ for c in EU['countries']:
         cards=''.join(f'<a href="/{eufile(ci,p)}"><img loading="lazy" src="{img(f"eu-{ci["key"]}-{p["key"]}-1.jpg",600)[0]}" alt="{html.escape(p["name"])}, {html.escape(ci["name"])}"><b>{html.escape(p["name"])}</b><span>{html.escape(p["short"])}</span><i>{html.escape(p["km"])}</i></a>' for p in ci['places'])
         blocks+=f'''<section class="eublk" id="eu-{ci['key']}"><div><div class="k">{html.escape(c['name'].upper())}</div><h2>Must-See <em>{html.escape(ci['name'])}</em></h2>
 <p>{html.escape(ci['intro'])}</p><p class="kmtxt">{html.escape(ci['introkm'])}</p></div><div class="euc">{cards}</div></section>'''
-hd='Photographs of Europe by Samnang Loy: Strasbourg Cathedral, Palais Rohan and more, with history in English and Khmer.'
+hd='Photographs of Europe by Samnang Loy: Amsterdam, Zaandam, the Rhine castles, Strasbourg and Basel, with history in English and Khmer.'
 ld={"@context":"https://schema.org","@type":"CollectionPage","name":"Europe Through My Lens","description":hd,"url":EU_URL,
     "hasPart":[{"@type":"TouristAttraction","name":p['name'],"url":'https://www.angkorlens.com/'+eufile(ci,p)} for (c,ci,p) in ALL]}
 out['europe.html']=head('Europe Through My Lens – Photos | AngkorLens',hd,EU_URL,img(EU['hero'],1200)[0],ld)+EUCSS+f'''
