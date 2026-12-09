@@ -55,3 +55,4 @@ out['san-francisco.html']=head('San Francisco Through My Lens – Photos of 15 P
 <a class="cta" href="/">← Back to AngkorLens</a></main><footer>© AngkorLens · Samnang Loy</footer></body></html>'''
 
 exec(open(S+'make_reno.py').read())
+exec(open(S+'make_europe.py').read())
