@@ -771,12 +771,12 @@
       {
        "key": "gate",
        "slug": "gutgesellentor",
-       "n": 3,
+       "n": 11,
        "name": "Gutgesellentor",
        "km": "ទ្វារក្រុង Gutgesellentor",
        "sub": "City gate · first named 1319",
-       "short": "A tall medieval stone gate tower at the foot of the minster hill.",
-       "shortkm": "ប៉មទ្វារក្រុងថ្មខ្ពស់ពីយុគកណ្តាល នៅជើងភ្នំវិហារ។",
+       "short": "A medieval gate tower at the foot of the minster hill: dark stone on the outside, plastered white and orange on the town side.",
+       "shortkm": "ប៉មទ្វារក្រុងពីយុគកណ្តាល នៅជើងភ្នំវិហារ៖ ថ្មពណ៌ខ្មៅនៅខាងក្រៅ និងលាបពណ៌ស និងទឹកក្រូចនៅខាងក្នុងទីក្រុង។",
        "facts": [
         [
          "First mentioned",
@@ -790,39 +790,14 @@
        "d": [
         "The Gutgesellentor is the gate at the start of the climb up the Münsterberg, the hill of the minster. It is first mentioned in 1319.",
         "According to local history, in 1415 the antipope John XXIII was arrested here after he fled from the Council of Constance to Breisach. Today the gate houses a guild room and a museum of the Breisach carnival guild.",
-        "In my photographs: the dark stone tower with its small corner turret and iron wall anchors, the cobbled street seen through the arch, and the gate across the square from a café terrace, with a bicycle in front."
+        "In my photographs: the dark stone outer side with its small corner turret and iron wall anchors; the cobbled street seen through the arch; the gate across the square from a café terrace; the plastered side with dark stone corners and painted coats of arms, with people walking through the pointed arch on the cobbled lane; and the steep cobbled street of colourful houses running down to the gate, with the Black Forest behind."
        ],
        "dk": [
         "Gutgesellentor ជាទ្វារនៅចំណុចចាប់ផ្តើមឡើងភ្នំ Münsterberg ដែលជាភ្នំរបស់វិហារ។ ឈ្មោះវាត្រូវបានកត់ត្រាជាលើកដំបូងនៅឆ្នាំ ១៣១៩។",
         "តាមប្រវត្តិក្នុងតំបន់ នៅឆ្នាំ ១៤១៥ សម្តេចប៉ាបក្លែង (antipope) John XXIII ត្រូវបានចាប់ខ្លួននៅទីនេះ ក្រោយពេលគាត់រត់ចេញពីមហាសន្និបាត Constance មកប្រៃសាក។ សព្វថ្ងៃ ទ្វារនេះមានបន្ទប់សមាគម និងសារមន្ទីរសមាគមពិធីបុណ្យរបាំបិទមុខនៃប្រៃសាក។",
-        "ក្នុងរូបថតរបស់ខ្ញុំ៖ ប៉មថ្មពណ៌ខ្មៅដែលមានប៉មតូចនៅជ្រុង និងដែកភ្ជាប់ជញ្ជាំង ផ្លូវក្រាលថ្មមើលកាត់ក្លោងទ្វារ និងទ្វារមើលកាត់ទីលានពីរានហាលហាងកាហ្វេ ដែលមានកង់នៅខាងមុខ។"
+        "ក្នុងរូបថតរបស់ខ្ញុំ៖ ផ្នែកខាងក្រៅធ្វើពីថ្មពណ៌ខ្មៅ ដែលមានប៉មតូចនៅជ្រុង និងដែកភ្ជាប់ជញ្ជាំង ផ្លូវក្រាលថ្មមើលកាត់ក្លោងទ្វារ ទ្វារមើលកាត់ទីលានពីរានហាលហាងកាហ្វេ ផ្នែកលាបពណ៌ដែលមានជ្រុងថ្មខ្មៅ និងនិមិត្តសញ្ញាលាបពណ៌ ជាមួយមនុស្សដើរកាត់ក្លោងទ្វារស្រួចលើផ្លូវក្រាលថ្ម និងផ្លូវក្រាលថ្មចោតដែលមានផ្ទះចម្រុះពណ៌ចុះទៅកាន់ទ្វារ ដែលមានព្រៃខ្មៅនៅពីក្រោយ។"
        ],
        "src": "Komoot, \"Gutgesellentor (Breisach City Gate)\"; Google Arts & Culture."
-      },
-      {
-       "key": "tower",
-       "slug": "upper-gate-tower",
-       "n": 4,
-       "name": "Gate Tower on the Minster Hill",
-       "km": "ប៉មទ្វារលើភ្នំវិហារ",
-       "sub": "Old town walls",
-       "short": "A white gate tower with dark stone corners and coats of arms, on the old wall at the top of the hill.",
-       "shortkm": "ប៉មទ្វារពណ៌សដែលមានជ្រុងថ្មខ្មៅ និងនិមិត្តសញ្ញា នៅលើកំពែងចាស់លើកំពូលភ្នំ។",
-       "facts": [
-        [
-         "Where",
-         "Top of the Münsterberg, on the old wall"
-        ]
-       ],
-       "d": [
-        "On the cobbled lane along the old wall at the top of the hill stands a white gate tower with dark stone corners, a pointed arch and painted coats of arms. From the wall beside it there is a wide view over the lower town to the Eckartsberg and the Black Forest. I could not confirm the name of this tower, so I have not given one here.",
-        "In my photographs: the tower at the top of the steep cobbled lane, people walking through the arch, the green and yellow houses beside it, and the view from the wall walk."
-       ],
-       "dk": [
-        "នៅលើផ្លូវក្រាលថ្មតាមកំពែងចាស់ លើកំពូលភ្នំ មានប៉មទ្វារពណ៌សដែលមានជ្រុងថ្មខ្មៅ ក្លោងទ្វារស្រួច និងនិមិត្តសញ្ញាលាបពណ៌។ ពីកំពែងក្បែរនោះ អាចមើលឃើញទេសភាពធំទូលាយលើទីក្រុងខាងក្រោម ទៅកាន់ភ្នំ Eckartsberg និងព្រៃខ្មៅ។ ខ្ញុំមិនអាចបញ្ជាក់ឈ្មោះប៉មនេះបានទេ ដូច្នេះខ្ញុំមិនដាក់ឈ្មោះ។",
-        "ក្នុងរូបថតរបស់ខ្ញុំ៖ ប៉មនៅកំពូលផ្លូវក្រាលថ្មចោត មនុស្សដើរកាត់ក្លោងទ្វារ ផ្ទះពណ៌បៃតង និងលឿងក្បែរនោះ និងទេសភាពពីផ្លូវដើរលើកំពែង។"
-       ],
-       "src": "My own visit."
       },
       {
        "key": "eckartsberg",
@@ -854,31 +829,6 @@
         "ក្នុងរូបថតរបស់ខ្ញុំ៖ កំពែងបាក់បែក និងដើមស្រល់លើកំពូលភ្នំថ្ម មើលកាត់ដំបូលក្រហមនៃទីក្រុង ដែលមានភ្នំព្រៃខ្មៅនៅពីក្រោយ។"
        ],
        "src": "Historical Marker Database, \"Der Eckartsberg im 17. Jahrhundert\"."
-      },
-      {
-       "key": "streets",
-       "slug": "old-town-streets",
-       "n": 4,
-       "name": "Old Town Streets",
-       "km": "ផ្លូវក្នុងទីក្រុងចាស់",
-       "sub": "Up and down the hill",
-       "short": "Steep cobbled streets of colourful houses running down from the minster hill.",
-       "shortkm": "ផ្លូវក្រាលថ្មចោតៗ ដែលមានផ្ទះចម្រុះពណ៌ ចុះពីភ្នំវិហារ។",
-       "facts": [
-        [
-         "Getting around",
-         "On foot, steep cobbles"
-        ]
-       ],
-       "d": [
-        "Steep cobbled streets lead down from the minster hill to the lower town. Their houses are painted yellow, orange, pink and green, with shutters and flower boxes.",
-        "In my photographs: the cobbled street running downhill between colourful houses towards an old orange gate tower with dark stone corners, with the Black Forest on the horizon. I believe this is the town side of the Gutgesellentor, but I have not confirmed it."
-       ],
-       "dk": [
-        "ផ្លូវក្រាលថ្មចោតៗចុះពីភ្នំវិហារទៅទីក្រុងខាងក្រោម។ ផ្ទះរបស់វាលាបពណ៌លឿង ទឹកក្រូច ផ្កាឈូក និងបៃតង ដែលមានបង្អួចបិទ និងប្រអប់ផ្កា។",
-        "ក្នុងរូបថតរបស់ខ្ញុំ៖ ផ្លូវក្រាលថ្មចុះតាមជម្រាលរវាងផ្ទះចម្រុះពណ៌ ឆ្ពោះទៅប៉មទ្វារចាស់ពណ៌ទឹកក្រូចដែលមានជ្រុងថ្មខ្មៅ ហើយមានព្រៃខ្មៅនៅជើងមេឃ។ ខ្ញុំគិតថាវាជាខាងក្នុងនៃទ្វារ Gutgesellentor ប៉ុន្តែមិនទាន់បានបញ្ជាក់។"
-       ],
-       "src": "My own visit."
       },
       {
        "key": "views",
