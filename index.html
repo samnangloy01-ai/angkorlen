@@ -10001,9 +10001,11 @@ setTimeout(start,2000);
 <style id="alModalAdCss">
 .almad{grid-column:1/-1;display:grid;gap:16px;margin-top:18px}
 .almad-tag{display:inline-block;font:700 10px/1 system-ui,sans-serif;letter-spacing:.1em;color:#E8C77A;background:rgba(0,0,0,.55);padding:4px 7px;border-radius:3px}
-.almad-ph{position:relative;display:block;width:100%;height:min(42vh,420px);min-height:220px;border-radius:20px;overflow:hidden;background:#1d1a17;cursor:pointer;box-shadow:0 10px 30px rgba(0,0,0,.14)}
-.almad-ph img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;opacity:0;transition:opacity 1s ease}
-.almad-ph img.on{opacity:1}
+.almad-ph{position:relative;display:block;width:100%;height:auto;aspect-ratio:2/1;max-height:min(60vh,540px);min-height:220px;border-radius:20px;overflow:hidden;background:#1d1a17;cursor:pointer;box-shadow:0 10px 30px rgba(0,0,0,.14)}
+.almad-ph .almad-fr{position:absolute;inset:0;display:flex;gap:4px;opacity:0;transition:opacity 1s ease}
+.almad-ph .almad-fr.on{opacity:1}
+.almad-ph .almad-fr img{flex:1 1 0;min-width:0;height:100%;object-fit:cover;object-position:center 45%;display:block}
+.almad-ph .almad-fr.one img{object-fit:contain}
 .almad-ph .almad-tag{position:absolute;top:12px;left:12px;z-index:2}
 .almad-cap{position:absolute;left:0;right:0;bottom:0;z-index:2;display:flex;align-items:flex-end;justify-content:space-between;gap:12px;padding:40px 18px 16px;background:linear-gradient(transparent,rgba(0,0,0,.72));color:#fff}
 .almad-cap b{display:block;font-size:22px;line-height:1.2}
@@ -10045,7 +10047,7 @@ function build(){
  var d=document.createElement("div");d.className="almad";var h="";
  if(!member()){
   h+='<div class="almad-ph" role="button" tabindex="0" aria-label="Own this photo"><span class="almad-tag">AD</span>';
-  h+='<img alt="'+PH[0][1]+'" decoding="async" class="on" src="'+ws(PH[0][0],1000)+'"><img alt="" decoding="async">';
+  h+='<div class="almad-fr"></div><div class="almad-fr"></div>';
   h+='<div class="almad-cap"><div><b>'+PH[0][1]+'</b><span>Own this photo · $4.99 · ចុចលើរូប ដើម្បីទិញ</span></div><span class="almad-btn">Buy photo</span></div></div>';
  }
  h+='<div class="almad-bk"><div class="almad-bh"><div><b>AngkorLens books · សៀវភៅ AngkorLens</b><span>Khmer temples by Samnang Loy, with his own photographs</span></div><span class="almad-tag">AD</span></div><div class="almad-bs">';
@@ -10055,15 +10057,22 @@ function build(){
  h+='</div><div class="almad-dots">';for(var q=0;q<BK.length;q++)h+='<button type="button" aria-label="'+BK[q][1]+'"'+(q===0?' class="on"':'')+'></button>';h+='</div></div>';
  d.innerHTML=h;
  var ph=d.querySelector(".almad-ph");
- if(ph){var ims=ph.querySelectorAll("img"),cap=ph.querySelector(".almad-cap b"),n=0,front=0;
-  clearInterval(slideTimer);
-  var pre=new Image();pre.src=ws(PH[1%PH.length][0],1000);
-  slideTimer=setInterval(function(){if(!document.body.contains(ph)){clearInterval(slideTimer);return}
-   var nx=(n+1)%PH.length,back=ims[1-front];
-   back.onload=function(){back.onload=null;ims[front].classList.remove("on");back.classList.add("on");front=1-front;n=nx;cap.textContent=PH[n][1];back.alt=PH[n][1];var p2=new Image();p2.src=ws(PH[(n+1)%PH.length][0],1000)};
-   back.onerror=function(){back.onerror=null;n=nx};
-   back.src=ws(PH[nx][0],1000)},4000);
-  function buy(){if(typeof window.openPhotoMembership==="function")window.openPhotoMembership(PH[n][0])}
+ if(ph){var frs=ph.querySelectorAll(".almad-fr"),cap=ph.querySelector(".almad-cap b"),pos=0,front=1,shown=[PH[0][0]],L=PH.length,cache={};
+  /* owner 2026-12-08: fill the full width; a wide photo alone, tall photos 2 or 3 side by side */
+  function load(i){i=i%L;if(!cache[i])cache[i]=new Promise(function(res){var im=new Image();im.decoding="async";im.alt=PH[i][1];im.onload=function(){res({i:i,im:im,port:im.naturalHeight>im.naturalWidth*1.05})};im.onerror=function(){res(null)};im.src=ws(PH[i][0],1200)});return cache[i]}
+  function frame(){var start=pos;return load(start).then(function(a){
+   if(!a){pos=start+1;return null}
+   if(!a.port){pos=start+1;return [a]}
+   var asp=(ph.clientWidth||800)/(ph.clientHeight||400),need=Math.max(2,Math.min(3,Math.floor(asp/0.7))),got=[a],j=start+1;
+   function more(){if(got.length>=need||j>start+6)return Promise.resolve(got);return load(j).then(function(b){j++;if(b&&b.port&&got.every(function(g){return g.i!==b.i}))got.push(b);return more()})}
+   return more().then(function(g){pos=j;return g})})}
+  function show(g){if(!g||!document.body.contains(ph))return;var back=frs[1-front];back.innerHTML="";back.className="almad-fr"+(g.length===1&&g[0].port?" one":"");
+   shown=[];g.forEach(function(x){var im=x.im.cloneNode();im.alt=PH[x.i][1];im.setAttribute("data-f",PH[x.i][0]);back.appendChild(im);shown.push(PH[x.i][0])});
+   frs[front].classList.remove("on");back.classList.add("on");front=1-front;
+   var names=[];g.forEach(function(x){if(names.indexOf(PH[x.i][1])<0)names.push(PH[x.i][1])});cap.textContent=names[0]}
+  var busy=0;function tick(){if(!document.body.contains(ph)){clearInterval(slideTimer);return}if(busy)return;busy=1;frame().then(show).then(function(){busy=0},function(){busy=0})}
+  clearInterval(slideTimer);tick();slideTimer=setInterval(tick,4500);
+  function buy(e){var t=e&&e.target&&e.target.getAttribute&&e.target.getAttribute("data-f");if(typeof window.openPhotoMembership==="function")window.openPhotoMembership(t||shown[0])}
   ph.addEventListener("click",buy);ph.addEventListener("keydown",function(e){if(e.key==="Enter"||e.key===" "){e.preventDefault();buy()}});
  }
  var bs=d.querySelectorAll(".almad-b"),dots=d.querySelectorAll(".almad-dots button"),bi=0;
