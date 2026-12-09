@@ -2,21 +2,49 @@
  "hero": "europe-1.jpg",
  "countries": [
   {
-   "key": "france", "name": "France", "km": "បារាំង",
+   "key": "france",
+   "name": "France",
+   "km": "បារាំង",
    "cities": [
     {
-     "key": "strasbourg", "name": "Strasbourg", "km": "ស្ត្រាសបួរ",
+     "key": "strasbourg",
+     "name": "Strasbourg",
+     "km": "ស្ត្រាសបួរ",
      "region": "Alsace, France",
      "intro": "Strasbourg sits on the River Ill in Alsace, close to the border with Germany. Its old city is built around one great cathedral of pink sandstone, with old palaces, churches and half-timbered houses on every side. I walked and cycled through the city in late autumn, when the Christmas market huts were going up around the cathedral.",
      "introkm": "ក្រុងស្ត្រាសបួរ ស្ថិតនៅលើទន្លេ Ill ក្នុងតំបន់អាល់សាស ជិតព្រំដែនប្រទេសអាល្លឺម៉ង់។ ទីក្រុងចាស់របស់វា ត្រូវបានសាងសង់ជុំវិញវិហារធំមួយធ្វើពីថ្មភក់ពណ៌ផ្កាឈូក ហើយមានវាំងចាស់ៗ វិហារ និងផ្ទះឈើបុរាណនៅគ្រប់ទិសទី។ ខ្ញុំបានដើរ និងជិះកង់ក្នុងទីក្រុងនេះនៅចុងរដូវស្លឹកឈើជ្រុះ ពេលដែលគេកំពុងដំឡើងតូបផ្សារបុណ្យណូអែលជុំវិញវិហារ។",
      "places": [
       {
-       "key": "cathedral", "slug": "cathedral", "n": 7,
-       "name": "Strasbourg Cathedral", "km": "វិហារស្ត្រាសបួរ",
+       "key": "cathedral",
+       "slug": "cathedral",
+       "n": 7,
+       "name": "Strasbourg Cathedral",
+       "km": "វិហារស្ត្រាសបួរ",
        "sub": "Cathédrale Notre-Dame de Strasbourg · 1015–1439",
        "short": "A Gothic cathedral of pink sandstone whose 142 m spire made it the tallest building in the world for over two centuries.",
        "shortkm": "វិហារហ្គោធិកធ្វើពីថ្មភក់ពណ៌ផ្កាឈូក ដែលកំពូលខ្ពស់ ១៤២ ម៉ែត្រ ធ្វើឲ្យវាជាអគារខ្ពស់ជាងគេលើពិភពលោក អស់ជាងពីរសតវត្ស។",
-       "facts": [["Started", "1015 (first cathedral)"], ["Spire finished", "1439"], ["Spire height", "142 m"], ["Stone", "Pink Vosges sandstone"], ["Tallest building in the world", "1647–1874"]],
+       "facts": [
+        [
+         "Started",
+         "1015 (first cathedral)"
+        ],
+        [
+         "Spire finished",
+         "1439"
+        ],
+        [
+         "Spire height",
+         "142 m"
+        ],
+        [
+         "Stone",
+         "Pink Vosges sandstone"
+        ],
+        [
+         "Tallest building in the world",
+         "1647–1874"
+        ]
+       ],
        "d": [
         "Work on a Romanesque cathedral began here in 1015. Only its crypt and its footprint survive; the church you see today was rebuilt in the Gothic style over the following centuries.",
         "The single tower on the north side carries the famous open-work spire, finished in 1439 by Johannes Hültz of Cologne. At 142 metres, Strasbourg Cathedral was the tallest building in the world from 1647 until 1874. A matching south tower was planned but never built, which gives the cathedral its one-sided shape.",
@@ -32,12 +60,32 @@
        "src": "Wikipedia, \"Strasbourg Cathedral\"; City of Strasbourg (strasbourg.eu), \"The Cathedral\"; Visit Strasbourg; Lonely Planet."
       },
       {
-       "key": "rohan", "slug": "palais-rohan", "n": 1,
-       "name": "Palais Rohan", "km": "វាំងរ៉ូហាន",
+       "key": "rohan",
+       "slug": "palais-rohan",
+       "n": 1,
+       "name": "Palais Rohan",
+       "km": "វាំងរ៉ូហាន",
        "sub": "Palace of the prince-bishops · 1732–1742",
        "short": "The Baroque palace of the prince-bishops of Strasbourg, built beside the cathedral and now home to three museums.",
        "shortkm": "វាំងបារ៉ុករបស់ព្រះសង្ឃរាជ-ព្រះអង្គម្ចាស់នៃក្រុងស្ត្រាសបួរ ដែលសាងសង់នៅក្បែរវិហារ ហើយសព្វថ្ងៃជាសារមន្ទីរបី។",
-       "facts": [["Built", "1732–1742"], ["Architect", "Robert de Cotte"], ["Built for", "Cardinal Armand-Gaston de Rohan-Soubise"], ["Today", "Three museums"]],
+       "facts": [
+        [
+         "Built",
+         "1732–1742"
+        ],
+        [
+         "Architect",
+         "Robert de Cotte"
+        ],
+        [
+         "Built for",
+         "Cardinal Armand-Gaston de Rohan-Soubise"
+        ],
+        [
+         "Today",
+         "Three museums"
+        ]
+       ],
        "d": [
         "The Palais Rohan was the residence of the prince-bishops of Strasbourg. Cardinal Armand-Gaston de Rohan-Soubise chose Robert de Cotte, the first architect of the French king, to design it, and it was built between 1732 and 1742 under the supervision of Joseph Massol.",
         "It stands right next to the cathedral, on Place du Château, and is seen as a masterpiece of French Baroque architecture. Since the end of the 19th century it has housed three of the city's main museums: the Archaeological Museum, the Museum of Fine Arts and the Museum of Decorative Arts.",
@@ -51,12 +99,28 @@
        "src": "Wikipedia, \"Palais Rohan, Strasbourg\"; City of Strasbourg (strasbourg.eu), \"Palais Rohan\"; Visit Strasbourg."
       },
       {
-       "key": "oeuvre", "slug": "oeuvre-notre-dame", "n": 2,
-       "name": "Œuvre Notre-Dame House", "km": "ផ្ទះ Œuvre Notre-Dame",
+       "key": "oeuvre",
+       "slug": "oeuvre-notre-dame",
+       "n": 2,
+       "name": "Œuvre Notre-Dame House",
+       "km": "ផ្ទះ Œuvre Notre-Dame",
        "sub": "Cathedral workshop and museum · 1347 and 1578–1585",
        "short": "The house of the foundation that has cared for the cathedral since the Middle Ages, with a Gothic and a Renaissance gable.",
        "shortkm": "ផ្ទះរបស់មូលនិធិដែលថែរក្សាវិហារតាំងពីយុគកណ្តាលមក មានហោជាងហ្គោធិក និងហោជាងរ៉េណេសង់។",
-       "facts": [["Gothic wing", "1347"], ["Renaissance wing", "1578–1585"], ["Museum since", "1931"]],
+       "facts": [
+        [
+         "Gothic wing",
+         "1347"
+        ],
+        [
+         "Renaissance wing",
+         "1578–1585"
+        ],
+        [
+         "Museum since",
+         "1931"
+        ]
+       ],
        "d": [
         "The Œuvre Notre-Dame is the foundation that pays for, builds and repairs Strasbourg Cathedral. It is first mentioned in 1246, and its house stands on Place du Château, opposite the cathedral.",
         "The house has two parts. The Gothic wing, with its stepped gable, was built in 1347. Between 1578 and 1585 the foundation's architect, Hans Thoman Uhlberger, added a Renaissance wing with a curving scroll gable, topped by the statue of a warrior.",
@@ -72,12 +136,32 @@
        "src": "City of Strasbourg (strasbourg.eu), \"Maison de l'Œuvre Notre-Dame\" and \"Musée de l'Œuvre Notre-Dame\"; Wikipedia, \"Musée de l'Œuvre Notre-Dame\"."
       },
       {
-       "key": "saintpaul", "slug": "saint-paul-church", "n": 1,
-       "name": "Saint-Paul Church", "km": "វិហារសាំងប៉ូល",
+       "key": "saintpaul",
+       "slug": "saint-paul-church",
+       "n": 1,
+       "name": "Saint-Paul Church",
+       "km": "វិហារសាំងប៉ូល",
        "sub": "Église Saint-Paul · 1892–1897",
        "short": "A neo-Gothic church with twin 76 m spires, standing on the tip of an island in the River Ill.",
        "shortkm": "វិហារបែបហ្គោធិកថ្មី ដែលមានកំពូលភ្លោះខ្ពស់ ៧៦ ម៉ែត្រ ឈរនៅចុងកោះមួយលើទន្លេ Ill។",
-       "facts": [["Built", "1892–1897"], ["Architect", "Louis Müller"], ["Spires", "Two, 76 m high"], ["Historic monument", "1998"]],
+       "facts": [
+        [
+         "Built",
+         "1892–1897"
+        ],
+        [
+         "Architect",
+         "Louis Müller"
+        ],
+        [
+         "Spires",
+         "Two, 76 m high"
+        ],
+        [
+         "Historic monument",
+         "1998"
+        ]
+       ],
        "d": [
         "Saint-Paul Church was built between 1892 and 1897, when Strasbourg was part of the German Empire, as a Protestant church for the soldiers of the German garrison. The architect was Louis Müller, and the style is neo-Gothic.",
         "Its two matching spires rise 76 metres, and it stands at the southern tip of an island in the River Ill, so visitors often mistake it for the cathedral. Today it is a Reformed church, and it has been a listed historic monument since 1998.",
@@ -91,12 +175,28 @@
        "src": "Wikipedia, \"St. Paul's Church, Strasbourg\"; Visit Strasbourg, \"St. Paul's Church\"; Musée protestant."
       },
       {
-       "key": "saintetienne", "slug": "saint-etienne-church", "n": 1,
-       "name": "Saint-Étienne Church", "km": "វិហារសាំងអេទៀន",
+       "key": "saintetienne",
+       "slug": "saint-etienne-church",
+       "n": 1,
+       "name": "Saint-Étienne Church",
+       "km": "វិហារសាំងអេទៀន",
        "sub": "Église Saint-Étienne · rebuilt 1220",
        "short": "One of the oldest churches in Strasbourg, on the site of a Roman fort, with a Romanesque east end.",
        "shortkm": "វិហារមួយក្នុងចំណោមវិហារចាស់ជាងគេនៅក្រុងស្ត្រាសបួរ សាងសង់លើទីតាំងបន្ទាយរ៉ូម៉ាំង។",
-       "facts": [["Rebuilt", "1220"], ["Style", "Romanesque–Gothic"], ["Today", "Chapel of Saint-Étienne College"]],
+       "facts": [
+        [
+         "Rebuilt",
+         "1220"
+        ],
+        [
+         "Style",
+         "Romanesque–Gothic"
+        ],
+        [
+         "Today",
+         "Chapel of Saint-Étienne College"
+        ]
+       ],
        "d": [
         "Saint-Étienne (Saint Stephen's) is one of the oldest churches in Strasbourg. The site was first occupied by a Roman fort, and the crypt holds the remains of a 5th-century basilica.",
         "The church was rebuilt in 1220 in a Romanesque-Gothic style. Today it stands inside the grounds of the Catholic Saint-Étienne College, and serves as its chapel.",
@@ -110,21 +210,33 @@
        "src": "Wikipedia, \"Saint Stephen's Church, Strasbourg\"; Structurae."
       },
       {
-       "key": "streets", "slug": "city-streets", "n": 2,
-       "name": "Around the City", "km": "ជុំវិញទីក្រុង",
+       "key": "streets",
+       "slug": "city-streets",
+       "n": 3,
+       "name": "Around the City",
+       "km": "ជុំវិញទីក្រុង",
        "sub": "Streets and churches of Strasbourg",
        "short": "Tree-lined avenues, tram tracks, bicycle paths and a sandstone church on Rue de l'Université.",
        "shortkm": "ផ្លូវមានដើមឈើ ផ្លូវរថភ្លើង ផ្លូវកង់ និងវិហារថ្មភក់មួយនៅលើផ្លូវ Rue de l'Université។",
-       "facts": [["City", "Strasbourg, Alsace"], ["Season", "Late autumn"]],
+       "facts": [
+        [
+         "City",
+         "Strasbourg, Alsace"
+        ],
+        [
+         "Season",
+         "Late autumn"
+        ]
+       ],
        "d": [
         "Strasbourg is an easy city to cross by bicycle and tram. Many of its wide avenues have tram tracks on both sides and a bicycle path running down the middle under a double row of trees.",
         "On Rue de l'Université I found a small church built of brown sandstone, with round arches, a carved doorway and a stone cross on top. I could not confirm its name, so I have not given one here.",
-        "In my photographs: the sandstone church at the corner of Rue de l'Université, and an avenue with tram tracks and a bicycle path under bare autumn trees."
+        "In my photographs: the sandstone church at the corner of Rue de l'Université, an avenue with tram tracks and a bicycle path under bare autumn trees, and me with my bicycle on Rue Mercière, with the cathedral's west front and spire behind me and the Christmas lights already up."
        ],
        "dk": [
         "ក្រុងស្ត្រាសបួរ ជាទីក្រុងដែលងាយស្រួលធ្វើដំណើរដោយកង់ និងរថភ្លើង។ មហាវិថីធំៗជាច្រើន មានផ្លូវរថភ្លើងនៅសងខាង និងផ្លូវកង់នៅកណ្តាល ក្រោមជួរដើមឈើពីរជួរ។",
         "នៅលើផ្លូវ Rue de l'Université ខ្ញុំបានឃើញវិហារតូចមួយធ្វើពីថ្មភក់ពណ៌ត្នោត មានក្លោងទ្វាររាងមូល ទ្វារចម្លាក់ និងឈើឆ្កាងថ្មនៅលើកំពូល។ ខ្ញុំមិនអាចបញ្ជាក់ឈ្មោះរបស់វាបានទេ ដូច្នេះខ្ញុំមិនដាក់ឈ្មោះនៅទីនេះទេ។",
-        "ក្នុងរូបថតរបស់ខ្ញុំ៖ វិហារថ្មភក់នៅកែងផ្លូវ Rue de l'Université និងមហាវិថីមួយ ដែលមានផ្លូវរថភ្លើង និងផ្លូវកង់ ក្រោមដើមឈើស្លឹកជ្រុះ។"
+        "ក្នុងរូបថតរបស់ខ្ញុំ៖ វិហារថ្មភក់នៅកែងផ្លូវ Rue de l'Université មហាវិថីមួយដែលមានផ្លូវរថភ្លើង និងផ្លូវកង់ ក្រោមដើមឈើស្លឹកជ្រុះ និងរូបខ្ញុំជាមួយកង់របស់ខ្ញុំនៅលើផ្លូវ Rue Mercière ដែលមានមុខវិហារ និងកំពូលស្រួចនៅពីក្រោយ និងភ្លើងបុណ្យណូអែលដែលគេបានដំឡើងរួចហើយ។"
        ],
        "src": "My own visit."
       }
