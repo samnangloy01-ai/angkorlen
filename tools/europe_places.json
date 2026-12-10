@@ -1410,6 +1410,199 @@
               "src": "Worms Tourist Information (worms-erleben.de); City of Worms (worms.de); Rheinhessen Tourism; Wikipedia"
             }
           ]
+        },
+        {
+          "key": "koblenz",
+          "name": "Koblenz",
+          "km": "ទីក្រុង Koblenz",
+          "region": "Rhineland-Palatinate, Germany",
+          "col": 1,
+          "intro": "Koblenz lies where the Moselle meets the Rhine, guarded by the great Prussian fortresses on the hills across the river. I walked up through the autumn trees to Fort Asterstein, with Ehrenbreitstein Fortress and the Deutsches Eck below.",
+          "introkm": "ទីក្រុង Koblenz ស្ថិតនៅកន្លែងទន្លេ Moselle ជួបទន្លេរ៉ាំង ដែលការពារដោយបន្ទាយព្រុស្ស៊ីដ៏ធំៗនៅលើភ្នំត្រើយម្ខាងទន្លេ។ ខ្ញុំបានដើរឡើងតាមដើមឈើរដូវស្លឹកឈើជ្រុះ ទៅ Fort Asterstein ដោយមានបន្ទាយ Ehrenbreitstein និង Deutsches Eck នៅខាងក្រោម។",
+          "places": [
+            {
+              "key": "asterstein",
+              "slug": "fort-asterstein",
+              "n": 9,
+              "name": "Fort Asterstein",
+              "km": "បន្ទាយ Fort Asterstein",
+              "sub": "Prussian fort · 1819–1828",
+              "short": "A quiet 19th-century Prussian fort on the hill above Koblenz, with a great curved inner building.",
+              "shortkm": "បន្ទាយព្រុស្ស៊ីពីសតវត្សទី 19 ដ៏ស្ងប់ស្ងាត់ នៅលើភ្នំខាងលើទីក្រុង Koblenz ដែលមានអគារខាងក្នុងរាងកោងដ៏ធំ។",
+              "facts": [
+                [
+                  "Built",
+                  "1819–1828"
+                ],
+                [
+                  "Part of",
+                  "Prussian Fortress of Koblenz"
+                ],
+                [
+                  "Named after",
+                  "General Ernst Ludwig von Aster"
+                ]
+              ],
+              "d": [
+                "After the Napoleonic Wars, Prussia surrounded Koblenz with a great ring of fortresses between 1815 and 1834, to guard the meeting point of the Rhine and the Moselle. Fort Asterstein was built between 1819 and 1828 on the hill south of Ehrenbreitstein Fortress, and is named after the Prussian general Ernst Ludwig von Aster.",
+                "Most of the outer fort was pulled down in the 1920s, but its curved inner keep (the reduit) survives. After the Second World War it was used as emergency housing, and since 1996 a citizens' group has worked to save it. The fortress system is part of the UNESCO World Heritage Site Upper Middle Rhine Valley.",
+                "In my photographs: the cobbled path and iron gate between two weathered barrack wings, the patched walls of slate and red sandstone, and the great half-round courtyard with its rows of empty windows and dark arched entrance. Also: a corner of the reduit with its two storeys of great arches, and the fort seen across its green lawn, with the restored yellow gate building next to the old walls."
+              ],
+              "dk": [
+                "ក្រោយសង្គ្រាមណាប៉ូឡេអុង ព្រុស្ស៊ីបានសាងសង់ខ្សែបន្ទាយដ៏ធំព័ទ្ធជុំវិញទីក្រុង Koblenz ចន្លោះឆ្នាំ 1815 ដល់ 1834 ដើម្បីការពារចំណុចប្រសព្វទន្លេរ៉ាំង និងទន្លេ Moselle។ Fort Asterstein ត្រូវបានសាងសង់ចន្លោះឆ្នាំ 1819 ដល់ 1828 នៅលើភ្នំខាងត្បូងបន្ទាយ Ehrenbreitstein ហើយដាក់ឈ្មោះតាមឧត្តមសេនីយ៍ព្រុស្ស៊ី Ernst Ludwig von Aster។",
+                "ផ្នែកខាងក្រៅភាគច្រើនត្រូវបានរុះចោលនៅទសវត្សឆ្នាំ 1920 ប៉ុន្តែអគារខាងក្នុងរាងកោង (reduit) នៅសល់។ ក្រោយសង្គ្រាមលោកលើកទីពីរ វាត្រូវបានប្រើជាលំនៅដ្ឋានបណ្តោះអាសន្ន ហើយចាប់តាំងពីឆ្នាំ 1996 ក្រុមប្រជាពលរដ្ឋមួយបានខិតខំសង្គ្រោះវា។ ប្រព័ន្ធបន្ទាយនេះជាផ្នែកនៃបេតិកភណ្ឌពិភពលោក UNESCO ជ្រលងទន្លេរ៉ាំងកណ្តាលខាងលើ។",
+                "ក្នុងរូបថតរបស់ខ្ញុំ៖ ផ្លូវក្រាលថ្ម និងទ្វារដែករវាងអគារទាហានចាស់ពីរ ជញ្ជាំងថ្មប៉ៃ និងថ្មភក់ក្រហមដែលរបកៗ និងទីធ្លាពាក់កណ្តាលរង្វង់ដ៏ធំ ដែលមានបង្អួចទទេជាជួរ និងច្រកចូលរាងធ្នូងងឹត។ ព្រមទាំងជ្រុងមួយនៃ reduit ដែលមានធ្នូធំៗពីរជាន់ និងបន្ទាយមើលពីវាលស្មៅបៃតង ដែលមានអគារទ្វារពណ៌លឿងដែលបានជួសជុល នៅក្បែរជញ្ជាំងចាស់។"
+              ],
+              "src": "Koblenz Tourism (visit-koblenz.de); UNESCO Upper Middle Rhine Valley; Wikipedia"
+            },
+            {
+              "key": "ehrenbreitstein",
+              "slug": "ehrenbreitstein-fortress",
+              "n": 4,
+              "name": "Ehrenbreitstein Fortress",
+              "km": "បន្ទាយ Ehrenbreitstein",
+              "sub": "1817–1828 · 118 m above the Rhine · UNESCO",
+              "short": "The huge Prussian fortress on the cliff above the Rhine, facing the old town of Koblenz.",
+              "shortkm": "បន្ទាយព្រុស្ស៊ីដ៏ធំនៅលើច្រាំងថ្មពីលើទន្លេរ៉ាំង ទល់មុខទីក្រុងចាស់ Koblenz។",
+              "facts": [
+                [
+                  "Built",
+                  "1817–1828"
+                ],
+                [
+                  "Height",
+                  "118 m above the Rhine"
+                ],
+                [
+                  "UNESCO",
+                  "Upper Middle Rhine Valley, since 2002"
+                ]
+              ],
+              "d": [
+                "Ehrenbreitstein Fortress stands 118 metres above the Rhine, opposite the place where the Moselle joins it. An earlier fortress of the Archbishops of Trier stood here until French troops blew it up in 1801. Prussia then built the present fortress between 1817 and 1828. It was never attacked.",
+                "It is one of the largest preserved fortresses in Europe, and since 2002 it has been part of the UNESCO World Heritage Site Upper Middle Rhine Valley. A cable car, opened in 2010, carries visitors over the Rhine to it.",
+                "In my photographs, taken from the hill near Fort Asterstein in autumn: the long fortress walls on the rocky hill, the slate roofs of the Ehrenbreitstein village below, the Rhine with a river cruise ship, and a cable car cabin in the air. One photo is the view I took from Lahneck on the way."
+              ],
+              "dk": [
+                "បន្ទាយ Ehrenbreitstein ឈរខ្ពស់ 118 ម៉ែត្រពីលើទន្លេរ៉ាំង ទល់មុខកន្លែងដែលទន្លេ Moselle ហូរចូល។ បន្ទាយមុនរបស់អាចារ្យធំនៃ Trier ធ្លាប់ឈរនៅទីនេះ រហូតដល់កងទ័ពបារាំងបំផ្ទុះវានៅឆ្នាំ 1801។ បន្ទាប់មក ព្រុស្ស៊ីបានសាងសង់បន្ទាយបច្ចុប្បន្នចន្លោះឆ្នាំ 1817 ដល់ 1828។ វាមិនដែលត្រូវបានវាយប្រហារទេ។",
+                "វាជាបន្ទាយធំជាងគេមួយដែលនៅសល់ក្នុងទ្វីបអឺរ៉ុប ហើយចាប់តាំងពីឆ្នាំ 2002 វាជាផ្នែកនៃបេតិកភណ្ឌពិភពលោក UNESCO ជ្រលងទន្លេរ៉ាំងកណ្តាលខាងលើ។ រថយន្តខ្សែកាប ដែលបើកនៅឆ្នាំ 2010 ដឹកអ្នកទស្សនាឆ្លងទន្លេរ៉ាំងទៅដល់វា។",
+                "ក្នុងរូបថតរបស់ខ្ញុំ ដែលថតពីភ្នំក្បែរ Fort Asterstein ក្នុងរដូវស្លឹកឈើជ្រុះ៖ កំពែងបន្ទាយវែងលើភ្នំថ្ម ដំបូលថ្មប៉ៃនៃភូមិ Ehrenbreitstein ខាងក្រោម ទន្លេរ៉ាំងមានកប៉ាល់ទេសចរណ៍ និងទូករថយន្តខ្សែកាបនៅលើអាកាស។ រូបមួយគឺទេសភាពដែលខ្ញុំថតពី Lahneck តាមផ្លូវ។"
+              ],
+              "src": "Koblenz Tourism (visit-koblenz.de); UNESCO Upper Middle Rhine Valley; Wikipedia"
+            },
+            {
+              "key": "sunsetview",
+              "slug": "koblenz-from-the-heights-at-sunset",
+              "n": 7,
+              "name": "Koblenz from the Heights at Sunset",
+              "km": "ទីក្រុង Koblenz ពីលើភ្នំពេលថ្ងៃលិច",
+              "sub": "View across the Rhine · Electoral Palace",
+              "short": "The city of Koblenz across the Rhine, with the Electoral Palace and an orange sunset over the hills.",
+              "shortkm": "ទីក្រុង Koblenz ត្រើយម្ខាងទន្លេរ៉ាំង ដែលមានវាំង Electoral Palace និងថ្ងៃលិចពណ៌ទឹកក្រូចពីលើភ្នំ។",
+              "facts": [
+                [
+                  "Seen from",
+                  "The heights near Fort Asterstein"
+                ],
+                [
+                  "Electoral Palace",
+                  "Built 1777–1786"
+                ]
+              ],
+              "d": [
+                "From the hill near Fort Asterstein you look straight across the Rhine at the city of Koblenz. The long white building by the river is the Electoral Palace, built between 1777 and 1786 for Clemens Wenceslaus of Saxony, the last Archbishop and Elector of Trier. From 1850 to 1858 the future Emperor Wilhelm I lived there as Prussian military governor.",
+                "In my photographs, taken on an autumn evening: river cruise ships and barges on the Rhine, the bridge with building work beside it, the riverfront promenade, and the sun going down as a red ball into a thin orange band of sky above the hills."
+              ],
+              "dk": [
+                "ពីលើភ្នំក្បែរ Fort Asterstein អ្នកអាចមើលឆ្លងទន្លេរ៉ាំងទៅឃើញទីក្រុង Koblenz។ អគារពណ៌សវែងនៅក្បែរទន្លេគឺវាំង Electoral Palace ដែលសាងសង់ចន្លោះឆ្នាំ 1777 ដល់ 1786 សម្រាប់ Clemens Wenceslaus នៃ Saxony ដែលជាអាចារ្យធំ និងព្រះអង្គម្ចាស់បោះឆ្នោតចុងក្រោយនៃ Trier។ ពីឆ្នាំ 1850 ដល់ 1858 អធិរាជ Wilhelm I នាពេលអនាគត បានរស់នៅទីនោះ ជាអភិបាលយោធាព្រុស្ស៊ី។",
+                "ក្នុងរូបថតរបស់ខ្ញុំ ដែលថតនៅល្ងាចរដូវស្លឹកឈើជ្រុះ៖ កប៉ាល់ទេសចរណ៍ និងទូកដឹកទំនិញលើទន្លេរ៉ាំង ស្ពានដែលមានការដ្ឋានសំណង់ក្បែរវា ផ្លូវដើរតាមមាត់ទន្លេ និងព្រះអាទិត្យលិចដូចដុំភ្លើងក្រហម ចូលក្នុងខ្សែមេឃពណ៌ទឹកក្រូចពីលើភ្នំ។"
+              ],
+              "src": "Koblenz Tourism (visit-koblenz.de); UNESCO Upper Middle Rhine Valley; Wikipedia"
+            },
+            {
+              "key": "obelisk",
+              "slug": "obelisk-above-the-rhine",
+              "n": 2,
+              "name": "Obelisk above the Rhine",
+              "km": "សសរស្តូបពីលើទន្លេរ៉ាំង",
+              "sub": "Viewpoint near Asterstein",
+              "short": "A tall stone obelisk at a viewpoint high above the Rhine and Koblenz.",
+              "shortkm": "សសរស្តូបថ្មខ្ពស់ នៅកន្លែងមើលទេសភាពខ្ពស់ពីលើទន្លេរ៉ាំង និងទីក្រុង Koblenz។",
+              "facts": [
+                [
+                  "Where",
+                  "Viewpoint on the heights above the Rhine"
+                ]
+              ],
+              "d": [
+                "On the heights near Fort Asterstein stands a tall stone obelisk with carved garlands and inscribed panels on its base, at a viewpoint with a bench looking over the Rhine to Koblenz.",
+                "I could not confirm the monument's name or date, so I have not named it here."
+              ],
+              "dk": [
+                "នៅលើភ្នំក្បែរ Fort Asterstein មានសសរស្តូបថ្មខ្ពស់មួយ ដែលមានចម្លាក់ផ្កាកម្រង និងផ្ទាំងអក្សរឆ្លាក់នៅជើង នៅកន្លែងមើលទេសភាពដែលមានកៅអី មើលពីលើទន្លេរ៉ាំងទៅទីក្រុង Koblenz។",
+                "ខ្ញុំមិនអាចបញ្ជាក់ឈ្មោះ ឬឆ្នាំរបស់វិមាននេះបានទេ ដូច្នេះខ្ញុំមិនបានដាក់ឈ្មោះវានៅទីនេះទេ។"
+              ],
+              "src": "Koblenz Tourism (visit-koblenz.de); UNESCO Upper Middle Rhine Valley; Wikipedia"
+            },
+            {
+              "key": "deutscheseck",
+              "slug": "view-of-the-deutsches-eck",
+              "n": 1,
+              "name": "View of the Deutsches Eck",
+              "km": "ទេសភាព Deutsches Eck",
+              "sub": "Where the Moselle meets the Rhine",
+              "short": "The point where the Moselle flows into the Rhine, with the statue of Emperor Wilhelm I.",
+              "shortkm": "ចំណុចដែលទន្លេ Moselle ហូរចូលទន្លេរ៉ាំង ដែលមានរូបសំណាកអធិរាជ Wilhelm I។",
+              "facts": [
+                [
+                  "Name from",
+                  "Teutonic Order, 1216"
+                ],
+                [
+                  "Statue",
+                  "Emperor Wilhelm I, 1897, rebuilt 1993"
+                ]
+              ],
+              "d": [
+                "The Deutsches Eck (German Corner) is the point of land where the Moselle flows into the Rhine. It is named after the Teutonic Order, who settled here in 1216, and the name Koblenz itself comes from the Latin Confluentes, 'where the rivers meet'.",
+                "The giant equestrian statue of Emperor Wilhelm I was unveiled in 1897, destroyed at the end of the Second World War and rebuilt in 1993. In my photograph, seen from across the Rhine: the statue at the tip of the point, a river cruise ship, and cable car cabins crossing the river."
+              ],
+              "dk": [
+                "Deutsches Eck (ជ្រុងអាល្លឺម៉ង់) ជាចំណុចដីដែលទន្លេ Moselle ហូរចូលទន្លេរ៉ាំង។ វាដាក់ឈ្មោះតាមក្រុម Teutonic Order ដែលមកតាំងនៅទីនេះឆ្នាំ 1216 ហើយឈ្មោះ Koblenz ខ្លួនឯងមកពីពាក្យឡាតាំង Confluentes មានន័យថា 'កន្លែងទន្លេជួបគ្នា'។",
+                "រូបសំណាកជិះសេះដ៏ធំរបស់អធិរាជ Wilhelm I ត្រូវបានសម្ពោធនៅឆ្នាំ 1897 ត្រូវបានបំផ្លាញនៅចុងសង្គ្រាមលោកលើកទីពីរ ហើយសាងសង់ឡើងវិញនៅឆ្នាំ 1993។ ក្នុងរូបថតរបស់ខ្ញុំ ដែលមើលពីត្រើយម្ខាងទន្លេរ៉ាំង៖ រូបសំណាកនៅចុងដី កប៉ាល់ទេសចរណ៍ និងទូករថយន្តខ្សែកាបឆ្លងទន្លេ។"
+              ],
+              "src": "Koblenz Tourism (visit-koblenz.de); UNESCO Upper Middle Rhine Valley; Wikipedia"
+            },
+            {
+              "key": "autumn",
+              "slug": "autumn-walk-to-asterstein",
+              "n": 6,
+              "name": "Autumn Walk to Asterstein",
+              "km": "ដើរលេងរដូវស្លឹកឈើជ្រុះទៅ Asterstein",
+              "sub": "Ehrenbreitstein hillside",
+              "short": "The road up the hill in autumn, golden trees and villas on the slope.",
+              "shortkm": "ផ្លូវឡើងភ្នំក្នុងរដូវស្លឹកឈើជ្រុះ ដើមឈើពណ៌មាស និងវីឡានៅលើជម្រាលភ្នំ។",
+              "facts": [
+                [
+                  "Season",
+                  "Autumn"
+                ],
+                [
+                  "Where",
+                  "Hillside between Ehrenbreitstein and Asterstein"
+                ]
+              ],
+              "d": [
+                "The walk up from the Rhine to Fort Asterstein climbs a wooded hillside full of colour in autumn.",
+                "In my photographs: a curving road covered in fallen leaves, orange and yellow maples, houses on the hill, and an old stone house with pointed slate towers among the trees. Also: a park path with benches under tall trees, a narrow lane down the hill, and a tree turning gold."
+              ],
+              "dk": [
+                "ផ្លូវដើរពីទន្លេរ៉ាំងឡើងទៅ Fort Asterstein ឆ្លងកាត់ជម្រាលភ្នំព្រៃឈើដែលពោរពេញដោយពណ៌ក្នុងរដូវស្លឹកឈើជ្រុះ។",
+                "ក្នុងរូបថតរបស់ខ្ញុំ៖ ផ្លូវកោងគ្របដោយស្លឹកឈើជ្រុះ ដើម maple ពណ៌ទឹកក្រូច និងលឿង ផ្ទះនៅលើភ្នំ និងផ្ទះថ្មចាស់មួយដែលមានប៉មដំបូលថ្មប៉ៃស្រួចៗក្នុងចំណោមដើមឈើ។ ព្រមទាំងផ្លូវដើរក្នុងសួនដែលមានកៅអីនៅក្រោមដើមឈើខ្ពស់ៗ ផ្លូវតូចចុះពីភ្នំ និងដើមឈើមួយដែលកំពុងប្រែពណ៌មាស។"
+              ],
+              "src": "Koblenz Tourism (visit-koblenz.de); UNESCO Upper Middle Rhine Valley; Wikipedia"
+            }
+          ]
         }
       ]
     },
