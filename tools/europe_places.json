@@ -3126,6 +3126,137 @@
               "src": "stolpersteine.eu; Wikipedia (Gunter Demnig); inscriptions on the stones"
             }
           ]
+        },
+        {
+          "key": "oppenheim",
+          "name": "Oppenheim",
+          "km": "ទីក្រុង Oppenheim",
+          "region": "Rhineland-Palatinate, Germany",
+          "col": 5,
+          "intro": "Oppenheim on the Rhine: the Gothic Katharinenkirche, the ruins of Landskron Castle, the hillside old town and wide views over the vineyards and the Rhine plain.",
+          "introkm": "Oppenheim នៅលើទន្លេ Rhine៖ វិហារ Gothic Katharinenkirche សំណល់ប្រាសាទ Landskron ទីក្រុងចាស់លើជម្រាលភ្នំ និងទេសភាពធំទូលាយលើចម្ការទំពាំងបាយជូរ និងវាលទំនាប Rhine។",
+          "places": [
+            {
+              "key": "katharinen",
+              "slug": "katharinenkirche-st-catherine",
+              "n": 8,
+              "name": "Katharinenkirche (St. Catherine's Church)",
+              "km": "វិហារ Katharinenkirche",
+              "sub": "13th–15th century · Gothic",
+              "short": "The great red sandstone Gothic church above Oppenheim, covered in pinnacles, tracery and stone gargoyles.",
+              "shortkm": "វិហារ Gothic ថ្មភក់ក្រហមដ៏ធំពីលើ Oppenheim ដែលពោរពេញដោយកំពូលតូចៗ ក្បាច់បង្អួច និងរូបសត្វថ្មលើជញ្ជាំង។",
+              "facts": [
+                [
+                  "Begun",
+                  "Probably 1225"
+                ],
+                [
+                  "Built",
+                  "13th to 15th century"
+                ],
+                [
+                  "Damaged",
+                  "1689"
+                ]
+              ],
+              "d": [
+                "The Katharinenkirche is regarded as the most important Gothic church on the Rhine between Strasbourg and Cologne. Building probably began around 1225, when Oppenheim became a Free Imperial City, and continued into the 15th century. In 1689, during the war of the Palatine succession, French troops set the town on fire; the church's roofs burned and its vaults later collapsed. It was restored in the 19th century. Its south side is famous for rich window tracery, including the 'Oppenheim Rose'.",
+                "In my photographs, in summer: the red sandstone tower with its open Gothic belfry and slate spire above the stone steps, the south side crowded with pinnacles, gables, tracery and gargoyles, the pink Romanesque west towers, and the church rising over the town and the wide Rhine plain, seen from the vineyards above."
+              ],
+              "dk": [
+                "វិហារ Katharinenkirche ត្រូវបានគេចាត់ទុកថាជាវិហារ Gothic សំខាន់បំផុតនៅលើទន្លេ Rhine រវាង Strasbourg និង Cologne។ ការសាងសង់ប្រហែលជាចាប់ផ្តើមប្រហែលឆ្នាំ 1225 ពេល Oppenheim ក្លាយជាទីក្រុងអធិរាជសេរី ហើយបន្តដល់សតវត្សទី 15។ នៅឆ្នាំ 1689 កងទ័ពបារាំងបានដុតទីក្រុង។ ដំបូលវិហារឆេះ ហើយពិដានធ្នូបានរលំនៅពេលក្រោយ។ វាត្រូវបានជួសជុលនៅសតវត្សទី 19។ ខាងត្បូងរបស់វាល្បីដោយក្បាច់បង្អួចដ៏សម្បូរបែប រួមទាំង 'ផ្កាកុលាប Oppenheim'។",
+                "ក្នុងរូបថតរបស់ខ្ញុំ នៅរដូវក្តៅ៖ ប៉មថ្មភក់ក្រហមដែលមានកន្លែងកណ្តឹងបែប Gothic ចំហ និងកំពូលថ្មរអិល ពីលើជណ្តើរថ្ម ផ្នែកខាងត្បូងពោរពេញដោយកំពូលតូចៗ ជញ្ជាំងត្រីកោណ ក្បាច់បង្អួច និងរូបសត្វថ្ម ប៉មខាងលិចពណ៌ផ្កាឈូកបែប Romanesque និងវិហារលេចឡើងពីលើទីក្រុង និងវាលទំនាប Rhine មើលពីចម្ការទំពាំងបាយជូរខាងលើ។"
+              ],
+              "src": "Rheinhessen Touristik; regionalgeschichte.net; Wikipedia (Oppenheim, Katharinenkirche)"
+            },
+            {
+              "key": "landskron",
+              "slug": "landskron-castle-ruins",
+              "n": 4,
+              "name": "Landskron Castle Ruins",
+              "km": "សំណល់ប្រាសាទ Landskron",
+              "sub": "Destroyed 1689 · above the town",
+              "short": "The tall stone walls and empty windows of the castle that once guarded Oppenheim, beside a young vineyard.",
+              "shortkm": "ជញ្ជាំងថ្មខ្ពស់ និងបង្អួចទទេនៃប្រាសាទដែលធ្លាប់ការពារ Oppenheim នៅក្បែរចម្ការទំពាំងបាយជូរថ្មី។",
+              "facts": [
+                [
+                  "First castle",
+                  "Probably early 12th century"
+                ],
+                [
+                  "Destroyed",
+                  "31 May 1689"
+                ]
+              ],
+              "d": [
+                "Above the Katharinenkirche stand the ruins of Landskron Castle, the imperial castle of Oppenheim; a castle probably stood here from the early 12th century. On 31 May 1689 French troops destroyed both castle and town, and the castle has been a ruin ever since. Today it is a viewpoint over the Rhine plain and a stage for festivals.",
+                "In my photographs, on a bright summer evening: the four-storey stone walls with brick-framed empty windows open to the sky, the arched gateway with an iron staircase, the sun behind the corner of the ruin, and the young vineyard planted in front of it."
+              ],
+              "dk": [
+                "នៅខាងលើវិហារ Katharinenkirche មានសំណល់ប្រាសាទ Landskron ដែលជាប្រាសាទអធិរាជរបស់ Oppenheim។ ប្រាសាទមួយប្រហែលជាមាននៅទីនេះតាំងពីដើមសតវត្សទី 12។ នៅថ្ងៃទី 31 ខែឧសភា ឆ្នាំ 1689 កងទ័ពបារាំងបានបំផ្លាញទាំងប្រាសាទ និងទីក្រុង ហើយប្រាសាទនៅតែជាសំណល់តាំងពីពេលនោះមក។ សព្វថ្ងៃវាជាកន្លែងមើលទេសភាពវាលទំនាប Rhine និងជាឆាកសម្រាប់ពិធីបុណ្យ។",
+                "ក្នុងរូបថតរបស់ខ្ញុំ នៅល្ងាចរដូវក្តៅភ្លឺស្វាង៖ ជញ្ជាំងថ្មបួនជាន់ដែលមានបង្អួចទទេបើកទៅមេឃ ច្រកទ្វារធ្នូជាមួយជណ្តើរដែក ព្រះអាទិត្យនៅខាងក្រោយជ្រុងនៃសំណល់ និងចម្ការទំពាំងបាយជូរថ្មីនៅខាងមុខ។"
+              ],
+              "src": "Rheinhessen Touristik; regionalgeschichte.net; Wikipedia (Oppenheim, Katharinenkirche)"
+            },
+            {
+              "key": "oldtown",
+              "slug": "old-town-of-oppenheim",
+              "n": 7,
+              "name": "Old Town of Oppenheim",
+              "km": "ទីក្រុងចាស់ Oppenheim",
+              "sub": "First mentioned 765 · Free Imperial City 1225",
+              "short": "Narrow lanes, cobbled streets, half-timbered houses and church spires on the hillside town.",
+              "shortkm": "ផ្លូវតូចៗ ផ្លូវក្រាលថ្ម ផ្ទះឈើបែបបុរាណ និងកំពូលវិហារ នៅទីក្រុងលើជម្រាលភ្នំ។",
+              "facts": [
+                [
+                  "First mentioned",
+                  "765"
+                ],
+                [
+                  "Free Imperial City",
+                  "1225"
+                ]
+              ],
+              "d": [
+                "Oppenheim lies on a steep slope above the Rhine and was first mentioned in 765. In 1225 it became a Free Imperial City. The old town is known for its wine, its winding lanes and its old houses.",
+                "In my photographs: the cobbled street climbing to the Katharinenkirche past white houses with green shutters and red geraniums, a half-timbered house with yellow flags on the square, a white Gothic church with orange-red window frames seen down a flower-lined alley, Spitalgasse with the church tower beyond, quiet streets with banners, and a small stone tower with a round turret among the trees."
+              ],
+              "dk": [
+                "Oppenheim ស្ថិតនៅលើជម្រាលចោតពីលើទន្លេ Rhine ហើយត្រូវបានលើកឡើងជាលើកដំបូងនៅឆ្នាំ 765។ នៅឆ្នាំ 1225 វាបានក្លាយជាទីក្រុងអធិរាជសេរី។ ទីក្រុងចាស់ល្បីដោយស្រា ផ្លូវតូចៗកោងកាច់ និងផ្ទះចាស់ៗ។",
+                "ក្នុងរូបថតរបស់ខ្ញុំ៖ ផ្លូវក្រាលថ្មឡើងទៅវិហារ Katharinenkirche កាត់ផ្ទះពណ៌សដែលមានបង្អួចបិទពណ៌បៃតង និងផ្កា geranium ក្រហម ផ្ទះឈើដែលមានទង់ពណ៌លឿងនៅទីលាន វិហារ Gothic ពណ៌សដែលមានស៊ុមបង្អួចពណ៌ទឹកក្រូចក្រហម មើលតាមផ្លូវតូចដែលមានផ្កា ផ្លូវ Spitalgasse ជាមួយប៉មវិហារនៅខាងមុខ ផ្លូវស្ងាត់ៗដែលមានបដា និងប៉មថ្មតូចមួយដែលមានប៉មមូលនៅក្នុងចំណោមដើមឈើ។"
+              ],
+              "src": "Rheinhessen Touristik; regionalgeschichte.net; Wikipedia (Oppenheim, Katharinenkirche)"
+            },
+            {
+              "key": "views",
+              "slug": "views-over-the-rhine-plain",
+              "n": 7,
+              "name": "Views over the Rhine Plain",
+              "km": "ទេសភាពវាលទំនាប Rhine",
+              "sub": "From the vineyards above Oppenheim",
+              "short": "Vineyards, red roofs, the Rhine forests and distant hills under big summer clouds.",
+              "shortkm": "ចម្ការទំពាំងបាយជូរ ដំបូលក្រហម ព្រៃតាមទន្លេ Rhine និងភ្នំឆ្ងាយៗ នៅក្រោមពពករដូវក្តៅធំៗ។",
+              "facts": [
+                [
+                  "Viewpoint",
+                  "Vineyards above the old town"
+                ],
+                [
+                  "Season",
+                  "Summer"
+                ]
+              ],
+              "d": [
+                "From the hills behind Oppenheim, the view opens over the wide plain of the Upper Rhine: vineyards falling down to the town, the river forests and fields beyond, and blue hills on the far side of the valley.",
+                "In my photographs: the Katharinenkirche and the old town against the plain, with far-away high-rise towers on the horizon; the newer town with its red roofs; rows of vines in the foreground; and great summer clouds with rain falling in the distance."
+              ],
+              "dk": [
+                "ពីភ្នំនៅខាងក្រោយ Oppenheim ទេសភាពបើកទូលាយលើវាលទំនាបធំនៃទន្លេ Rhine ខាងលើ៖ ចម្ការទំពាំងបាយជូរចុះមកដល់ទីក្រុង ព្រៃតាមទន្លេ និងវាលស្រែនៅខាងក្រោយ និងភ្នំពណ៌ខៀវនៅម្ខាងទៀតនៃជ្រលងភ្នំ។",
+                "ក្នុងរូបថតរបស់ខ្ញុំ៖ វិហារ Katharinenkirche និងទីក្រុងចាស់នៅមុខវាលទំនាប ជាមួយអគារខ្ពស់ៗឆ្ងាយៗនៅជើងមេឃ ទីក្រុងថ្មីដែលមានដំបូលក្រហម ជួរដើមទំពាំងបាយជូរនៅខាងមុខ និងពពករដូវក្តៅធំៗជាមួយភ្លៀងធ្លាក់នៅឆ្ងាយ។"
+              ],
+              "src": "Rheinhessen Touristik; regionalgeschichte.net; Wikipedia (Oppenheim, Katharinenkirche)"
+            }
+          ]
         }
       ]
     },
