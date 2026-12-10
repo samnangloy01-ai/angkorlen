@@ -2765,6 +2765,331 @@
               "src": "Structurae; komoot; evangelisch.de (epd); Die Rheinpfalz; Wikipedia (de)"
             }
           ]
+        },
+        {
+          "key": "mainz",
+          "name": "Mainz",
+          "km": "ទីក្រុង Mainz",
+          "region": "Rhineland-Palatinate, Germany",
+          "col": 6,
+          "intro": "Mainz on the Rhine: the red sandstone cathedral and market square, St. Stephan and St. Peter, the old town, the Roman theatre and gate, and the cathedral towers over the rooftops.",
+          "introkm": "Mainz នៅលើទន្លេ Rhine៖ វិហារធំថ្មភក់ក្រហម និងទីលានផ្សារ វិហារ St. Stephan និង St. Peter ទីក្រុងចាស់ រោងមហោស្រព និងទ្វាររ៉ូម៉ាំង និងប៉មវិហារធំពីលើដំបូលផ្ទះ។",
+          "places": [
+            {
+              "key": "dom",
+              "slug": "mainz-cathedral",
+              "n": 11,
+              "name": "Mainz Cathedral (St. Martin)",
+              "km": "វិហារធំ Mainz (St. Martin)",
+              "sub": "Begun 975 · Romanesque",
+              "short": "The great red sandstone cathedral of Mainz, with its six towers rising above the market square.",
+              "shortkm": "វិហារធំថ្មភក់ក្រហមនៃ Mainz ដែលមានប៉មប្រាំមួយលេចឡើងពីលើទីលានផ្សារ។",
+              "facts": [
+                [
+                  "Begun",
+                  "975, by Archbishop Willigis"
+                ],
+                [
+                  "First consecrated",
+                  "1009 (burned the same day)"
+                ],
+                [
+                  "In use again",
+                  "1036"
+                ],
+                [
+                  "Gotthard Chapel",
+                  "Consecrated 1137"
+                ]
+              ],
+              "d": [
+                "Archbishop Willigis began Mainz Cathedral in 975, modelled on old St. Peter's in Rome. On the day of its consecration in August 1009 a fire destroyed the new building, and it could only be used again from 1036. Over the centuries it burned several times; after a lightning strike in 1767, Franz Ignaz Michael Neumann gave the western crossing tower its present stone spire.",
+                "Beside the north transept, facing the market, stands the paler Gotthard Chapel with its row of small arches, the palace chapel of Archbishop Adalbert I, consecrated in 1137 just after his death. In my photographs, on a cloudy summer day: the east towers with slate cones above the fountain on the market, the great crossing tower with its golden clocks and scaffolding, the slender decorated stair towers, the Gotthard Chapel, the tower seen down a narrow alley, and café tables under a tree on the square behind the cathedral. And one of me, the photographer, standing on the cobbled square in front of the cathedral and the Gotthard Chapel."
+              ],
+              "dk": [
+                "អាចារ្យ Willigis បានចាប់ផ្តើមសាងសង់វិហារធំ Mainz នៅឆ្នាំ 975 ដោយយកគំរូតាមវិហារ St. Peter ចាស់នៅទីក្រុងរ៉ូម។ នៅថ្ងៃសម្ពោធក្នុងខែសីហា ឆ្នាំ 1009 អគ្គិភ័យបានបំផ្លាញអគារថ្មីនេះ ហើយវាអាចប្រើប្រាស់ម្តងទៀតបានតែចាប់ពីឆ្នាំ 1036។ វាឆេះជាច្រើនដងក្នុងរយៈពេលជាច្រើនសតវត្ស។ បន្ទាប់ពីផ្លេកបន្ទោរបាញ់នៅឆ្នាំ 1767 លោក Franz Ignaz Michael Neumann បានធ្វើកំពូលថ្មបច្ចុប្បន្នសម្រាប់ប៉មកណ្តាលខាងលិច។",
+                "នៅក្បែរស្លាបខាងជើង បែរមុខទៅផ្សារ មានវិហារតូច Gotthard ពណ៌ស្រាលជាងដែលមានជួរធ្នូតូចៗ ជាវិហារវាំងរបស់អាចារ្យ Adalbert I ដែលត្រូវបានសម្ពោធនៅឆ្នាំ 1137 ភ្លាមៗក្រោយការស្លាប់របស់លោក។ ក្នុងរូបថតរបស់ខ្ញុំ នៅថ្ងៃរដូវក្តៅមានពពក៖ ប៉មខាងកើតដែលមានដំបូលរាងកោណពីលើប្រភពទឹកនៅផ្សារ ប៉មកណ្តាលធំដែលមាននាឡិកាពណ៌មាស និងរន្ទា ប៉មជណ្តើរតូចៗដែលមានការតុបតែង វិហារតូច Gotthard ប៉មមើលតាមផ្លូវតូចចង្អៀត និងតុកាហ្វេនៅក្រោមដើមឈើនៅទីលានខាងក្រោយវិហារ។ និងរូបមួយរបស់ខ្ញុំ ជាអ្នកថតរូប ឈរនៅលើទីលានក្រាលថ្មនៅមុខវិហារធំ និងវិហារតូច Gotthard។"
+              ],
+              "src": "Bistum Mainz; mainz.de; KuLaDig; Deutsche Stiftung Denkmalschutz; Rheinhessen Touristik; Wikipedia"
+            },
+            {
+              "key": "markt",
+              "slug": "market-square-houses",
+              "n": 2,
+              "name": "Market Square Houses",
+              "km": "ផ្ទះនៅទីលានផ្សារ",
+              "sub": "Markt · beside the cathedral",
+              "short": "A row of tall painted houses with Baroque gables facing the cathedral across the market square.",
+              "shortkm": "ជួរផ្ទះខ្ពស់ៗមានគំនូរ និងជញ្ជាំងត្រីកោណបែប Baroque បែរមុខទៅវិហារធំឆ្លងទីលានផ្សារ។",
+              "facts": [
+                [
+                  "Where",
+                  "Markt, Mainz old town"
+                ]
+              ],
+              "d": [
+                "Opposite the cathedral, the market square of Mainz is lined with tall town houses with colourful painted fronts, curved Baroque gables and slate roofs.",
+                "In my photographs: the yellow house 'Zum Boderam' with its painted ornaments and a Madonna in the gable, a pale green house beside it, a white stepped gable decorated with coats of arms, and café umbrellas along the square."
+              ],
+              "dk": [
+                "ទល់មុខវិហារធំ ទីលានផ្សារ Mainz មានជួរផ្ទះទីក្រុងខ្ពស់ៗដែលមានមុខលាបពណ៌ចម្រុះ ជញ្ជាំងត្រីកោណកោងបែប Baroque និងដំបូលថ្មរអិល។",
+                "ក្នុងរូបថតរបស់ខ្ញុំ៖ ផ្ទះពណ៌លឿង 'Zum Boderam' ដែលមានគំនូរតុបតែង និងរូបព្រះនាងម៉ារីនៅលើកំពូល ផ្ទះពណ៌បៃតងស្រាលនៅក្បែរ ជញ្ជាំងត្រីកោណពណ៌សរាងជណ្តើរដែលតុបតែងដោយនិមិត្តសញ្ញា និងឆ័ត្រហាងកាហ្វេតាមទីលាន។"
+              ],
+              "src": "Bistum Mainz; mainz.de; KuLaDig; Deutsche Stiftung Denkmalschutz; Rheinhessen Touristik; Wikipedia"
+            },
+            {
+              "key": "ststephan",
+              "slug": "st-stephan-church-and-cloister",
+              "n": 4,
+              "name": "St. Stephan Church and Cloister",
+              "km": "វិហារ St. Stephan និងទីធ្លាវត្ត",
+              "sub": "Founded 990 · cloister 1499",
+              "short": "The Gothic church on the hill above Mainz, famous for its Chagall windows, with a late Gothic cloister.",
+              "shortkm": "វិហារ Gothic នៅលើភ្នំពីលើ Mainz ដែលល្បីដោយបង្អួចរបស់ Chagall និងមានទីធ្លាវត្តបែប Gothic ចុង។",
+              "facts": [
+                [
+                  "Founded",
+                  "990, by Archbishop Willigis"
+                ],
+                [
+                  "Cloister",
+                  "1499"
+                ],
+                [
+                  "Windows",
+                  "Marc Chagall, 1978–1985"
+                ]
+              ],
+              "d": [
+                "St. Stephan was founded in 990 by Archbishop Willigis, who also began Mainz Cathedral, and stands high above the town. The present Gothic hall church dates from the 14th century, and a large octagonal bell tower rises above its west choir. It is known worldwide for its blue stained-glass windows by Marc Chagall, who made nine windows for the church between 1978 and 1985.",
+                "Its cloister, with a net vault and hanging keystones, dates from 1499 and is called the most beautiful late Gothic cloister in Rhineland-Palatinate. In my photographs: the octagonal tower with its red bands and slate dome, the long vaulted cloister walk in red sandstone, and the cloister garden with its stone well and box hedges under the tall church windows."
+              ],
+              "dk": [
+                "វិហារ St. Stephan ត្រូវបានបង្កើតនៅឆ្នាំ 990 ដោយអាចារ្យ Willigis ដែលក៏បានចាប់ផ្តើមសាងសង់វិហារធំ Mainz ដែរ ហើយវាឈរខ្ពស់ពីលើទីក្រុង។ វិហារ Gothic បច្ចុប្បន្នមានតាំងពីសតវត្សទី 14 ហើយមានប៉មកណ្តឹងប្រាំបីជ្រុងធំនៅខាងលិច។ វាល្បីទូទាំងពិភពលោកដោយបង្អួចកញ្ចក់ពណ៌ខៀវរបស់ Marc Chagall ដែលបានធ្វើបង្អួចប្រាំបួនសម្រាប់វិហារនេះចន្លោះឆ្នាំ 1978 ដល់ 1985។",
+                "ទីធ្លាវត្តរបស់វា ដែលមានពិដានរាងសំណាញ់ និងថ្មគន្លឹះព្យួរ មានតាំងពីឆ្នាំ 1499 ហើយត្រូវបានគេហៅថាទីធ្លាវត្ត Gothic ចុងដ៏ស្រស់ស្អាតបំផុតនៅ Rhineland-Palatinate។ ក្នុងរូបថតរបស់ខ្ញុំ៖ ប៉មប្រាំបីជ្រុងដែលមានឆ្នូតក្រហម និងដំបូលថ្មរអិល ផ្លូវដើរវែងក្រោមពិដានធ្នូថ្មភក់ក្រហម និងសួនច្បារក្នុងទីធ្លាវត្តដែលមានអណ្តូងថ្ម និងរបងគុម្ពោត នៅក្រោមបង្អួចវិហារខ្ពស់ៗ។"
+              ],
+              "src": "Bistum Mainz; mainz.de; KuLaDig; Deutsche Stiftung Denkmalschutz; Rheinhessen Touristik; Wikipedia"
+            },
+            {
+              "key": "stpeter",
+              "slug": "st-peter-church-mainz",
+              "n": 2,
+              "name": "St. Peter's Church",
+              "km": "វិហារ St. Peter",
+              "sub": "1749–1756 · Rococo",
+              "short": "A pink Baroque church with two towers crowned by dark onion domes and golden weathercocks.",
+              "shortkm": "វិហារ Baroque ពណ៌ផ្កាឈូកដែលមានប៉មពីរ ពាក់មកុដរាងខ្ទឹមពណ៌ខ្មៅ និងមាន់ពណ៌មាសនៅលើកំពូល។",
+              "facts": [
+                [
+                  "Built",
+                  "1749–1756"
+                ],
+                [
+                  "Architect",
+                  "Johann Valentin Thomann"
+                ],
+                [
+                  "Consecrated",
+                  "2 May 1756"
+                ]
+              ],
+              "d": [
+                "St. Peter's is counted among the most important Baroque buildings in Mainz, famous for its rich Rococo interior. The foundation of St. Peter dates back to the 10th century; the present church was built by court architect Johann Valentin Thomann between 1749 and 1756 and consecrated on 2 May 1756.",
+                "In my photographs: the tall pink sandstone front with its two towers, carved portal and coat of arms, and the onion domes with golden weathercocks rising above a modern red office building."
+              ],
+              "dk": [
+                "វិហារ St. Peter ត្រូវបានរាប់ថាជាអគារ Baroque សំខាន់បំផុតមួយនៅ Mainz ហើយល្បីដោយការតុបតែងខាងក្នុងបែប Rococo។ គ្រឹះស្ថាន St. Peter មានតាំងពីសតវត្សទី 10។ វិហារបច្ចុប្បន្នត្រូវបានសាងសង់ដោយស្ថាបត្យករវាំង Johann Valentin Thomann ចន្លោះឆ្នាំ 1749 ដល់ 1756 ហើយត្រូវបានសម្ពោធនៅថ្ងៃទី 2 ខែឧសភា ឆ្នាំ 1756។",
+                "ក្នុងរូបថតរបស់ខ្ញុំ៖ មុខវិហារថ្មភក់ពណ៌ផ្កាឈូកខ្ពស់ដែលមានប៉មពីរ ទ្វារឆ្លាក់ និងនិមិត្តសញ្ញា និងដំបូលរាងខ្ទឹមដែលមានមាន់ពណ៌មាស លេចឡើងពីលើអគារការិយាល័យពណ៌ក្រហមទំនើប។"
+              ],
+              "src": "Bistum Mainz; mainz.de; KuLaDig; Deutsche Stiftung Denkmalschutz; Rheinhessen Touristik; Wikipedia"
+            },
+            {
+              "key": "altstadt",
+              "slug": "old-town-of-mainz",
+              "n": 3,
+              "name": "Old Town of Mainz",
+              "km": "ទីក្រុងចាស់ Mainz",
+              "sub": "Half-timbering and Baroque",
+              "short": "A 15th-century half-timbered house, a Baroque church portal and the lively streets of the old town.",
+              "shortkm": "ផ្ទះឈើបែបសតវត្សទី 15 ទ្វារវិហារ Baroque និងផ្លូវរស់រវើកនៃទីក្រុងចាស់។",
+              "facts": [
+                [
+                  "Zum Aschaffenberg",
+                  "Built around 1450 (house sign)"
+                ],
+                [
+                  "Augustinerkirche",
+                  "1768–1772"
+                ]
+              ],
+              "d": [
+                "The old town south of the cathedral keeps many old houses. The half-timbered house 'Zum Aschaffenberg', covered in flower boxes, was built around 1450, as the sign on its wall says. On Augustinerstraße stands the Augustinerkirche, the church of the Augustinian friars, rebuilt between 1768 and 1772; its sandstone portal at No. 34 carries the Madonna and Child between two saints, with an inscription to Mary of Consolation.",
+                "In my photographs: the dark red timber frame of Zum Aschaffenberg with pink geraniums, the carved Baroque portal with its wooden doors, and a busy street with a market and café tables in summer."
+              ],
+              "dk": [
+                "ទីក្រុងចាស់នៅខាងត្បូងវិហារធំរក្សាបាននូវផ្ទះចាស់ៗជាច្រើន។ ផ្ទះឈើ 'Zum Aschaffenberg' ដែលគ្របដោយប្រអប់ផ្កា ត្រូវបានសាងសង់ប្រហែលឆ្នាំ 1450 ដូចដែលស្លាកនៅលើជញ្ជាំងសរសេរ។ នៅផ្លូវ Augustinerstraße មានវិហារ Augustinerkirche របស់ព្រះសង្ឃ Augustinian ដែលត្រូវបានសាងសង់ឡើងវិញចន្លោះឆ្នាំ 1768 ដល់ 1772។ ទ្វារថ្មភក់របស់វានៅលេខ 34 មានរូបព្រះនាងម៉ារី និងព្រះឱរស នៅចន្លោះពួកបរិសុទ្ធពីរ ជាមួយអក្សរឧទ្ទិសដល់ម៉ារីនៃការលួងលោម។",
+                "ក្នុងរូបថតរបស់ខ្ញុំ៖ ក្របឈើពណ៌ក្រហមចាស់នៃ Zum Aschaffenberg ជាមួយផ្កា geranium ពណ៌ផ្កាឈូក ទ្វារ Baroque ឆ្លាក់ដែលមានទ្វារឈើ និងផ្លូវរស់រវើកដែលមានផ្សារ និងតុកាហ្វេនៅរដូវក្តៅ។"
+              ],
+              "src": "Bistum Mainz; mainz.de; KuLaDig; Deutsche Stiftung Denkmalschutz; Rheinhessen Touristik; Wikipedia"
+            },
+            {
+              "key": "holzturm",
+              "slug": "holzturm-wood-tower",
+              "n": 1,
+              "name": "Holzturm (Wood Tower)",
+              "km": "ប៉ម Holzturm",
+              "sub": "Town gate tower · 15th century",
+              "short": "A tall white medieval gate tower with red corner stones and small pointed turrets.",
+              "shortkm": "ប៉មទ្វារក្រុងមជ្ឈិមសម័យពណ៌សខ្ពស់ ដែលមានថ្មជ្រុងពណ៌ក្រហម និងប៉មតូចៗស្រួច។",
+              "facts": [
+                [
+                  "First mentioned",
+                  "1366"
+                ],
+                [
+                  "Present form",
+                  "First half of the 15th century"
+                ],
+                [
+                  "Famous prisoner",
+                  "Schinderhannes, 1802–1803"
+                ]
+              ],
+              "d": [
+                "The Holzturm is one of three towers of the Mainz town wall that still survive, together with the Iron Tower and the Alexander Tower. First mentioned in 1366, it received its Gothic form and height in the first half of the 15th century; its name, from the 18th century, comes from the timber yard on the nearby Rhine bank. The robber Johannes Bückler, called Schinderhannes, was held here for more than 15 months before his execution in 1803.",
+                "In my photograph: the white tower with its red sandstone corners, pointed arch gateway and corner turrets, rising over a street with parked cars."
+              ],
+              "dk": [
+                "Holzturm គឺជាប៉មមួយក្នុងចំណោមប៉មបីនៃកំពែងទីក្រុង Mainz ដែលនៅសល់ រួមជាមួយប៉ម Iron Tower និង Alexander Tower។ វាត្រូវបានលើកឡើងជាលើកដំបូងនៅឆ្នាំ 1366 ហើយទទួលបានរូបរាង Gothic និងកម្ពស់របស់វានៅពាក់កណ្តាលដំបូងនៃសតវត្សទី 15។ ឈ្មោះរបស់វា ដែលមានតាំងពីសតវត្សទី 18 មកពីកន្លែងស្តុកឈើនៅមាត់ទន្លេ Rhine ក្បែរនោះ។ ចោរ Johannes Bückler ហៅថា Schinderhannes ត្រូវបានឃុំនៅទីនេះជាង 15 ខែ មុនពេលគាត់ត្រូវបានប្រហារជីវិតនៅឆ្នាំ 1803។",
+                "ក្នុងរូបថតរបស់ខ្ញុំ៖ ប៉មពណ៌សដែលមានជ្រុងថ្មភក់ក្រហម ច្រកទ្វារធ្នូស្រួច និងប៉មតូចៗនៅជ្រុង លេចឡើងពីលើផ្លូវដែលមានរថយន្តចត។"
+              ],
+              "src": "Bistum Mainz; mainz.de; KuLaDig; Deutsche Stiftung Denkmalschutz; Rheinhessen Touristik; Wikipedia"
+            },
+            {
+              "key": "theater",
+              "slug": "roman-theatre-mainz",
+              "n": 1,
+              "name": "Roman Theatre",
+              "km": "រោងមហោស្រពរ៉ូម៉ាំង",
+              "sub": "Mogontiacum · found 1884",
+              "short": "The ruins of the largest Roman theatre north of the Alps, right beside a railway station.",
+              "shortkm": "សំណល់នៃរោងមហោស្រពរ៉ូម៉ាំងធំជាងគេនៅខាងជើងភ្នំអាល់ ក្បែរស្ថានីយ៍រថភ្លើង។",
+              "facts": [
+                [
+                  "Seats",
+                  "Over 10,000"
+                ],
+                [
+                  "Diameter",
+                  "116 m"
+                ],
+                [
+                  "Stage",
+                  "42 m wide"
+                ],
+                [
+                  "First found",
+                  "1884"
+                ]
+              ],
+              "d": [
+                "The Roman stage theatre of Mogontiacum held more than 10,000 spectators and is the largest ancient theatre north of the Alps. It measures 116 metres across with a 42-metre stage. Its first remains were found in 1884 when the railway station below, today called 'Mainz – Römisches Theater', was built, and the site has been excavated since 1997.",
+                "In my photographs: the grassy slope of the old seating with its stone walls and piers, part of it under a white protective roof, and the railway platforms right behind."
+              ],
+              "dk": [
+                "រោងមហោស្រពរ៉ូម៉ាំងនៃ Mogontiacum ផ្ទុកអ្នកទស្សនាបានជាង 10,000 នាក់ ហើយជារោងមហោស្រពបុរាណធំជាងគេនៅខាងជើងភ្នំអាល់។ វាមានអង្កត់ផ្ចិត 116 ម៉ែត្រ និងឆាកធំទូលាយ 42 ម៉ែត្រ។ សំណល់ដំបូងត្រូវបានរកឃើញនៅឆ្នាំ 1884 ពេលសាងសង់ស្ថានីយ៍រថភ្លើងខាងក្រោម ដែលសព្វថ្ងៃហៅថា 'Mainz – Römisches Theater' ហើយទីតាំងនេះត្រូវបានជីកកកាយតាំងពីឆ្នាំ 1997។",
+                "ក្នុងរូបថតរបស់ខ្ញុំ៖ ជម្រាលស្មៅនៃកន្លែងអង្គុយចាស់ដែលមានជញ្ជាំង និងសសរថ្ម ផ្នែកខ្លះនៅក្រោមដំបូលការពារពណ៌ស និងវេទិកាស្ថានីយ៍រថភ្លើងនៅខាងក្រោយ។"
+              ],
+              "src": "Bistum Mainz; mainz.de; KuLaDig; Deutsche Stiftung Denkmalschutz; Rheinhessen Touristik; Wikipedia"
+            },
+            {
+              "key": "roemertor",
+              "slug": "roman-gate-on-the-kaestrich",
+              "n": 2,
+              "name": "Roman Gate on the Kästrich",
+              "km": "ទ្វារក្រុងរ៉ូម៉ាំងនៅ Kästrich",
+              "sub": "4th century AD · found 1985",
+              "short": "Remains of a late Roman city gate and paved road, uncovered in 1985 among modern houses.",
+              "shortkm": "សំណល់ទ្វារក្រុងរ៉ូម៉ាំងចុងសម័យ និងផ្លូវក្រាលថ្ម ដែលបានរកឃើញនៅឆ្នាំ 1985 ក្នុងចំណោមផ្ទះទំនើប។",
+              "facts": [
+                [
+                  "Built",
+                  "About 360/370 AD"
+                ],
+                [
+                  "Excavated",
+                  "1985"
+                ],
+                [
+                  "Where",
+                  "Kästrich, Mainz-Oberstadt"
+                ]
+              ],
+              "d": [
+                "The Kästrich hill was the site of the Roman legionary fortress of Mogontiacum. The city gate here was built around 360–370 AD from the stones of the demolished fortress, and was uncovered in 1985 during building work. Its red sandstone road slabs still show worn wheel ruts almost 2 metres apart, and the site is free to visit.",
+                "In my photographs: the thick double-faced wall of rubble and great stone blocks, the paved Roman road running through the gate, and ivy-covered concrete walls of the modern housing around it."
+              ],
+              "dk": [
+                "ភ្នំ Kästrich ធ្លាប់ជាទីតាំងជំរុំទាហានរ៉ូម៉ាំង Mogontiacum។ ទ្វារក្រុងនៅទីនេះត្រូវបានសាងសង់ប្រហែលឆ្នាំ 360–370 គ.ស. ពីថ្មនៃជំរុំដែលត្រូវបានរុះរើ ហើយត្រូវបានរកឃើញនៅឆ្នាំ 1985 ពេលកំពុងសាងសង់។ ផ្ទាំងថ្មភក់ក្រហមនៃផ្លូវនៅតែមានស្នាមកង់រទេះ ដែលឃ្លាតគ្នាជិត 2 ម៉ែត្រ ហើយអ្នកទស្សនាអាចចូលមើលដោយឥតគិតថ្លៃ។",
+                "ក្នុងរូបថតរបស់ខ្ញុំ៖ ជញ្ជាំងក្រាស់ធ្វើពីថ្មបាក់ និងដុំថ្មធំៗ ផ្លូវរ៉ូម៉ាំងក្រាលថ្មដែលរត់កាត់ទ្វារ និងជញ្ជាំងបេតុងគ្របដោយវល្លិ៍នៃផ្ទះល្វែងទំនើបនៅជុំវិញ។"
+              ],
+              "src": "Bistum Mainz; mainz.de; KuLaDig; Deutsche Stiftung Denkmalschutz; Rheinhessen Touristik; Wikipedia"
+            },
+            {
+              "key": "view",
+              "slug": "view-over-mainz-from-the-kaestrich",
+              "n": 6,
+              "name": "View over Mainz from the Kästrich",
+              "km": "ទេសភាព Mainz មើលពី Kästrich",
+              "sub": "Old town skyline · autumn",
+              "short": "The towers of Mainz Cathedral rising over the rooftops, seen from the hill above the old town.",
+              "shortkm": "ប៉មនៃវិហារធំ Mainz លេចឡើងពីលើដំបូលផ្ទះ មើលពីភ្នំពីលើទីក្រុងចាស់។",
+              "facts": [
+                [
+                  "Viewpoint",
+                  "Kästrich hill"
+                ],
+                [
+                  "Season",
+                  "Autumn"
+                ]
+              ],
+              "d": [
+                "From the Kästrich hill, once the Roman fortress, there is a wide view over the city centre of Mainz. Rising above the roofs is the red sandstone Mainz Cathedral, begun by Archbishop Willigis, here with scaffolding around its great crossing tower.",
+                "In my photographs, on a grey autumn day: the cathedral towers above post-war apartment blocks, a vine-covered slope with fallen leaves, the railway cutting and tunnel below the hill, and the blue Taunus hills on the horizon."
+              ],
+              "dk": [
+                "ពីភ្នំ Kästrich ដែលធ្លាប់ជាជំរុំរ៉ូម៉ាំង អាចមើលឃើញទេសភាពធំទូលាយនៃកណ្តាលទីក្រុង Mainz។ លេចឡើងពីលើដំបូលផ្ទះគឺវិហារធំ Mainz ធ្វើពីថ្មភក់ក្រហម ដែលចាប់ផ្តើមដោយអាចារ្យ Willigis ហើយនៅទីនេះមានរន្ទាព័ទ្ធជុំវិញប៉មកណ្តាលដ៏ធំរបស់វា។",
+                "ក្នុងរូបថតរបស់ខ្ញុំ នៅថ្ងៃរដូវស្លឹកឈើជ្រុះមេឃស្រទំ៖ ប៉មវិហារពីលើអគារល្វែងក្រោយសង្គ្រាម ជម្រាលភ្នំមានដើមទំពាំងបាយជូរ និងស្លឹកឈើជ្រុះ ផ្លូវដែក និងរូងក្រោមភ្នំ និងភ្នំ Taunus ពណ៌ខៀវនៅជើងមេឃ។"
+              ],
+              "src": "Bistum Mainz; mainz.de; KuLaDig; Deutsche Stiftung Denkmalschutz; Rheinhessen Touristik; Wikipedia"
+            },
+            {
+              "key": "rhine",
+              "slug": "rhine-bank-and-city-streets",
+              "n": 3,
+              "name": "Rhine Bank and City Streets",
+              "km": "មាត់ទន្លេ Rhine និងផ្លូវទីក្រុង",
+              "sub": "Mainz · summer",
+              "short": "The cathedral towers peeking over the riverside walls, and a long quiet residential street.",
+              "shortkm": "ប៉មវិហារធំលេចឡើងពីលើជញ្ជាំងមាត់ទន្លេ និងផ្លូវលំនៅដ្ឋានស្ងាត់វែងមួយ។",
+              "facts": [
+                [
+                  "Season",
+                  "Summer"
+                ]
+              ],
+              "d": [
+                "Near the Rhine, the towers of the cathedral can be seen above the grey stone walls of the riverside terraces, with red Mainz flags showing the city's wheel emblem.",
+                "In my photographs: the slate cones and crossing tower of the cathedral above the wall, a cyclist and café umbrellas on the riverside, a building wrapped in scaffolding, and a long straight street of post-war apartment houses with parked cars."
+              ],
+              "dk": [
+                "នៅជិតទន្លេ Rhine គេអាចមើលឃើញប៉មវិហារធំពីលើជញ្ជាំងថ្មពណ៌ប្រផេះនៃរានមាត់ទន្លេ ជាមួយទង់ក្រហមរបស់ Mainz ដែលមាននិមិត្តសញ្ញាកង់របស់ទីក្រុង។",
+                "ក្នុងរូបថតរបស់ខ្ញុំ៖ ដំបូលរាងកោណ និងប៉មកណ្តាលនៃវិហារធំពីលើជញ្ជាំង អ្នកជិះកង់ និងឆ័ត្រហាងកាហ្វេនៅមាត់ទន្លេ អគារមួយរុំដោយរន្ទា និងផ្លូវត្រង់វែងមួយដែលមានផ្ទះល្វែងក្រោយសង្គ្រាម និងរថយន្តចត។"
+              ],
+              "src": "Bistum Mainz; mainz.de; KuLaDig; Deutsche Stiftung Denkmalschutz; Rheinhessen Touristik; Wikipedia"
+            }
+          ]
         }
       ]
     },
