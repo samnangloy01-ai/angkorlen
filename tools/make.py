@@ -171,6 +171,12 @@ document.getElementById('alCkOk').onclick=function(){{set('accepted')}};document
     out[f'temple-{k}.html']=page
 # index page
 cards=''.join(f'<a class="c" href="/temple-{k}.html"><img loading="lazy" src="{img(pages[k]["i"][0],480)[0]}" data-o="{img(pages[k]["i"][0],480)[1]}" {FB} alt="{html.escape(pages[k]["name"])}"><b>{html.escape(pages[k]["name"])}</b><span>{html.escape(pages[k]["t"].strip())}</span></a>' for k in keys)
+# Map of all temples with GPS (owner 2026-12-10: map on the temples page, pins with Google Maps directions)
+_tpts=json.dumps([[pages[k]['gps']['lat'],pages[k]['gps']['lon'],pages[k]['name'],k] for k in keys if pages[k].get('gps')],ensure_ascii=False).replace('</','<\\/')
+TMAP=('<!--TMAP--><style>.tmap{margin:0 0 30px}.tmap h2{font-family:Georgia,serif}#tmap{height:480px;border-radius:18px;border:1px solid #E6DCCB;background:#e8e0d2}@media(max-width:900px){#tmap{height:360px}}</style>'
+ '<section class="tmap"><h2>Temple map · ផែនទីប្រាសាទ</h2><div id="tmap"></div><p class="kmtxt">Tap a pin to see the temple, open its page or get directions in Google Maps. · ចុចលើចំណុច ដើម្បីមើលប្រាសាទ បើកទំព័ររបស់វា ឬរកផ្លូវក្នុង Google Maps។</p></section>'
+ '<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.css"><script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.js"></script>'
+ '<script>(function(){var P='+_tpts+';if(!window.L)return;var m=L.map("tmap",{scrollWheelZoom:false});L.tileLayer("https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png",{maxZoom:18,attribution:"&copy; OpenStreetMap"}).addTo(m);var b=[];function e(t){var d=document.createElement("div");d.textContent=t;return d.innerHTML}P.forEach(function(p){b.push([p[0],p[1]]);L.circleMarker([p[0],p[1]],{radius:6,color:"#8A5A2B",fillColor:"#C4472B",fillOpacity:.9,weight:2}).addTo(m).bindPopup("<b>"+e(p[2])+"</b><br><a href=\\"/temple-"+p[3]+".html\\">See photos &amp; history →</a><br><a href=\\"https://www.google.com/maps?q="+p[0]+","+p[1]+"\\" target=\\"_blank\\" rel=\\"noopener\\">📍 Directions in Google Maps</a>")});m.fitBounds(b,{padding:[20,20]})})()</script><!--/TMAP-->')
 out['temples.html']=f'''<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Khmer Temple Guides – {len(keys)} Temples in Cambodia | AngkorLens</title>
 <meta name="description" content="Photo guides to {len(keys)} ancient Khmer temples across Cambodia, from Preah Vihear and Koh Ker to Preah Khan Kampong Svay, photographed by Samnang Loy.">
@@ -187,7 +193,7 @@ function set(v){{try{{localStorage.setItem('angkorLensCookieConsent',v)}}catch(e
 document.getElementById('alCkOk').onclick=function(){{set('accepted')}};document.getElementById('alCkClose').onclick=function(){{set('dismissed')}};}});</script></head><body>
 <header><a href="/">AngkorLens</a></header><main><p class="crumb"><a href="/">Home</a> › Temple guides</p>
 <h1>Khmer Temple Guides</h1><p class="km">មគ្គុទ្ទេសក៍ប្រាសាទខ្មែរ</p><p class="sub">{len(keys)} temples photographed by Samnang Loy, each with history in English and Khmer.</p>
-<div class="list">{cards}</div></main><footer>© AngkorLens · Samnang Loy</footer></body></html>'''
+{TMAP}<div class="list">{cards}</div></main><footer>© AngkorLens · Samnang Loy</footer></body></html>'''
 exec(open(S+'make_sf.py').read())
 for f,c in out.items(): open(R+f,'w').write(c)
 sm=['https://www.angkorlens.com/','https://www.angkorlens.com/temples.html','https://www.angkorlens.com/collection-explore.html','https://www.angkorlens.com/collection-favorite.html','https://www.angkorlens.com/privacy.html']+[f'https://www.angkorlens.com/temple-{k}.html' for k in keys]+SF_URLS

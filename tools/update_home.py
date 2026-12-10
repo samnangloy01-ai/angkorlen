@@ -124,7 +124,7 @@ CT=[('Explore our temple collection','ស្វែងរកបណ្តុំប
 for k in range(len(books)):
     b=books[k]; j=len(books)-1-k; en,kmT=CT[j] if j<len(CT) else ('More temples','ប្រាសាទផ្សេងទៀត')
     cards=''.join(allc[e['slug']] for e in reversed(b) if e['slug'] in allc)
-    pg=tp
+    pg=re.sub(r'<!--TMAP-->.*?<!--/TMAP-->','',tp,1,flags=re.S)  # the all-temples map is only for temples.html
     pg=re.sub(r'<title>.*?</title>',f'<title>{en} – {len(b)} Khmer Temples | AngkorLens</title>',pg,1)
     pg=re.sub(r'<link rel="canonical" href="[^"]*">',f'<link rel="canonical" href="https://www.angkorlens.com/{collpage(k)}">',pg,1)
     pg=re.sub(r'<meta name="description" content="[^"]*">',f'<meta name="description" content="{en}: {len(b)} Khmer temples photographed by AngkorLens, with history in English and Khmer.">',pg,1)
