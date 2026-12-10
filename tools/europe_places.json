@@ -123,6 +123,10 @@
               ],
               "src": "Wikipedia, \"Nieuwendijk, Amsterdam\"; I amsterdam, \"Amsterdam beneath your feet\"."
             }
+          ],
+          "ll": [
+            52.373,
+            4.893
           ]
         },
         {
@@ -200,6 +204,10 @@
               ],
               "src": "Structurae; Wikipedia (Erasmusbrug); ADAC; Lonely Planet"
             }
+          ],
+          "ll": [
+            51.922,
+            4.479
           ]
         },
         {
@@ -448,6 +456,10 @@
               ],
               "src": "Dezeen; e-architect; ArchitectureGuide.nl; Zaanse Schans Foundation; Wikipedia (Zaanse Schans)"
             }
+          ],
+          "ll": [
+            52.438,
+            4.826
           ]
         },
         {
@@ -612,6 +624,10 @@
               ],
               "src": "Gemeente Hoorn heritage markers; Holland Boven Amsterdam; Wikipedia"
             }
+          ],
+          "ll": [
+            52.642,
+            5.06
           ]
         }
       ]
@@ -804,6 +820,10 @@
               ],
               "src": "My own visit."
             }
+          ],
+          "ll": [
+            51.219,
+            4.402
           ]
         },
         {
@@ -968,6 +988,10 @@
               ],
               "src": "City of Ghent (visit.gent.be); Wikipedia"
             }
+          ],
+          "ll": [
+            51.054,
+            3.725
           ]
         }
       ]
@@ -1291,6 +1315,10 @@
               ],
               "src": "My own visit."
             }
+          ],
+          "ll": [
+            50.3,
+            7.61
           ]
         },
         {
@@ -1396,6 +1424,10 @@
               ],
               "src": "Hessian State Palaces and Gardens (schloesser-hessen.de)."
             }
+          ],
+          "ll": [
+            49.681,
+            8.617
           ]
         },
         {
@@ -1544,6 +1576,10 @@
               ],
               "src": "Wikipedia (Mouse Tower); KuLaDig; Rheinhessen Touristik"
             }
+          ],
+          "ll": [
+            49.967,
+            7.904
           ]
         },
         {
@@ -1690,6 +1726,10 @@
               ],
               "src": "My own visit."
             }
+          ],
+          "ll": [
+            48.031,
+            7.58
           ]
         },
         {
@@ -1950,6 +1990,10 @@
               ],
               "src": "Cologne Cathedral (koelner-dom.de); UNESCO World Heritage Centre; Cologne Tourism (cologne-tourism.com); City of Cologne (stadt-koeln.de); Wikipedia"
             }
+          ],
+          "ll": [
+            50.938,
+            6.96
           ]
         },
         {
@@ -2137,6 +2181,10 @@
               ],
               "src": "Worms Tourist Information (worms-erleben.de); City of Worms (worms.de); Rheinhessen Tourism; Wikipedia"
             }
+          ],
+          "ll": [
+            49.632,
+            8.359
           ]
         },
         {
@@ -2657,6 +2705,10 @@
               ],
               "src": "Koblenz Tourism (visit-koblenz.de); UNESCO Upper Middle Rhine Valley; Wikipedia"
             }
+          ],
+          "ll": [
+            50.356,
+            7.594
           ]
         },
         {
@@ -2914,6 +2966,10 @@
               ],
               "src": "City of Frankfurt (frankfurt.de); Visit Frankfurt; Wikipedia"
             }
+          ],
+          "ll": [
+            50.11,
+            8.682
           ]
         },
         {
@@ -3049,6 +3105,10 @@
               ],
               "src": "Schlösser und Gärten Hessen; ruedesheim.de; Wikipedia (Niederwalddenkmal, Rüdesheim, St. Jakobus); Rheinsteig"
             }
+          ],
+          "ll": [
+            49.979,
+            7.923
           ]
         },
         {
@@ -3151,6 +3211,10 @@
               ],
               "src": "Structurae; komoot; evangelisch.de (epd); Die Rheinpfalz; Wikipedia (de)"
             }
+          ],
+          "ll": [
+            49.477,
+            8.445
           ]
         },
         {
@@ -3512,6 +3576,10 @@
               ],
               "src": "stolpersteine.eu; Wikipedia (Gunter Demnig); inscriptions on the stones"
             }
+          ],
+          "ll": [
+            49.999,
+            8.273
           ]
         },
         {
@@ -3643,6 +3711,10 @@
               ],
               "src": "Rheinhessen Touristik; regionalgeschichte.net; Wikipedia (Oppenheim, Katharinenkirche)"
             }
+          ],
+          "ll": [
+            49.856,
+            8.359
           ]
         }
       ]
@@ -4080,7 +4152,11 @@
               "src": "My own visit."
             }
           ],
-          "col": 7
+          "col": 7,
+          "ll": [
+            48.573,
+            7.752
+          ]
         }
       ]
     },
@@ -4417,7 +4493,11 @@
               "src": "My own visit."
             }
           ],
-          "col": 8
+          "col": 8,
+          "ll": [
+            47.56,
+            7.588
+          ]
         },
         {
           "key": "lucerne",
@@ -4637,6 +4717,10 @@
               ],
               "src": "Lucerne Tourism (luzern.com); City of Lucerne; Wikipedia"
             }
+          ],
+          "ll": [
+            47.05,
+            8.309
           ]
         }
       ]

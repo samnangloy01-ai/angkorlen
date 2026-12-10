@@ -19,9 +19,18 @@ EUCSS='''<style>main{max-width:1400px}
 .eublk .euc b,.eublk .euc h3{color:#1f1a17}
 .eublk.c0{--bg:#fbe3df;--ac:#b8321c}.eublk.c1{--bg:#dfeaf8;--ac:#1f5fa8}.eublk.c2{--bg:#e2f1df;--ac:#2f7a2a}
 .eublk.c3{--bg:#fbf0d6;--ac:#a86a00}.eublk.c4{--bg:#ece2f6;--ac:#6b3fa0}.eublk.c5{--bg:#dcf2f0;--ac:#137a72}.eublk.c6{--bg:#fde4ef;--ac:#b0306a}.eublk.c7{--bg:#e6ebef;--ac:#34566b}.eublk.c8{--bg:#fdeadb;--ac:#c2551a}.eublk.c9{--bg:#e4f3e6;--ac:#4a7a1d}
+html{scroll-behavior:smooth}.eublk{scroll-margin-top:70px}
+.eujump{background:#fffaf2ee;backdrop-filter:blur(6px);border:1px solid #E6DCCB;border-radius:14px;padding:10px 14px;margin:0 0 26px;display:flex;flex-wrap:wrap;gap:6px 18px;align-items:center;font-size:14px}
+.eujump>b{width:100%;font-size:13px;color:#7A5A1E;letter-spacing:.04em}.eujump div{display:flex;flex-wrap:wrap;gap:6px;align-items:center}.eujump span{font-weight:800;color:#3b332b;margin-right:2px}
+.eujump a{padding:4px 10px;border-radius:999px;background:#fff;border:1px solid #E6DCCB;text-decoration:none;color:#221F1C;white-space:nowrap}.eujump a:hover{background:#C4472B;color:#fff}
+.eumap{margin:0 0 44px}.eumap h2,.euabout h2{font-family:Georgia,serif}#eumap{height:440px;border-radius:18px;border:1px solid #E6DCCB;background:#e8e0d2}
+.euabout{margin:10px 0 40px;padding:28px;border-radius:22px;background:#fff;border:1px solid #E6DCCB}.euabtn{display:flex;flex-wrap:wrap;gap:10px}.euabtn a{padding:9px 14px;border-radius:12px;background:#221F1C;color:#fff;text-decoration:none;font-weight:700;font-size:14px}
+@media(max-width:900px){.eujump{position:static;padding:10px}.eujump div{width:100%}#eumap{height:320px}.eunav{display:none}.euabout{padding:20px}}
 @media(max-width:900px){.eublk{padding:20px}.eurow{grid-template-columns:repeat(2,1fr)}.eublk{grid-template-columns:1fr}}
 </style>'''
 EU_URL='https://www.angkorlens.com/europe.html'; SF_URLS.append(EU_URL)
+EULB=LB.replace('Unlock Original Temple Photos','Unlock the Original Photo').replace('Support AngkorLens and unlock access to original-resolution temple photographs. Your membership supports heritage documentation and research.','You receive the full-resolution JPG of this photo by email within 24 hours, for personal use or printing. Membership unlocks every photo on AngkorLens.').replace('Support Khmer heritage documentation','Support AngkorLens photography')
+PRICE='<p class="lockmsg">🔒 Tap any photo to see it larger. <strong>Original photo $4.99</strong> – the full-resolution JPG, emailed within 24 hours. Or every photo: $15/month · $150/year.<br>ចុចលើរូប ដើម្បីមើលធំ។ <strong>រូបដើម $4.99</strong> – ឯកសារ JPG ទំហំពេញ ផ្ញើតាមអ៊ីមែលក្នុង ២៤ ម៉ោង។ ឬរូបទាំងអស់៖ $15/ខែ · $150/ឆ្នាំ។</p>'
 ALL=[]
 for c in EU['countries']:
     for ci in c['cities']:
@@ -47,10 +56,10 @@ for j,(c,ci,p) in enumerate(ALL):
 <section class="story"><div class="facts">{facts}</div>{en}<p style="font-size:14px;color:#6b6258"><em>Sources: {html.escape(p['src'])}</em></p>
 <hr><div class="kmtxt">{km}</div></section>
 {PROMO}
-{'<p class="lockmsg" style="font-weight:700">🕯️ This memorial photo is shared free, in remembrance. It is not for sale. · រូបរំលឹកនេះចែកជូនដោយឥតគិតថ្លៃ ដើម្បីការចងចាំ។ មិនមែនសម្រាប់លក់ទេ។</p>' if p.get('free') else ''}{'<h2 style="font-family:Georgia,serif">More photos · រូបថតបន្ថែម</h2><p class="lockmsg">🔒 Tap any photo to see it full size or buy the original. · ចុចលើរូប ដើម្បីមើលទំហំធំ ឬទិញរូបដើម។</p><div class="grid">'+thumbs+'</div>' if thumbs else ''}
+{'' if p.get('free') or thumbs else PRICE}{'<p class="lockmsg" style="font-weight:700">🕯️ This memorial photo is shared free, in remembrance. It is not for sale. · រូបរំលឹកនេះចែកជូនដោយឥតគិតថ្លៃ ដើម្បីការចងចាំ។ មិនមែនសម្រាប់លក់ទេ។</p>' if p.get('free') else ''}{'<h2 style="font-family:Georgia,serif">More photos · រូបថតបន្ថែម</h2>'+PRICE+'<div class="grid">'+thumbs+'</div>' if thumbs else ''}
 <a class="cta" href="/europe.html">← All of Europe</a>
 <h2 style="font-family:Georgia,serif;margin-top:34px">More in {html.escape(ci['name'])}</h2><nav class="more">{more}</nav>
-</main><footer>© AngkorLens · Samnang Loy</footer>'''+('' if p.get('free') else LB)+'</body></html>'
+</main><footer>© AngkorLens · Samnang Loy</footer>'''+('' if p.get('free') else EULB)+'</body></html>'
 # hub
 ALLC=[('netherlands','The Netherlands','ហូឡង់'),('belgium','Belgium','បែលហ្សិក'),('germany','Germany','អាល្លឺម៉ង់'),('france','France','បារាំង'),('switzerland','Switzerland','ស្វីស')]
 have={c['key']:c for c in EU['countries']}
@@ -68,6 +77,10 @@ for c in EU['countries']:
         cards=''.join(f'<a href="/{eufile(ci,p)}"><img loading="lazy" src="{img(f"eu-{ci["key"]}-{p["key"]}-1.jpg",600)[0]}" alt="{html.escape(p["name"])}, {html.escape(ci["name"])}"><b>{html.escape(p["name"])}</b><span>{html.escape(p["short"])}</span><i>{html.escape(p["km"])}</i></a>' for p in ci['places'])
         blocks+=f'''<section class="eublk c{_cc}" id="eu-{ci['key']}"><div><div class="k">{html.escape(c['name'].upper())}</div><h2>Must-See <em>{html.escape(ci['name'])}</em></h2>
 <p>{html.escape(ci['intro'])}</p><p class="kmtxt">{html.escape(ci['introkm'])}</p></div><div class="eusc"><button class="eunav l" aria-label="Scroll left">‹</button><div class="euc">{cards}</div><button class="eunav r" aria-label="Scroll right">›</button></div></section>'''
+JUMP='<nav class="eujump" aria-label="Jump to a city"><b>Jump to a city · ទៅកាន់ទីក្រុង</b>'+''.join('<div><span>'+html.escape(c['name'])+'</span>'+''.join(f'<a href="#eu-{ci["key"]}">{html.escape(ci["name"])}</a>' for ci in c['cities'])+'</div>' for c in EU['countries'])+'</nav>'
+_pts=json.dumps([[ci['ll'][0],ci['ll'][1],ci['name'],'#eu-'+ci['key'],len(ci['places'])] for c in EU['countries'] for ci in c['cities'] if ci.get('ll')],ensure_ascii=False)
+MAP='<section class="eumap"><h2>Where the photos were taken · ទីតាំងថតរូប</h2><div id="eumap"></div><p class="kmtxt">Tap a pin to jump to that city. · ចុចលើចំណុច ដើម្បីទៅកាន់ទីក្រុងនោះ។</p></section><link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.css"><script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.js"></script><script>(function(){var P='+_pts+';if(!window.L)return;var m=L.map("eumap",{scrollWheelZoom:false});L.tileLayer("https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png",{maxZoom:18,attribution:"&copy; OpenStreetMap"}).addTo(m);var b=[];P.forEach(function(p){b.push([p[0],p[1]]);L.circleMarker([p[0],p[1]],{radius:8,color:"#b8321c",fillColor:"#C4472B",fillOpacity:.9,weight:2}).addTo(m).bindPopup("<b>"+p[2]+"</b><br>"+p[4]+" places<br><a href=\\""+p[3]+"\\">See photos →</a>")});m.fitBounds(b,{padding:[25,25]})})()</script>'
+ABOUT='<section class="euabout" id="about"><h2>About the photographer · អំពីអ្នកថតរូប</h2><p><strong>Samnang Loy</strong> is the photographer behind AngkorLens, a personal project that began by documenting Khmer temples, architecture and lesser-known historical sites across Cambodia. These pages carry the same eye to Europe: rivers, castles, cathedrals and old towns, each with its history checked and written in English and Khmer.</p><p class="kmtxt"><strong>សំណាង ឡយ</strong> គឺជាអ្នកថតរូបនៅពីក្រោយ AngkorLens ដែលជាគម្រោងផ្ទាល់ខ្លួន ចាប់ផ្តើមពីការកត់ត្រាប្រាសាទខ្មែរ ស្ថាបត្យកម្ម និងទីតាំងប្រវត្តិសាស្ត្រដែលគេមិនសូវស្គាល់នៅទូទាំងកម្ពុជា។ ទំព័រទាំងនេះនាំភ្នែកដដែលនោះទៅកាន់អឺរ៉ុប៖ ទន្លេ ប្រាសាទ វិហារ និងទីក្រុងចាស់ៗ ដែលនីមួយៗមានប្រវត្តិត្រូវបានពិនិត្យ និងសរសេរជាភាសាអង់គ្លេស និងខ្មែរ។</p><p class="euabtn"><a href="/#book-eu1">📚 Books: Rivers, Castles &amp; Old Cities</a><a href="https://wa.me/85593496561" target="_blank" rel="noopener">💬 WhatsApp +855 93 496 561</a><a href="https://t.me/samnang676" target="_blank" rel="noopener">✈️ Telegram @samnang676</a><a href="https://www.instagram.com/samnang_2022" target="_blank" rel="noopener">📷 Instagram</a></p></section>'
 _hs=EU.get('hero_slides') or [[EU['hero'],'Europe']]
 hd='Photographs of Europe by Samnang Loy: Amsterdam, Rotterdam, Hoorn, Antwerp, Ghent, Cologne, Worms, Koblenz, Frankfurt, Mainz, Oppenheim, Ludwigshafen, Breisach, Rüdesheim, the German castles, Strasbourg, Basel and Lucerne, with history in English and Khmer.'
 ld={"@context":"https://schema.org","@type":"CollectionPage","name":"Europe Through My Lens","description":hd,"url":EU_URL,
@@ -76,5 +89,7 @@ out['europe.html']=head('Europe Through My Lens – Photos | AngkorLens',hd,EU_U
 <p class="crumb"><a href="/">Home</a> › Europe</p>
 {hero_html(_hs,'Europe','Rivers, cathedrals and old cities from the Netherlands to Switzerland, photographed by Samnang Loy.<br>ទន្លេ វិហារ និងទីក្រុងចាស់ៗ ពីប្រទេសហូឡង់ ដល់ប្រទេសស្វីស។')}
 <div class="eurow">{row}</div>
+{JUMP}{MAP}
 {blocks}
+{ABOUT}
 <a class="cta" href="/">← Back to AngkorLens</a></main><footer>© AngkorLens · Samnang Loy</footer><script>document.querySelectorAll(".eusc").forEach(function(w){{var c=w.querySelector(".euc");function st(){{var l=w.querySelector(".l"),r=w.querySelector(".r");l.style.display=c.scrollLeft>5?"":"none";r.style.display=c.scrollLeft+c.clientWidth<c.scrollWidth-5?"":"none"}}w.querySelector(".l").onclick=function(){{c.scrollBy({{left:-c.clientWidth*0.8}})}};w.querySelector(".r").onclick=function(){{c.scrollBy({{left:c.clientWidth*0.8}})}};c.addEventListener("scroll",st);addEventListener("resize",st);st()}})</script>{HERO_JS}</body></html>'''
