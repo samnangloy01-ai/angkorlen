@@ -3728,6 +3728,110 @@
             49.856,
             8.359
           ]
+        },
+        {
+          "key": "wiesbaden",
+          "name": "Wiesbaden",
+          "km": "ទីក្រុង Wiesbaden",
+          "region": "Hesse, Germany",
+          "col": 7,
+          "intro": "Wiesbaden, the capital of Hesse, lies on the Rhine across from Mainz. In its Biebrich district, the large palace park hides the Mosburg, a romantic castle built to look medieval.",
+          "introkm": "Wiesbaden ជារដ្ឋធានីនៃរដ្ឋ Hesse ស្ថិតនៅលើទន្លេ Rhine ទល់មុខទីក្រុង Mainz។ នៅសង្កាត់ Biebrich ក្នុងសួនវាំងដ៏ធំ មានប្រាសាទ Mosburg ដែលជាប្រាសាទរ៉ូមែនទិកសាងសង់ឲ្យមើលទៅដូចប្រាសាទមជ្ឈិមសម័យ។",
+          "ll": [
+            50.044,
+            8.234
+          ],
+          "places": [
+            {
+              "key": "mosburg",
+              "slug": "mosburg",
+              "n": 13,
+              "name": "Mosburg",
+              "km": "ប្រាសាទ Mosburg",
+              "sub": "Romantic castle · 1806–1816 · Biebrich Palace Park",
+              "short": "A medieval-looking castle with battlements, pointed windows and towers, built for the Nassau princes in Biebrich Palace Park.",
+              "shortkm": "ប្រាសាទដែលមើលទៅដូចមជ្ឈិមសម័យ មានកំពែងរាងធ្មេញ បង្អួចចុងស្រួច និងប៉ម សាងសង់សម្រាប់ព្រះអង្គម្ចាស់ Nassau ក្នុងសួនវាំង Biebrich។",
+              "facts": [
+                [
+                  "Built",
+                  "1806–1816, by Carl Florian Goetz"
+                ],
+                [
+                  "Earlier castle",
+                  "Moated castle, probably 14th or 15th century"
+                ],
+                [
+                  "Where",
+                  "Biebrich Palace Park, Wiesbaden"
+                ]
+              ],
+              "d": [
+                "An older moated castle stood here first. It was probably built by the Nassau family in the 14th or 15th century, sold in 1654, in ruins by 1776, and owned by Nassau again from 1804. Between 1806 and 1816, the architect Carl Florian Goetz built a new romantic castle on its foundations, made to look medieval. Prince Friedrich August of Nassau loved to stay here. The Mosburg pond around it was dug in 1818–1823.",
+                "Later, around 1849–1856, the sculptor Emil Alexander Hopfgarten used the Mosburg as his studio. In 1862 the composer Richard Wagner saw it on walks with Duke Adolph and wished to live and work here, but this never happened. From 1909 it held the Biebrich local history museum, which was plundered in the Second World War. Damp soon destroyed the wooden structure of its flat roofs, and the castle became a ruin. It belongs to the State of Hesse.",
+                "In my photographs, on a late-summer day of sun and dark storm clouds: the long front with four tall pointed windows above the low outer wall, battlements with small brick arches, the square tower with three pointed openings and the round tower behind it, the round corner towers, and the grand central arch with its iron balcony. When I visited, the windows were covered, and parts of the castle stood behind scaffolding and building fences."
+              ],
+              "dk": [
+                "មុនដំបូង ទីនេះមានប្រាសាទចាស់មួយព័ទ្ធជុំវិញដោយទឹក។ វាប្រហែលជាត្រូវបានសាងសង់ដោយគ្រួសារ Nassau នៅសតវត្សទី 14 ឬ 15 ត្រូវបានលក់នៅឆ្នាំ 1654 បាក់បែកនៅឆ្នាំ 1776 ហើយត្រឡប់ជាកម្មសិទ្ធិរបស់ Nassau វិញតាំងពីឆ្នាំ 1804។ ចន្លោះឆ្នាំ 1806 ដល់ 1816 ស្ថាបត្យករ Carl Florian Goetz បានសាងសង់ប្រាសាទរ៉ូមែនទិកថ្មីមួយលើគ្រឹះចាស់ ធ្វើឲ្យមើលទៅដូចមជ្ឈិមសម័យ។ ព្រះអង្គម្ចាស់ Friedrich August នៃ Nassau ចូលចិត្តគង់នៅទីនេះណាស់។ ស្រះ Mosburg ជុំវិញវា ត្រូវបានជីកនៅឆ្នាំ 1818–1823។",
+                "ក្រោយមក ប្រហែលឆ្នាំ 1849–1856 ជាងចម្លាក់ Emil Alexander Hopfgarten បានប្រើ Mosburg ជាកន្លែងធ្វើការ។ នៅឆ្នាំ 1862 អ្នកនិពន្ធតន្ត្រី Richard Wagner បានឃើញវាពេលដើរលេងជាមួយអ្នកឧកញ៉ា Adolph ហើយចង់រស់នៅ និងធ្វើការនៅទីនេះ ប៉ុន្តែមិនបានសម្រេចទេ។ តាំងពីឆ្នាំ 1909 វាជាសារមន្ទីរប្រវត្តិសាស្ត្រក្នុងស្រុក Biebrich ដែលត្រូវបានគេប្លន់ក្នុងសង្គ្រាមលោកលើកទីពីរ។ សំណើមបានបំផ្លាញគ្រោងឈើនៃដំបូលរាបស្មើរបស់វាយ៉ាងឆាប់ ហើយប្រាសាទក្លាយជាសំណល់។ វាជាកម្មសិទ្ធិរបស់រដ្ឋ Hesse។",
+                "ក្នុងរូបថតរបស់ខ្ញុំ នៅថ្ងៃចុងរដូវក្តៅដែលមានពន្លឺថ្ងៃ និងពពកព្យុះខ្មៅ៖ មុខប្រាសាទវែងដែលមានបង្អួចចុងស្រួចខ្ពស់បួន ពីលើកំពែងខាងក្រៅទាប កំពែងរាងធ្មេញជាមួយធ្នូឥដ្ឋតូចៗ ប៉មការ៉េដែលមានរន្ធចុងស្រួចបី និងប៉មមូលនៅខាងក្រោយ ប៉មមូលនៅជ្រុង និងធ្នូធំនៅកណ្តាលជាមួយយ៉ដែក។ ពេលខ្ញុំទៅលេង បង្អួចត្រូវបានគ្រប ហើយផ្នែកខ្លះនៃប្រាសាទនៅខាងក្រោយរន្ទា និងរបងការដ្ឋាន។"
+              ],
+              "src": "City of Wiesbaden, Stadtlexikon (Mosburg; Schlosspark Biebrich); Wikipedia (Schlosspark Biebrich)"
+            }
+          ]
+        },
+        {
+          "key": "budenheim",
+          "name": "Budenheim",
+          "km": "ទីក្រុង Budenheim",
+          "region": "Rhineland-Palatinate, Germany",
+          "col": 8,
+          "intro": "Budenheim lies on the Rhine just west of Mainz. In the Lenneberg Forest between Mainz and Budenheim stands Schloss Waldthausen, a castle-like villa from the time of the German Empire.",
+          "introkm": "Budenheim ស្ថិតនៅលើទន្លេ Rhine ខាងលិចទីក្រុង Mainz។ នៅក្នុងព្រៃ Lenneberg រវាង Mainz និង Budenheim មានវិមាន Waldthausen ដែលជាវីឡាធំរាងដូចប្រាសាទ ពីសម័យចក្រភពអាល្លឺម៉ង់។",
+          "ll": [
+            49.997,
+            8.196
+          ],
+          "places": [
+            {
+              "key": "waldthausen",
+              "slug": "schloss-waldthausen",
+              "n": 21,
+              "name": "Schloss Waldthausen",
+              "km": "វិមាន Waldthausen",
+              "sub": "Castle-like villa · 1908–1910 · Lenneberg Forest",
+              "short": "A sandstone villa built like a Staufer castle, with a tall square tower, slate turrets and a garden terrace in the forest.",
+              "shortkm": "វីឡាថ្មភក់ដែលសាងសង់ដូចប្រាសាទសម័យ Staufer មានប៉មការ៉េខ្ពស់ ប៉មតូចដំបូលថ្មរអិល និងរាបស្មើសួនច្បារក្នុងព្រៃ។",
+              "facts": [
+                [
+                  "Built",
+                  "1908–1910"
+                ],
+                [
+                  "Architect",
+                  "Hans Bühling"
+                ],
+                [
+                  "Built for",
+                  "Baron Martin Wilhelm von Waldthausen"
+                ],
+                [
+                  "Today",
+                  "Chateauform seminar venue (guests only)"
+                ]
+              ],
+              "d": [
+                "Schloss Waldthausen is not a medieval castle but a grand villa. The architect Hans Bühling built it and some outbuildings between 1908 and 1910 for Baron Martin Wilhelm von Waldthausen, from a family of industrialists. Its style copies the palaces of the Staufer emperors, with a square tower like a castle keep, as was popular in the German Empire. It stands in the Lenneberg Forest between Mainz and Budenheim, with a park and terraced gardens.",
+                "In the early 1980s the savings banks association of Rhineland-Palatinate bought the property and used it as a training centre (the Sparkassenakademie). Today it is a conference venue run by Chateauform. Only Chateauform guests may enter the castle and its car park, but a public marked path, the 'Kleiner Mainzer Höhenweg', passes through the forest.",
+                "In my photographs: the long garden front above the lawn, with the tall tower crowned by small corner turrets, the grand double stairway guarded by two bronze stags, the stepped gable and round bay with arched windows, the carved stone dial on the tower, the dark basalt base and stone balustrades, the inner courtyard with slate roofs, dormers and a round corner tower above a modern glass entrance, and a long forest path through the Lenneberg woods."
+              ],
+              "dk": [
+                "វិមាន Waldthausen មិនមែនជាប្រាសាទមជ្ឈិមសម័យទេ ប៉ុន្តែជាវីឡាដ៏ធំ។ ស្ថាបត្យករ Hans Bühling បានសាងសង់វា និងអគារបន្ទាប់បន្សំខ្លះ ចន្លោះឆ្នាំ 1908 ដល់ 1910 សម្រាប់បារ៉ុង Martin Wilhelm von Waldthausen ដែលមកពីគ្រួសារអ្នកឧស្សាហកម្ម។ រចនាបថរបស់វាយកតាមវាំងរបស់អធិរាជ Staufer មានប៉មការ៉េដូចប៉មប្រាសាទ ដែលពេញនិយមក្នុងសម័យចក្រភពអាល្លឺម៉ង់។ វាឈរនៅក្នុងព្រៃ Lenneberg រវាង Mainz និង Budenheim មានឧទ្យាន និងសួនច្បាររាបស្មើជាថ្នាក់ៗ។",
+                "នៅដើមទសវត្សរ៍ 1980 សមាគមធនាគារសន្សំនៃរដ្ឋ Rhineland-Palatinate បានទិញទីនេះ ហើយប្រើជាមជ្ឈមណ្ឌលបណ្តុះបណ្តាល (Sparkassenakademie)។ សព្វថ្ងៃ វាជាកន្លែងសន្និសីទដែលគ្រប់គ្រងដោយ Chateauform។ មានតែភ្ញៀវរបស់ Chateauform ទេដែលអាចចូលវិមាន និងចំណតឡាន ប៉ុន្តែមានផ្លូវដើរសាធារណៈមួយ គឺ 'Kleiner Mainzer Höhenweg' កាត់តាមព្រៃ។",
+                "ក្នុងរូបថតរបស់ខ្ញុំ៖ មុខខាងសួនច្បារដ៏វែងពីលើវាលស្មៅ ជាមួយប៉មខ្ពស់ដែលមានប៉មតូចៗនៅជ្រុងខាងលើ ជណ្តើរធំពីរខាងដែលមានរូបសំរិទ្ធប្រើសពីរយាម ជញ្ជាំងត្រីកោណ និងបន្ទប់រាងមូលដែលមានបង្អួចធ្នូ ផ្ទាំងថ្មឆ្លាក់រាងមូលលើប៉ម គ្រឹះថ្មបាសាល់ពណ៌ខ្មៅ និងរបាំងថ្ម ទីធ្លាខាងក្នុងជាមួយដំបូលថ្មរអិល បង្អួចដំបូល និងប៉មមូលនៅជ្រុង ពីលើច្រកចូលកញ្ចក់ទំនើប និងផ្លូវដើរវែងមួយក្នុងព្រៃ Lenneberg។"
+              ],
+              "src": "Rheinhessen Touristik (Schloss Waldthausen); Chateauform (Schloss Waldthausen); realportico.com"
+            }
+          ]
         }
       ]
     },
