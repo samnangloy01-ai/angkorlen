@@ -484,5 +484,410 @@
    "វាជាកន្លែងពេញនិយមសម្រាប់ថតរូបមង្គលការ។ ពេលខ្ញុំទៅ មានគូស្វាមីភរិយាមួយគូ ពាក់សម្លៀកបំពាក់ពណ៌ស កំពុងថតរូបនៅក្រោមធ្នូធំ។"
   ],
   "lk": "សសរក្រហមខ្ពស់ៗ · រូបចម្លាក់ជុំវិញផ្នែកខាងលើនៃអគារមូល · ក្បាច់រាងសំបុកឃ្មុំខាងក្នុងដំបូល · ស្រមោលក្នុងបឹង។"
+ },
+ {
+  "key": "fruitvalevillage",
+  "slug": "fruitvale-village",
+  "city": "Oakland",
+  "name": "Fruitvale Village",
+  "km": "ភូមិ Fruitvale Village",
+  "sub": "Fruitvale, Oakland · 2004",
+  "n": 4,
+  "facts": [
+   [
+    "Opened",
+    "2004"
+   ],
+   [
+    "Built by",
+    "The Unity Council"
+   ],
+   [
+    "Next to",
+    "Fruitvale BART station"
+   ]
+  ],
+  "d": [
+   "Fruitvale Village is a plaza of shops, homes and community services right beside the Fruitvale BART station in Oakland. It was built on land that used to be BART parking lots.",
+   "In 1991 BART planned a large parking garage here. The Unity Council, a local community group founded in 1964, said there was a better idea, and after more than ten years of planning the village opened in 2004. Its walkway links the station with International Boulevard, the main shopping street of the neighbourhood."
+  ],
+  "look": "The Fruitvale Village sign with its bright sun sculptures · the yellow tower with round windows · tall palm trees · the BART track behind the plaza.",
+  "dk": [
+   "Fruitvale Village ជាទីលានមានហាង ផ្ទះសម្បែង និងសេវាសហគមន៍ នៅជាប់ស្ថានីយរថភ្លើង Fruitvale BART ក្នុងទីក្រុង Oakland។ វាត្រូវបានសាងសង់លើដីដែលធ្លាប់ជាចំណតឡានរបស់ BART។",
+   "នៅឆ្នាំ 1991 BART មានគម្រោងសាងសង់អគារចំណតឡានធំមួយនៅទីនេះ។ ក្រុម Unity Council ដែលជាអង្គការសហគមន៍ក្នុងតំបន់ បង្កើតឡើងក្នុងឆ្នាំ 1964 បាននិយាយថាមានគំនិតល្អជាងនេះ។ បន្ទាប់ពីរៀបចំផែនការជាងដប់ឆ្នាំ ភូមិនេះបានបើកនៅឆ្នាំ 2004។ ផ្លូវដើររបស់វាភ្ជាប់ស្ថានីយទៅនឹងផ្លូវ International Boulevard ដែលជាផ្លូវទិញទំនិញសំខាន់របស់សង្កាត់។"
+  ],
+  "lk": "ស្លាក Fruitvale Village និងរូបចម្លាក់ព្រះអាទិត្យភ្លឺៗ · ប៉មពណ៌លឿងមានបង្អួចមូល · ដើមដូងខ្ពស់ៗ · ផ្លូវរថភ្លើង BART នៅខាងក្រោយទីលាន។"
+ },
+ {
+  "key": "fruitvalexmas",
+  "slug": "christmas-at-fruitvale-village",
+  "city": "Oakland",
+  "name": "Christmas at Fruitvale Village",
+  "km": "បុណ្យណូអែលនៅ Fruitvale Village",
+  "sub": "Fruitvale, Oakland · December",
+  "n": 13,
+  "facts": [
+   [
+    "Season",
+    "December"
+   ],
+   [
+    "Where",
+    "The plaza of Fruitvale Village"
+   ]
+  ],
+  "d": [
+   "In December the plaza of Fruitvale Village is decorated for Christmas. A tall tree covered in big red, green and gold balls stands beside a ring-shaped fountain, under tall palm trees and a clear blue sky.",
+   "Around the plaza there are glittering gift boxes, golden reindeer with red bows, smiling gingerbread figures and giant candy canes."
+  ],
+  "look": "Water arching through the silver ring of the fountain · the palm trees above the Christmas tree · the plaza reflected in the shiny balls.",
+  "dk": [
+   "នៅខែធ្នូ ទីលាន Fruitvale Village ត្រូវបានតុបតែងសម្រាប់បុណ្យណូអែល។ ដើមណូអែលខ្ពស់មួយ ពាក់គ្រាប់បាល់ធំៗពណ៌ក្រហម បៃតង និងមាស ឈរក្បែរក្បាលទឹករាងកង់ នៅក្រោមដើមដូងខ្ពស់ៗ និងមេឃពណ៌ខៀវស្រឡះ។",
+   "ជុំវិញទីលាន មានប្រអប់កាដូភ្លឺផ្លេកៗ សត្វរមាំងពណ៌មាសពាក់បូពណ៌ក្រហម តុក្កតានំ gingerbread ញញឹម និងដំបងស្ករធំៗ។"
+  ],
+  "lk": "ទឹកហូរជាធ្នូកាត់កង់ប្រាក់នៃក្បាលទឹក · ដើមដូងពីលើដើមណូអែល · ទីលានឆ្លុះក្នុងគ្រាប់បាល់ភ្លឺរលោង។"
+ },
+ {
+  "key": "americanbank",
+  "slug": "american-bank-building-fruitvale",
+  "city": "Oakland",
+  "name": "American Bank Building",
+  "km": "អគារធនាគារ American Bank",
+  "sub": "3400 International Blvd · 1922–1923",
+  "n": 2,
+  "facts": [
+   [
+    "Built",
+    "1922–1923"
+   ],
+   [
+    "Address",
+    "3400 International Boulevard"
+   ],
+   [
+    "Corner",
+    "34th Avenue"
+   ]
+  ],
+  "d": [
+   "This old bank building stands on the corner of International Boulevard (once called East 14th Street) and 34th Avenue in Fruitvale. It was built in 1922–1923 for the American Bank, which had earlier been called the First Savings Bank of Oakland.",
+   "It has tall arched windows, columns and carved panels. In my photographs, food carts with rainbow umbrellas stand in front of it, and the towers of St. Elizabeth Church rise behind."
+  ],
+  "look": "The big arched windows · the carved panels and small round medallions · the rainbow umbrellas of the food cart.",
+  "dk": [
+   "អគារធនាគារចាស់នេះ ឈរនៅជ្រុងផ្លូវ International Boulevard (ធ្លាប់ហៅថា East 14th Street) និងផ្លូវ 34th Avenue ក្នុងសង្កាត់ Fruitvale។ វាត្រូវបានសាងសង់ក្នុងឆ្នាំ 1922–1923 សម្រាប់ធនាគារ American Bank ដែលពីមុនហៅថា First Savings Bank of Oakland។",
+   "វាមានបង្អួចខ្ពស់រាងធ្នូ សសរ និងផ្ទាំងចម្លាក់។ ក្នុងរូបថតរបស់ខ្ញុំ មានរទេះលក់អាហារ និងឆ័ត្រពណ៌ឥន្ទធនូនៅខាងមុខ ហើយប៉មវិហារ St. Elizabeth លេចឡើងនៅខាងក្រោយ។"
+  ],
+  "lk": "បង្អួចធំរាងធ្នូ · ផ្ទាំងចម្លាក់ និងរូបមូលតូចៗ · ឆ័ត្រពណ៌ឥន្ទធនូនៃរទេះលក់អាហារ។"
+ },
+ {
+  "key": "stelizabeth",
+  "slug": "st-elizabeth-church-fruitvale",
+  "city": "Oakland",
+  "name": "St. Elizabeth Church",
+  "km": "វិហារ St. Elizabeth",
+  "sub": "34th Avenue · 1922",
+  "n": 1,
+  "facts": [
+   [
+    "Parish founded",
+    "1892"
+   ],
+   [
+    "Church dedicated",
+    "1922"
+   ],
+   [
+    "Address",
+    "1500 34th Avenue"
+   ]
+  ],
+  "d": [
+   "St. Elizabeth is a large Catholic church on 34th Avenue, just above International Boulevard. The parish was founded in 1892 for German-speaking Catholics and is served by Franciscan friars. The church you see today was built in 1921 and dedicated in 1922.",
+   "Today most of the parishioners are Latino, and Mass is said in Spanish and English. Its white bell towers with turquoise domes can be seen from the streets around Fruitvale."
+  ],
+  "look": "The white bell tower with its turquoise dome · the red-roofed church behind the autumn tree · the Oakland hills at the end of the street.",
+  "dk": [
+   "St. Elizabeth ជាវិហារកាតូលិកធំមួយ នៅលើផ្លូវ 34th Avenue ខាងលើផ្លូវ International Boulevard បន្តិច។ ព្រះសហគមន៍នេះត្រូវបានបង្កើតឡើងក្នុងឆ្នាំ 1892 សម្រាប់អ្នកកាតូលិកនិយាយភាសាអាល្លឺម៉ង់ ហើយមានបូជាចារ្យនិកាយ Franciscan ថែរក្សា។ វិហារដែលឃើញសព្វថ្ងៃ សាងសង់ក្នុងឆ្នាំ 1921 ហើយសម្ពោធក្នុងឆ្នាំ 1922។",
+   "សព្វថ្ងៃ អ្នកមកវិហារភាគច្រើនជាជនជាតិឡាទីន ហើយពិធីមិស្សាធ្វើជាភាសាអេស្ប៉ាញ និងអង់គ្លេស។ ប៉មជួងពណ៌សដែលមានដំបូលមូលពណ៌ទឹកសមុទ្រ អាចមើលឃើញពីផ្លូវជុំវិញ Fruitvale។"
+  ],
+  "lk": "ប៉មជួងពណ៌ស និងដំបូលមូលពណ៌ទឹកសមុទ្រ · វិហារដំបូលក្រហមនៅក្រោយដើមឈើរដូវស្លឹកឈើជ្រុះ · ភ្នំ Oakland នៅចុងផ្លូវ។"
+ },
+ {
+  "key": "fruitvalestreets",
+  "slug": "streets-of-fruitvale",
+  "city": "Oakland",
+  "name": "Streets of Fruitvale",
+  "km": "ផ្លូវក្នុងសង្កាត់ Fruitvale",
+  "sub": "International Boulevard",
+  "n": 2,
+  "facts": [
+   [
+    "Main street",
+    "International Boulevard"
+   ],
+   [
+    "Shopping district",
+    "Fruitvale Ave to 38th Ave"
+   ]
+  ],
+  "d": [
+   "The Fruitvale shopping district runs along International Boulevard, from Fruitvale Avenue to 38th Avenue, and is one of the main shopping areas of Oakland. The neighbourhood is the heart of Oakland's Latino community.",
+   "The name comes from Fruit Vale, the fruit-tree nursery that Henderson Luelling started here in 1854. Orchards of apricots and cherries once covered the area, and it became part of Oakland by 1909."
+  ],
+  "look": "The 34th Avenue street sign over the crossing · the bus-only lane in the middle of the road · shop fronts with flags and bare winter trees.",
+  "dk": [
+   "តំបន់ទិញទំនិញ Fruitvale លាតសន្ធឹងតាមផ្លូវ International Boulevard ចាប់ពីផ្លូវ Fruitvale Avenue ដល់ផ្លូវ 38th Avenue ហើយជាតំបន់ទិញទំនិញសំខាន់មួយរបស់ Oakland។ សង្កាត់នេះជាបេះដូងនៃសហគមន៍ជនជាតិឡាទីននៅ Oakland។",
+   "ឈ្មោះនេះមកពី Fruit Vale ដែលជាសួនបណ្ដុះដើមឈើហូបផ្លែ ដែល Henderson Luelling បានចាប់ផ្ដើមនៅទីនេះក្នុងឆ្នាំ 1854។ ចម្ការផ្លែ apricot និង cherry ធ្លាប់គ្របដណ្ដប់តំបន់នេះ ហើយវាបានក្លាយជាផ្នែកមួយនៃ Oakland នៅឆ្នាំ 1909។"
+  ],
+  "lk": "ស្លាកផ្លូវ 34th Avenue លើផ្លូវប្រសព្វ · ផ្លូវសម្រាប់តែឡានក្រុងនៅកណ្ដាលផ្លូវ · មុខហាងមានទង់ និងដើមឈើគ្មានស្លឹករដូវរងា។"
+ },
+ {
+  "key": "doelibrary",
+  "slug": "doe-library-uc-berkeley",
+  "city": "Berkeley",
+  "name": "Doe Memorial Library",
+  "km": "បណ្ណាល័យ Doe Memorial Library",
+  "sub": "UC Berkeley · 1911",
+  "n": 7,
+  "facts": [
+   [
+    "Opened",
+    "1911"
+   ],
+   [
+    "Architect",
+    "John Galen Howard"
+   ],
+   [
+    "Named for",
+    "Charles Franklin Doe"
+   ]
+  ],
+  "d": [
+   "Doe Memorial Library is the main library of the University of California, Berkeley. It is named after Charles Franklin Doe, a San Francisco businessman whose estate paid for the building, and it opened in 1911.",
+   "The granite building, with its tall columns and huge windows, was designed by the campus architect John Galen Howard, who trained in Paris. It faces the lawn of Memorial Glade and is joined to the Bancroft Library, home of the Mark Twain Papers. Near the entrance a bronze Mark Twain sits on a bench holding Adventures of Huckleberry Finn, a statue by Gary Lee Price."
+  ],
+  "look": "\"The University Library\" carved above the columns · the green lawn of Memorial Glade · Mark Twain with his arm along the bench.",
+  "dk": [
+   "Doe Memorial Library ជាបណ្ណាល័យធំរបស់សាកលវិទ្យាល័យ University of California, Berkeley។ វាដាក់ឈ្មោះតាមលោក Charles Franklin Doe ជាអ្នកជំនួញនៅ San Francisco ដែលទ្រព្យសម្បត្តិរបស់គាត់បានចំណាយលើការសាងសង់ ហើយវាបានបើកនៅឆ្នាំ 1911។",
+   "អគារថ្មក្រានីតនេះ ដែលមានសសរខ្ពស់ៗ និងបង្អួចធំៗ ត្រូវបានរចនាដោយស្ថាបត្យករ John Galen Howard ដែលបានរៀននៅទីក្រុងប៉ារីស។ វាបែរមុខទៅវាលស្មៅ Memorial Glade ហើយភ្ជាប់នឹងបណ្ណាល័យ Bancroft ដែលរក្សាឯកសាររបស់អ្នកនិពន្ធ Mark Twain។ នៅក្បែរច្រកចូល មានរូបសំណាកសំរិទ្ធ Mark Twain អង្គុយលើកៅអីវែង កាន់សៀវភៅ Adventures of Huckleberry Finn ដែលជាស្នាដៃរបស់ជាងចម្លាក់ Gary Lee Price។"
+  ],
+  "lk": "អក្សរ \"The University Library\" ឆ្លាក់ពីលើសសរ · វាលស្មៅបៃតង Memorial Glade · Mark Twain ដាក់ដៃលើខ្នងកៅអី។"
+ },
+ {
+  "key": "sathertower",
+  "slug": "sather-tower-campanile",
+  "city": "Berkeley",
+  "name": "Sather Tower (the Campanile)",
+  "km": "ប៉មនាឡិកា Sather Tower",
+  "sub": "UC Berkeley · 1914 · 307 ft",
+  "n": 6,
+  "facts": [
+   [
+    "Built",
+    "1914"
+   ],
+   [
+    "Height",
+    "307 ft (94 m)"
+   ],
+   [
+    "Bells",
+    "61-bell carillon"
+   ]
+  ],
+  "d": [
+   "Sather Tower, usually called the Campanile, is the clock and bell tower at the heart of the UC Berkeley campus. It was built in 1914, designed by John Galen Howard and named for Jane K. Sather, who gave the money for it. Its nickname comes from its likeness to St. Mark's Campanile in Venice.",
+   "At 307 feet (94 m) it is one of the tallest clock and bell towers in the world, with an observation deck about 200 feet up. Its carillon of 61 bells is played three times a day, except during exams."
+  ],
+  "look": "The green clock hands on the white stone · the open arches of the bell chamber · pink magnolias in front · the tower rising above the trees and the green Berkeley hills.",
+  "dk": [
+   "Sather Tower ដែលគេហៅថា Campanile ជាប៉មនាឡិកា និងជួង នៅកណ្ដាលបរិវេណសាកលវិទ្យាល័យ UC Berkeley។ វាត្រូវបានសាងសង់ក្នុងឆ្នាំ 1914 រចនាដោយ John Galen Howard ហើយដាក់ឈ្មោះតាមលោកស្រី Jane K. Sather ដែលបានបរិច្ចាគប្រាក់។ ឈ្មោះហៅក្រៅរបស់វាមកពីវាស្រដៀងនឹងប៉ម St. Mark នៅទីក្រុង Venice។",
+   "ដោយកម្ពស់ 307 ហ្វីត (94 ម៉ែត្រ) វាជាប៉មនាឡិកា និងជួងខ្ពស់ជាងគេមួយក្នុងពិភពលោក ហើយមានវេទិកាមើលទេសភាពនៅកម្ពស់ប្រហែល 200 ហ្វីត។ ជួងទាំង 61 របស់វាត្រូវបានលេងបីដងក្នុងមួយថ្ងៃ លើកលែងតែពេលប្រឡង។"
+  ],
+  "lk": "ទ្រនិចនាឡិកាពណ៌បៃតងលើថ្មពណ៌ស · ធ្នូបើកចំហនៃបន្ទប់ជួង · ផ្កា magnolia ពណ៌ផ្កាឈូកនៅខាងមុខ · ប៉មលេចឡើងពីលើដើមឈើ និងភ្នំបៃតង Berkeley។"
+ },
+ {
+  "key": "downtownberkeley",
+  "slug": "downtown-berkeley",
+  "city": "Berkeley",
+  "name": "Downtown Berkeley",
+  "km": "កណ្ដាលទីក្រុង Berkeley",
+  "sub": "Shattuck Avenue · Oxford Street",
+  "n": 5,
+  "facts": [
+   [
+    "Main street",
+    "Shattuck Avenue"
+   ],
+   [
+    "Kala Bagai Way",
+    "Named 2020"
+   ]
+  ],
+  "d": [
+   "Downtown Berkeley lies just west of the UC Berkeley campus, along Shattuck Avenue and Oxford Street, with shops, cafés, tall new buildings and the Downtown Berkeley BART station.",
+   "In 2020 the city renamed a two-block stretch of Shattuck Avenue, between Center Street and University Avenue, as Kala Bagai Way. It honours Kala Bagai, an Indian immigrant who fought racism in early 20th-century Berkeley, and it was the first street in Berkeley named after an Asian immigrant."
+  ],
+  "look": "The Kala Bagai Way street sign · old-style double street lamps · autumn trees in front of the tall new tower.",
+  "dk": [
+   "កណ្ដាលទីក្រុង Berkeley ស្ថិតនៅខាងលិចបរិវេណ UC Berkeley តាមបណ្ដោយផ្លូវ Shattuck Avenue និង Oxford Street មានហាង ហាងកាហ្វេ អគារខ្ពស់ៗថ្មីៗ និងស្ថានីយរថភ្លើង Downtown Berkeley BART។",
+   "នៅឆ្នាំ 2020 ទីក្រុងបានប្ដូរឈ្មោះផ្លូវ Shattuck Avenue ប្រវែងពីរប្លុក ចន្លោះផ្លូវ Center Street និង University Avenue ទៅជា Kala Bagai Way។ វាផ្ដល់កិត្តិយសដល់លោកស្រី Kala Bagai ជាជនអន្តោប្រវេសន៍ឥណ្ឌាដែលបានតស៊ូប្រឆាំងការរើសអើងពូជសាសន៍នៅ Berkeley ដើមសតវត្សទី 20 ហើយវាជាផ្លូវដំបូងនៅ Berkeley ដែលដាក់ឈ្មោះតាមជនអន្តោប្រវេសន៍អាស៊ី។"
+  ],
+  "lk": "ស្លាកផ្លូវ Kala Bagai Way · ចង្កៀងផ្លូវបែបបុរាណពីរក្បាល · ដើមឈើរដូវស្លឹកឈើជ្រុះនៅមុខអគារខ្ពស់ថ្មី។"
+ },
+ {
+  "key": "californiahall",
+  "slug": "california-hall-uc-berkeley",
+  "city": "Berkeley",
+  "name": "California Hall & the Magnolias",
+  "km": "California Hall និងផ្កា Magnolia",
+  "sub": "UC Berkeley · 1905",
+  "n": 4,
+  "facts": [
+   [
+    "Built",
+    "1905"
+   ],
+   [
+    "Architect",
+    "John Galen Howard"
+   ]
+  ],
+  "d": [
+   "California Hall is one of the early classical buildings of the UC Berkeley campus, designed by John Galen Howard and finished in 1905. Its name is carved above the door, and its red tile roof is topped with a row of green copper ornaments.",
+   "In my photographs the tip of the Campanile rises behind the roof, and magnolia trees in front of the hall are covered in big pink flowers."
+  ],
+  "look": "\"California Hall\" carved over the doorway · the Campanile spire behind the roof · the pink magnolia flowers up close.",
+  "dk": [
+   "California Hall ជាអគារបុរាណមួយក្នុងចំណោមអគារដំបូងៗនៃបរិវេណ UC Berkeley រចនាដោយ John Galen Howard ហើយសាងសង់រួចនៅឆ្នាំ 1905។ ឈ្មោះរបស់វាត្រូវបានឆ្លាក់ពីលើទ្វារ ហើយដំបូលក្បឿងក្រហមរបស់វាមានគ្រឿងតុបតែងស្ពាន់ពណ៌បៃតងមួយជួរ។",
+   "ក្នុងរូបថតរបស់ខ្ញុំ ចុងកំពូលប៉ម Campanile លេចឡើងនៅខាងក្រោយដំបូល ហើយដើម magnolia នៅមុខអគារពោរពេញដោយផ្កាធំៗពណ៌ផ្កាឈូក។"
+  ],
+  "lk": "អក្សរ \"California Hall\" ឆ្លាក់ពីលើទ្វារ · កំពូលប៉ម Campanile នៅក្រោយដំបូល · ផ្កា magnolia ពណ៌ផ្កាឈូកមើលជិតៗ។"
+ },
+ {
+  "key": "footballplayers",
+  "slug": "the-football-players-statue",
+  "city": "Berkeley",
+  "name": "The Football Players",
+  "km": "រូបសំណាក The Football Players",
+  "sub": "Douglas Tilden · UC Berkeley · 1900",
+  "n": 2,
+  "facts": [
+   [
+    "Sculptor",
+    "Douglas Tilden"
+   ],
+   [
+    "On campus since",
+    "1900"
+   ],
+   [
+    "Material",
+    "Bronze"
+   ]
+  ],
+  "d": [
+   "This bronze statue of two young players, one bandaging the other's leg, is by the California sculptor Douglas Tilden. It is one of the first permanent works of art on the Berkeley campus.",
+   "San Francisco Mayor James Phelan offered it as a prize to whichever team, Cal or Stanford, won the Big Game two years in a row. Cal won in 1898 and 1899, and the statue was dedicated on campus in May 1900. It stands near Strawberry Creek, and its base reads \"The prize of superiority in football won by the University of California 1898 and 1899\"."
+  ],
+  "look": "The inscription on the stone base · the green bronze players · autumn leaves covering the ground.",
+  "dk": [
+   "រូបសំណាកសំរិទ្ធនេះ ជារូបកីឡាករវ័យក្មេងពីរនាក់ ម្នាក់កំពុងរុំរបួសជើងឱ្យម្នាក់ទៀត ជាស្នាដៃរបស់ជាងចម្លាក់ Douglas Tilden។ វាជាស្នាដៃសិល្បៈអចិន្ត្រៃយ៍ដំបូងៗមួយនៅបរិវេណ Berkeley។",
+   "អភិបាលក្រុង San Francisco លោក James Phelan បានផ្ដល់វាជារង្វាន់ដល់ក្រុមណាដែលឈ្នះការប្រកួត Big Game ពីរឆ្នាំជាប់គ្នា រវាង Cal និង Stanford។ Cal បានឈ្នះនៅឆ្នាំ 1898 និង 1899 ហើយរូបសំណាកត្រូវបានសម្ពោធនៅបរិវេណក្នុងខែឧសភា ឆ្នាំ 1900។ វាឈរក្បែរអូរ Strawberry Creek ហើយជើងទម្របស់វាមានអក្សរឆ្លាក់អំពីជ័យជម្នះឆ្នាំ 1898 និង 1899។"
+  ],
+  "lk": "អក្សរឆ្លាក់លើជើងទម្រថ្ម · កីឡាករសំរិទ្ធពណ៌បៃតង · ស្លឹកឈើរដូវស្លឹកឈើជ្រុះគ្របលើដី។"
+ },
+ {
+  "key": "eucalyptusgrove",
+  "slug": "eucalyptus-grove-uc-berkeley",
+  "city": "Berkeley",
+  "name": "Eucalyptus Grove & Giant Trees",
+  "km": "ព្រៃ Eucalyptus និងដើមឈើយក្ស",
+  "sub": "Strawberry Creek · planted 1882",
+  "n": 6,
+  "facts": [
+   [
+    "Planted",
+    "1882"
+   ],
+   [
+    "Trees",
+    "Tasmanian blue gum eucalyptus"
+   ],
+   [
+    "Height",
+    "Some nearly 200 ft"
+   ]
+  ],
+  "d": [
+   "Along Strawberry Creek on the west side of the campus stands a grove of Tasmanian blue gum eucalyptus, planted in 1882 as a windbreak for an old running track. Some of the trees are nearly 200 feet tall, and it is thought to be the tallest stand of hardwood trees in North America.",
+   "In my photographs I looked straight up: the peeling, patchy bark of the eucalyptus trunks, their crowns against the blue sky, and other tall conifers nearby along the creek."
+  ],
+  "look": "Trunks meeting in the sky like a star · the peeling bark in grey, cream and brown · the dead lower branches of a tall conifer.",
+  "dk": [
+   "តាមបណ្ដោយអូរ Strawberry Creek នៅខាងលិចបរិវេណ មានព្រៃដើម eucalyptus ប្រភេទ Tasmanian blue gum ដែលដាំនៅឆ្នាំ 1882 ដើម្បីការពារខ្យល់ឱ្យទីលានរត់ចាស់មួយ។ ដើមឈើខ្លះខ្ពស់ជិត 200 ហ្វីត ហើយគេជឿថាវាជាព្រៃឈើរឹងខ្ពស់ជាងគេនៅអាមេរិកខាងជើង។",
+   "ក្នុងរូបថតរបស់ខ្ញុំ ខ្ញុំបានមើលត្រង់ទៅលើ៖ សំបកដើម eucalyptus ដែលរបក និងមានពណ៌ឆ្នូតៗ មកុដស្លឹកទល់នឹងមេឃពណ៌ខៀវ និងដើមស្រល់ខ្ពស់ៗផ្សេងទៀតក្បែរអូរ។"
+  ],
+  "lk": "ដើមឈើជួបគ្នានៅលើមេឃដូចផ្កាយ · សំបករបកពណ៌ប្រផេះ ស និងត្នោត · មែកខាងក្រោមងាប់នៃដើមស្រល់ខ្ពស់។"
+ },
+ {
+  "key": "crescentart",
+  "slug": "hawk-for-peace-and-bronze-sphere",
+  "city": "Berkeley",
+  "name": "Calder & Pomodoro Sculptures",
+  "km": "រូបចម្លាក់ Calder និង Pomodoro",
+  "sub": "Crescent Lawn · UC Berkeley",
+  "n": 2,
+  "facts": [
+   [
+    "The Hawk for Peace",
+    "Alexander Calder, 1968"
+   ],
+   [
+    "Bronze sphere",
+    "Arnaldo Pomodoro"
+   ],
+   [
+    "Collection",
+    "Berkeley Art Museum (BAMPFA)"
+   ]
+  ],
+  "d": [
+   "At the western edge of the campus, by the Crescent Lawn across from the Berkeley Art Museum, stand two famous modern sculptures from the museum's collection.",
+   "The Hawk for Peace is a huge black steel \"stabile\" by the American artist Alexander Calder, made and given to the museum in 1968 — his initials \"CA 68\" are on it. Nearby is a polished bronze sphere by the Italian sculptor Arnaldo Pomodoro, broken open to show a complex inner structure."
+  ],
+  "look": "Calder's \"CA 68\" signature on the steel · the bolts holding the plates together · the gear-like world inside Pomodoro's sphere.",
+  "dk": [
+   "នៅគែមខាងលិចនៃបរិវេណ ក្បែរវាលស្មៅ Crescent Lawn ទល់មុខសារមន្ទីរសិល្បៈ Berkeley មានរូបចម្លាក់សម័យទំនើបល្បីៗពីរពីបណ្ដុំរបស់សារមន្ទីរ។",
+   "The Hawk for Peace ជារូបចម្លាក់ដែកពណ៌ខ្មៅដ៏ធំ ប្រភេទ \"stabile\" របស់វិចិត្រករអាមេរិក Alexander Calder ដែលធ្វើ និងប្រគល់ឱ្យសារមន្ទីរនៅឆ្នាំ 1968 — មានអក្សរ \"CA 68\" របស់គាត់នៅលើវា។ នៅក្បែរនោះ មានដុំស្វ៊ែរសំរិទ្ធភ្លឺរលោងរបស់ជាងចម្លាក់អ៊ីតាលី Arnaldo Pomodoro ដែលបែកចំហបង្ហាញរចនាសម្ព័ន្ធស្មុគស្មាញនៅខាងក្នុង។"
+  ],
+  "lk": "ហត្ថលេខា \"CA 68\" របស់ Calder លើដែក · ប៊ូឡុងភ្ជាប់បន្ទះដែក · ពិភពដូចកង់ស្ពឺនៅក្នុងស្វ៊ែររបស់ Pomodoro។"
+ },
+ {
+  "key": "berkeleycampus",
+  "slug": "around-the-uc-berkeley-campus",
+  "city": "Berkeley",
+  "name": "Around the Campus",
+  "km": "ជុំវិញបរិវេណសាកលវិទ្យាល័យ",
+  "sub": "UC Berkeley",
+  "n": 3,
+  "facts": [
+   [
+    "Where",
+    "UC Berkeley campus"
+   ]
+  ],
+  "d": [
+   "More details from my walk around the UC Berkeley campus.",
+   "In my photographs: stone reliefs of ancient-style figures with an owl, fish and birds carved on the corner of a campus building, and old halls with red tile roofs and green copper trim on a sunny lawn."
+  ],
+  "look": "The owl held in an open hand · the row of fish under the water lines · the round hall with its copper-topped roof.",
+  "dk": [
+   "ព័ត៌មានលម្អិតបន្ថែមពីការដើរលេងជុំវិញបរិវេណ UC Berkeley របស់ខ្ញុំ។",
+   "ក្នុងរូបថតរបស់ខ្ញុំ៖ ចម្លាក់ថ្មរូបមនុស្សបែបបុរាណ ជាមួយសត្វទីទុយ ត្រី និងបក្សី ឆ្លាក់នៅជ្រុងអគារមួយក្នុងបរិវេណ និងអគារចាស់ៗដំបូលក្បឿងក្រហមគែមស្ពាន់ពណ៌បៃតង នៅលើវាលស្មៅក្រោមពន្លឺថ្ងៃ។"
+  ],
+  "lk": "សត្វទីទុយនៅលើបាតដៃ · ជួរត្រីនៅក្រោមខ្សែទឹក · អគាររាងមូលដែលមានដំបូលស្ពាន់។"
  }
 ]
