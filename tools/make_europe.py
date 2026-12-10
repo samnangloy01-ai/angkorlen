@@ -69,7 +69,7 @@ for c in EU['countries']:
         blocks+=f'''<section class="eublk c{_cc}" id="eu-{ci['key']}"><div><div class="k">{html.escape(c['name'].upper())}</div><h2>Must-See <em>{html.escape(ci['name'])}</em></h2>
 <p>{html.escape(ci['intro'])}</p><p class="kmtxt">{html.escape(ci['introkm'])}</p></div><div class="eusc"><button class="eunav l" aria-label="Scroll left">‹</button><div class="euc">{cards}</div><button class="eunav r" aria-label="Scroll right">›</button></div></section>'''
 _hs=EU.get('hero_slides') or [[EU['hero'],'Europe']]
-hd='Photographs of Europe by Samnang Loy: Amsterdam, Antwerp, Ghent, Cologne, Worms, Koblenz, Frankfurt, Breisach, the German castles, Strasbourg and Basel, with history in English and Khmer.'
+hd='Photographs of Europe by Samnang Loy: Amsterdam, Hoorn, Antwerp, Ghent, Cologne, Worms, Koblenz, Frankfurt, Breisach, the German castles, Strasbourg and Basel, with history in English and Khmer.'
 ld={"@context":"https://schema.org","@type":"CollectionPage","name":"Europe Through My Lens","description":hd,"url":EU_URL,
     "hasPart":[{"@type":"TouristAttraction","name":p['name'],"url":'https://www.angkorlens.com/'+eufile(ci,p)} for (c,ci,p) in ALL]}
 out['europe.html']=head('Europe Through My Lens – Photos | AngkorLens',hd,EU_URL,img(EU['hero'],1200)[0],ld)+EUCSS+HERO_CSS+f'''
