@@ -386,6 +386,170 @@
               "src": "My own visit."
             }
           ]
+        },
+        {
+          "key": "ghent",
+          "name": "Ghent",
+          "km": "ទីក្រុង Ghent",
+          "region": "East Flanders, Belgium",
+          "col": 5,
+          "intro": "Ghent on a stormy spring day: the castle of the Counts of Flanders, the three great towers, the neo-Gothic post office and the old quays along the river.",
+          "introkm": "Ghent នៅថ្ងៃមានព្យុះក្នុងរដូវផ្ការីក៖ ប្រាសាទរបស់ពួកអភិជននៃ Flanders ប៉មធំៗទាំងបី អគារប្រៃសណីយ៍ neo-Gothic និងកំពង់ផែចាស់ៗតាមដងទន្លេ។",
+          "places": [
+            {
+              "key": "gravensteen",
+              "slug": "views-from-the-gravensteen",
+              "n": 7,
+              "name": "Views from the Gravensteen",
+              "km": "ទេសភាពពីប្រាសាទ Gravensteen",
+              "sub": "Castle of the Counts · 1180",
+              "short": "Ghent's medieval castle, and the old city seen through the gaps in its battlements.",
+              "shortkm": "ប្រាសាទមជ្ឈិមសម័យរបស់ Ghent និងទីក្រុងចាស់ដែលមើលតាមចន្លោះកំពែងរបស់វា។",
+              "facts": [
+                [
+                  "Built",
+                  "1180"
+                ],
+                [
+                  "Builder",
+                  "Count Philip of Alsace"
+                ],
+                [
+                  "Home of",
+                  "Counts of Flanders until 1353"
+                ]
+              ],
+              "d": [
+                "The Gravensteen, the 'Castle of the Counts', was built in 1180 by Philip of Alsace, Count of Flanders, on the site of an older fortress. It may have been inspired by the crusader castles he saw in the Holy Land, and it was also meant to impress the proud citizens of Ghent. The Counts of Flanders lived here until 1353.",
+                "In my photographs, taken from the top of the castle on a cloudy spring day: the rooftops of Ghent framed by the stone battlements, the three famous towers on the skyline, the river with tour boats below, a Belgian flag on the roofs, and the stepped-gable building inside the castle courtyard."
+              ],
+              "dk": [
+                "Gravensteen ឬ 'ប្រាសាទរបស់ពួកអភិជន' ត្រូវបានសាងសង់នៅឆ្នាំ 1180 ដោយ Philip of Alsace ជាអភិជននៃ Flanders នៅលើទីតាំងបន្ទាយចាស់មួយ។ វាប្រហែលជាត្រូវបានបំផុសគំនិតពីប្រាសាទរបស់ពួកបូជនីយយុទ្ធជនដែលគាត់បានឃើញនៅទឹកដីបរិសុទ្ធ ហើយក៏ដើម្បីបង្ហាញអំណាចដល់ប្រជាជន Ghent ផងដែរ។ ពួកអភិជននៃ Flanders បានរស់នៅទីនេះរហូតដល់ឆ្នាំ 1353។",
+                "ក្នុងរូបថតរបស់ខ្ញុំ ដែលថតពីលើកំពូលប្រាសាទ នៅថ្ងៃមានពពកក្នុងរដូវផ្ការីក៖ ដំបូលផ្ទះនៃ Ghent ដែលព័ទ្ធដោយកំពែងថ្ម ប៉មល្បីៗទាំងបីនៅលើផ្តេកមេឃ ទន្លេដែលមានទូកទេសចរណ៍ខាងក្រោម ទង់ជាតិបែលហ្ស៊ិកលើដំបូល និងអគារដំបូលជណ្តើរនៅក្នុងទីធ្លាប្រាសាទ។"
+              ],
+              "src": "City of Ghent (visit.gent.be); Wikipedia"
+            },
+            {
+              "key": "nicholas",
+              "slug": "st-nicholas-church-and-three-towers",
+              "n": 6,
+              "name": "St Nicholas' Church and the Three Towers",
+              "km": "វិហារ St Nicholas និងប៉មទាំងបី",
+              "sub": "Scheldt Gothic · 13th century",
+              "short": "The blue-grey Gothic church that stands in line with the Belfry and St Bavo's Cathedral.",
+              "shortkm": "វិហារ Gothic ពណ៌ប្រផេះខៀវ ដែលឈរតម្រង់ជួរជាមួយប៉ម Belfry និងវិហារ St Bavo។",
+              "facts": [
+                [
+                  "Begun",
+                  "13th century"
+                ],
+                [
+                  "Style",
+                  "Scheldt Gothic"
+                ],
+                [
+                  "Stone",
+                  "Tournai bluestone"
+                ]
+              ],
+              "d": [
+                "St Nicholas' Church was begun in the 13th century to replace an older Romanesque church, and was paid for by Ghent's merchants. It is built of blue-grey Tournai stone in the Scheldt Gothic style. Its central tower once served as the city's lookout and held the town bells until the Belfry was built.",
+                "Together with the Belfry and St Bavo's Cathedral it forms the 'Three Towers' of Ghent's skyline. In my photographs: the church front with its pointed turrets seen from St Michael's Bridge, the Belfry and the cathedral tower down the street, the tall Gothic windows of the side and the apse, and a glass pavilion beside the church."
+              ],
+              "dk": [
+                "វិហារ St Nicholas ត្រូវបានចាប់ផ្តើមសាងសង់នៅសតវត្សទី 13 ដើម្បីជំនួសវិហារ Romanesque ចាស់ ហើយបង់ថ្លៃដោយពួកឈ្មួញ Ghent។ វាសាងសង់ពីថ្ម Tournai ពណ៌ប្រផេះខៀវ តាមរចនាបថ Scheldt Gothic។ ប៉មកណ្តាលរបស់វាធ្លាប់ជាកន្លែងឃ្លាំមើលរបស់ទីក្រុង និងដាក់កណ្តឹងទីក្រុង រហូតដល់ប៉ម Belfry ត្រូវបានសាងសង់។",
+                "រួមជាមួយប៉ម Belfry និងវិហារ St Bavo វាបង្កើតបាន 'ប៉មទាំងបី' លើផ្តេកមេឃរបស់ Ghent។ ក្នុងរូបថតរបស់ខ្ញុំ៖ មុខវិហារដែលមានកំពូលស្រួចៗ មើលពីស្ពាន St Michael ប៉ម Belfry និងប៉មវិហារធំនៅតាមផ្លូវ បង្អួច Gothic ខ្ពស់ៗនៅចំហៀង និងខាងក្រោយ និងអគារកញ្ចក់មួយនៅក្បែរវិហារ។"
+              ],
+              "src": "City of Ghent (visit.gent.be); Wikipedia"
+            },
+            {
+              "key": "post",
+              "slug": "old-post-office-korenmarkt",
+              "n": 5,
+              "name": "Old Post Office on the Korenmarkt",
+              "km": "អគារប្រៃសណីយ៍ចាស់នៅ Korenmarkt",
+              "sub": "Louis Cloquet · built for the 1913 World's Fair",
+              "short": "The grand neo-Gothic post office with its clock tower, now shops and a hotel.",
+              "shortkm": "អគារប្រៃសណីយ៍ neo-Gothic ដ៏ធំ ដែលមានប៉មនាឡិកា ឥឡូវជាហាង និងសណ្ឋាគារ។",
+              "facts": [
+                [
+                  "Architect",
+                  "Louis Cloquet"
+                ],
+                [
+                  "Built",
+                  "1898–1910"
+                ],
+                [
+                  "Clock tower",
+                  "52 m"
+                ]
+              ],
+              "d": [
+                "The old post office on the Korenmarkt was designed by the architect Louis Cloquet, who started building it in 1898, for the World's Fair held in Ghent in 1913. It mixes neo-Gothic and neo-Renaissance styles, with carved statues, pointed turrets and a clock tower about 52 metres tall.",
+                "The postal service left the building around the year 2000. Today the ground floor is a shopping centre and the upper floors are a hotel. In my photographs: the long carved front under a stormy sky, the clock tower, a Ghent tram passing in front, and the row of old guild houses along the square."
+              ],
+              "dk": [
+                "អគារប្រៃសណីយ៍ចាស់នៅ Korenmarkt ត្រូវបានរចនាដោយស្ថាបត្យករ Louis Cloquet ដែលបានចាប់ផ្តើមសាងសង់នៅឆ្នាំ 1898 សម្រាប់ពិព័រណ៍ពិភពលោកដែលធ្វើនៅ Ghent ឆ្នាំ 1913។ វាលាយរចនាបថ neo-Gothic និង neo-Renaissance ដែលមានរូបសំណាកឆ្លាក់ កំពូលស្រួចៗ និងប៉មនាឡិកាខ្ពស់ប្រហែល 52 ម៉ែត្រ។",
+                "សេវាប្រៃសណីយ៍បានចាកចេញពីអគារនេះប្រហែលឆ្នាំ 2000។ សព្វថ្ងៃជាន់ផ្ទាល់ដីជាផ្សារទំនើប ហើយជាន់ខាងលើជាសណ្ឋាគារ។ ក្នុងរូបថតរបស់ខ្ញុំ៖ មុខអគារឆ្លាក់វែងនៅក្រោមមេឃមានព្យុះ ប៉មនាឡិកា រថភ្លើងក្រុង Ghent ឆ្លងកាត់ខាងមុខ និងជួរផ្ទះសមាគមចាស់ៗតាមទីលាន។"
+              ],
+              "src": "City of Ghent (visit.gent.be); Wikipedia"
+            },
+            {
+              "key": "canal",
+              "slug": "canal-and-korenmarkt",
+              "n": 3,
+              "name": "Along the Canal and the Korenmarkt",
+              "km": "តាមប្រឡាយ និងទីលាន Korenmarkt",
+              "sub": "Leie river · St Michael's Bridge",
+              "short": "Tour boats on the river under a dark sky, the old houses at St Michael's Bridge, and the busy Korenmarkt.",
+              "shortkm": "ទូកទេសចរណ៍លើទន្លេនៅក្រោមមេឃងងឹត ផ្ទះចាស់ៗនៅស្ពាន St Michael និងទីលាន Korenmarkt ដ៏មមាញឹក។",
+              "facts": [
+                [
+                  "River",
+                  "Leie"
+                ],
+                [
+                  "Best view",
+                  "St Michael's Bridge"
+                ]
+              ],
+              "d": [
+                "From St Michael's Bridge you can see all three of Ghent's famous towers in one view. Below it the river runs between the old quays, with the Gravensteen at the far end.",
+                "In my photographs: a tour boat on the river under heavy storm clouds with the castle in the distance, the stepped-gable houses at the end of the bridge with the statue of St Michael on a lamp post, and the Korenmarkt square with bicycles, trams and a young tree in spring."
+              ],
+              "dk": [
+                "ពីលើស្ពាន St Michael អ្នកអាចមើលឃើញប៉មល្បីៗទាំងបីរបស់ Ghent ក្នុងពេលតែមួយ។ នៅខាងក្រោម ទន្លេហូររវាងកំពង់ផែចាស់ៗ ហើយមានប្រាសាទ Gravensteen នៅចុងបញ្ចប់។",
+                "ក្នុងរូបថតរបស់ខ្ញុំ៖ ទូកទេសចរណ៍លើទន្លេនៅក្រោមពពកព្យុះខ្មៅ ដែលមានប្រាសាទនៅឆ្ងាយ ផ្ទះដំបូលជណ្តើរនៅចុងស្ពាន ដែលមានរូបសំណាក St Michael លើបង្គោលភ្លើង និងទីលាន Korenmarkt ដែលមានកង់ រថភ្លើងក្រុង និងដើមឈើតូចមួយក្នុងរដូវផ្ការីក។"
+              ],
+              "src": "City of Ghent (visit.gent.be); Wikipedia"
+            },
+            {
+              "key": "interior",
+              "slug": "painted-church-interior",
+              "n": 1,
+              "name": "Painted Church Interior",
+              "km": "ផ្ទៃខាងក្នុងវិហារដែលលាបពណ៌",
+              "sub": "Ghent",
+              "short": "A church interior with blue and red painted columns and tall stained-glass windows.",
+              "shortkm": "ផ្ទៃខាងក្នុងវិហារ ដែលមានសសរលាបពណ៌ខៀវ និងក្រហម និងបង្អួចកញ្ចក់ពណ៌ខ្ពស់ៗ។",
+              "facts": [
+                [
+                  "Where",
+                  "Ghent area"
+                ]
+              ],
+              "d": [
+                "Inside a church I visited on this trip: blue and red painted columns, patterned walls, a carved wooden pulpit, a golden altar and tall stained-glass windows full of light.",
+                "I could not confirm which church this is, so I have not named it here."
+              ],
+              "dk": [
+                "នៅខាងក្នុងវិហារមួយដែលខ្ញុំបានទៅលេងក្នុងដំណើរនេះ៖ សសរលាបពណ៌ខៀវ និងក្រហម ជញ្ជាំងមានលំនាំ ធម្មាសនឈើឆ្លាក់ អាសនៈពណ៌មាស និងបង្អួចកញ្ចក់ពណ៌ខ្ពស់ៗពោរពេញដោយពន្លឺ។",
+                "ខ្ញុំមិនអាចបញ្ជាក់ថាវិហារនេះជាវិហារណាទេ ដូច្នេះខ្ញុំមិនបានដាក់ឈ្មោះវានៅទីនេះទេ។"
+              ],
+              "src": "City of Ghent (visit.gent.be); Wikipedia"
+            }
+          ]
         }
       ]
     },
