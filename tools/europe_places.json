@@ -2138,6 +2138,39 @@
               "src": "Koblenz Tourism (visit-koblenz.de); UNESCO Upper Middle Rhine Valley; Wikipedia"
             },
             {
+              "key": "florin",
+              "slug": "florinskirche",
+              "n": 1,
+              "name": "Florinskirche (St. Florin's Church)",
+              "km": "វិហារ Florinskirche",
+              "sub": "Florinsmarkt · around 1100",
+              "short": "The Romanesque church on the Florinsmarkt with two tall pointed slate spires.",
+              "shortkm": "វិហារ Romanesque នៅទីលាន Florinsmarkt ដែលមានកំពូលថ្មប៉ៃស្រួចខ្ពស់ពីរ។",
+              "facts": [
+                [
+                  "Built",
+                  "Around 1100"
+                ],
+                [
+                  "Spires",
+                  "Added 1899"
+                ],
+                [
+                  "Protestant church since",
+                  "1820"
+                ]
+              ],
+              "d": [
+                "The Florinskirche stands on the Florinsmarkt in Koblenz's old town. Its three-aisled Romanesque nave and two towers were built around 1100 for the canons of St. Florin. In 1820 it became the first Protestant church in Koblenz, and in 1899 the towers received their tall pointed spires.",
+                "In my photograph, on a summer day: the two dark slate spires against white clouds, rising over the golden-yellow towers with their white Romanesque arches."
+              ],
+              "dk": [
+                "វិហារ Florinskirche ឈរនៅលើទីលាន Florinsmarkt ក្នុងទីក្រុងចាស់ Koblenz។ សាលវិហារ Romanesque បីផ្លូវ និងប៉មពីររបស់វាត្រូវបានសាងសង់ប្រហែលឆ្នាំ 1100 សម្រាប់ក្រុមបព្វជិត St. Florin។ នៅឆ្នាំ 1820 វាបានក្លាយជាវិហារប្រូតេស្តង់ដំបូងគេនៅ Koblenz ហើយនៅឆ្នាំ 1899 ប៉មទាំងពីរបានទទួលកំពូលស្រួចខ្ពស់។",
+                "ក្នុងរូបថតរបស់ខ្ញុំ នៅថ្ងៃរដូវក្តៅ៖ កំពូលថ្មប៉ៃខ្មៅពីរនៅលើពពកស ពីលើប៉មពណ៌លឿងមាសដែលមានធ្នូ Romanesque ពណ៌ស។"
+              ],
+              "src": "Koblenz Tourism (visit-koblenz.de); UNESCO Upper Middle Rhine Valley; Wikipedia"
+            },
+            {
               "key": "altburg",
               "slug": "alte-burg",
               "n": 2,
