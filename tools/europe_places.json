@@ -126,12 +126,89 @@
           ]
         },
         {
+          "key": "rotterdam",
+          "name": "Rotterdam",
+          "km": "ទីក្រុង Rotterdam",
+          "region": "South Holland, Netherlands",
+          "col": 3,
+          "intro": "Rotterdam from the water on a windy spring day: the Erasmus Bridge, the modern skyline and the old riverfront of the Noordereiland.",
+          "introkm": "Rotterdam មើលពីលើទឹកនៅថ្ងៃនិទាឃរដូវមានខ្យល់៖ ស្ពាន Erasmus ទេសភាពអគារខ្ពស់ទំនើប និងមាត់ទន្លេចាស់នៃកោះ Noordereiland។",
+          "places": [
+            {
+              "key": "erasmus",
+              "slug": "erasmus-bridge-and-skyline",
+              "n": 4,
+              "name": "Erasmus Bridge and the Skyline",
+              "km": "ស្ពាន Erasmus និងទេសភាពអគារខ្ពស់",
+              "sub": "Erasmusbrug · 1996",
+              "short": "Rotterdam's white 'Swan' bridge and modern towers along the wide Nieuwe Maas river.",
+              "shortkm": "ស្ពាន 'សត្វហង្ស' ពណ៌សរបស់ Rotterdam និងអគារខ្ពស់ទំនើបៗតាមទន្លេ Nieuwe Maas ដ៏ធំទូលាយ។",
+              "facts": [
+                [
+                  "Opened",
+                  "6 September 1996"
+                ],
+                [
+                  "Length",
+                  "802 m"
+                ],
+                [
+                  "Pylon",
+                  "139 m high"
+                ],
+                [
+                  "Designer",
+                  "Ben van Berkel"
+                ]
+              ],
+              "d": [
+                "The Erasmus Bridge crosses the Nieuwe Maas in the centre of Rotterdam, linking the north and south of the city. Designed by Ben van Berkel, it was opened by Queen Beatrix on 6 September 1996. It is 802 metres long, and its bent white pylon, 139 metres high, gave it the nickname 'De Zwaan' — the Swan. Its southern span includes a large bascule section that can open for tall ships.",
+                "In my photographs, on a windy spring day of sun and big clouds, taken from a boat on the river: the bridge and the glass towers of the Kop van Zuid, the riverside quay with moored boats and a row of flags, a tall slim residential tower, and the old brick houses of the Maaskade below modern high-rises across the rough grey-blue water."
+              ],
+              "dk": [
+                "ស្ពាន Erasmus ឆ្លងកាត់ទន្លេ Nieuwe Maas នៅកណ្តាលទីក្រុង Rotterdam ដោយភ្ជាប់ខាងជើង និងខាងត្បូងនៃទីក្រុង។ រចនាដោយ Ben van Berkel វាត្រូវបានសម្ពោធដោយព្រះមហាក្សត្រិយានី Beatrix នៅថ្ងៃទី 6 ខែកញ្ញា ឆ្នាំ 1996។ វាវែង 802 ម៉ែត្រ ហើយសសរពណ៌សកោងរបស់វាខ្ពស់ 139 ម៉ែត្រ ធ្វើឲ្យគេហៅវាថា 'De Zwaan' មានន័យថាសត្វហង្ស។ ផ្នែកខាងត្បូងមានផ្នែកស្ពានលើកធំ ដែលអាចបើកសម្រាប់កប៉ាល់ខ្ពស់ៗ។",
+                "ក្នុងរូបថតរបស់ខ្ញុំ នៅថ្ងៃនិទាឃរដូវមានខ្យល់ ថ្ងៃ និងពពកធំៗ ថតពីលើទូកនៅលើទន្លេ៖ ស្ពាន និងអគារកញ្ចក់ខ្ពស់ៗនៃ Kop van Zuid មាត់ទន្លេដែលមានទូកចត និងជួរទង់ជាតិ អគារលំនៅដ្ឋានខ្ពស់ស្តើងមួយ និងផ្ទះឥដ្ឋចាស់ៗនៃ Maaskade នៅក្រោមអគារខ្ពស់ទំនើបៗ ឆ្លងកាត់ទឹកពណ៌ខៀវប្រផេះដែលមានរលក។"
+              ],
+              "src": "Structurae; Wikipedia (Erasmusbrug); ADAC; Lonely Planet"
+            },
+            {
+              "key": "noordereiland",
+              "slug": "noordereiland-and-de-hef",
+              "n": 2,
+              "name": "Noordereiland and De Hef",
+              "km": "កោះ Noordereiland និងស្ពាន De Hef",
+              "sub": "Maaskade · river island",
+              "short": "The 19th-century riverfront of the Noordereiland, with the old Hulstkamp building, the red Willemsbrug and the steel De Hef lift bridge.",
+              "shortkm": "មាត់ទន្លេសតវត្សទី 19 នៃកោះ Noordereiland ជាមួយអគារ Hulstkamp ចាស់ ស្ពាន Willemsbrug ពណ៌ក្រហម និងស្ពានលើកដែក De Hef។",
+              "facts": [
+                [
+                  "De Hef",
+                  "Railway lift bridge, 1927"
+                ],
+                [
+                  "Willemsbrug",
+                  "Red cable-stayed bridge"
+                ]
+              ],
+              "d": [
+                "The Noordereiland is an island in the Nieuwe Maas in the middle of Rotterdam. The red Willemsbrug connects it to the city centre, and behind it stands De Hef, a steel railway lift bridge from 1927 that carried the Breda–Rotterdam line until 1993; it was the first of its kind in Western Europe.",
+                "In my photographs, from the water: the long row of brick and stone houses along the quay, the Hulstkamp building with its name in red letters on the roof, the red pylon of the Willemsbrug, the green steel towers of De Hef, and great white clouds over the choppy river."
+              ],
+              "dk": [
+                "Noordereiland គឺជាកោះមួយនៅក្នុងទន្លេ Nieuwe Maas នៅកណ្តាលទីក្រុង Rotterdam។ ស្ពាន Willemsbrug ពណ៌ក្រហមភ្ជាប់វាទៅនឹងកណ្តាលទីក្រុង ហើយនៅខាងក្រោយមានស្ពាន De Hef ដែលជាស្ពានលើកដែកសម្រាប់រថភ្លើងពីឆ្នាំ 1927 ដែលបានដឹកផ្លូវរថភ្លើង Breda–Rotterdam រហូតដល់ឆ្នាំ 1993។ វាជាស្ពានប្រភេទនេះដំបូងគេនៅអឺរ៉ុបខាងលិច។",
+                "ក្នុងរូបថតរបស់ខ្ញុំ មើលពីលើទឹក៖ ជួរផ្ទះឥដ្ឋ និងថ្មវែងតាមមាត់ទន្លេ អគារ Hulstkamp ដែលមានឈ្មោះអក្សរក្រហមនៅលើដំបូល សសរពណ៌ក្រហមនៃស្ពាន Willemsbrug ប៉មដែកពណ៌បៃតងនៃ De Hef និងពពកសធំៗពីលើទន្លេដែលមានរលក។"
+              ],
+              "src": "Structurae; Wikipedia (Erasmusbrug); ADAC; Lonely Planet"
+            }
+          ]
+        },
+        {
           "key": "zaandam",
           "name": "Zaandam",
           "km": "ហ្សានដាំ",
           "region": "North Holland, Netherlands",
-          "intro": "Zaandam lies just north of Amsterdam on the river Zaan. In its centre a canal that was filled in during the 1850s has been dug out again.",
-          "introkm": "ហ្សានដាំ ស្ថិតនៅខាងជើងអាំស្ទែរដាំបន្តិច លើទន្លេ Zaan។ នៅកណ្តាលទីក្រុង ប្រឡាយមួយដែលគេបានចាក់ដីលុបនៅទសវត្សរ៍ ១៨៥០ ត្រូវបានជីកឡើងវិញ។",
+          "intro": "Zaandam, just north of Amsterdam on the river Zaan: the reopened canal, the stacked-house Inntel Hotel, the playful town hall, and the wooden houses and windmills of the Zaanse Schans.",
+          "introkm": "Zaandam នៅខាងជើង Amsterdam លើទន្លេ Zaan៖ ប្រឡាយដែលបានជីកឡើងវិញ សណ្ឋាគារ Inntel ផ្ទះត្រួតគ្នា សាលាក្រុងដ៏គួរឲ្យចាប់អារម្មណ៍ និងផ្ទះឈើ និងម៉ាស៊ីនខ្យល់នៃ Zaanse Schans។",
           "places": [
             {
               "key": "gracht",
@@ -192,6 +269,184 @@
                 "ក្នុងរូបថតរបស់ខ្ញុំ៖ ប៉មខ្ពស់នៅពីក្រោយភោជនីយដ្ឋាននំផេនខេក ក្រោមពពកសធំៗ និងប៉មដដែលនៅចុងផ្លូវតូចមួយ ដែលមានទង់ពណ៌ទឹកក្រូចព្យួរ។"
               ],
               "src": "My own visit."
+            },
+            {
+              "key": "inntel",
+              "slug": "inntel-hotel-stacked-houses",
+              "n": 7,
+              "name": "Inntel Hotel – Stacked Zaan Houses",
+              "km": "សណ្ឋាគារ Inntel – ផ្ទះ Zaan ដាក់ត្រួតគ្នា",
+              "sub": "2010 · WAM architecten",
+              "short": "A hotel that looks like dozens of green wooden Zaan houses piled on top of each other, with one bright blue house.",
+              "shortkm": "សណ្ឋាគារដែលមើលទៅដូចផ្ទះឈើពណ៌បៃតងរាប់សិបខ្នង ដាក់ត្រួតលើគ្នា ជាមួយផ្ទះពណ៌ខៀវភ្លឺមួយ។",
+              "facts": [
+                [
+                  "Opened",
+                  "18 March 2010"
+                ],
+                [
+                  "Architect",
+                  "Wilfried van Winden (WAM architecten)"
+                ],
+                [
+                  "Size",
+                  "About 40 m tall, 160 rooms"
+                ]
+              ],
+              "d": [
+                "The Inntel Hotel stands beside Zaandam station, as part of the 'Inverdan' plan by Sjoerd Soeters that is rebuilding the town centre. Its architect, Wilfried van Winden, stacked many versions of the traditional green wooden houses of the Zaan region, from a worker's cottage to a notary's house, into one tower about 40 metres high with 160 rooms. It opened in March 2010. The single blue house is said to recall a painting Claude Monet made in Zaandam in 1871.",
+                "In my photographs, on a summer day of sun and big clouds: the green gables, bell gables and dormers piled high above the canal and its bridges, the blue house jutting out near the top, the hotel seen from below against bright clouds, the canal with the hotel terrace and shopping street beside it, and one of me, the photographer, standing on the bridge in front of it."
+              ],
+              "dk": [
+                "សណ្ឋាគារ Inntel ឈរក្បែរស្ថានីយ៍ Zaandam ជាផ្នែកនៃផែនការ 'Inverdan' របស់ Sjoerd Soeters ដែលកំពុងសាងសង់កណ្តាលទីក្រុងឡើងវិញ។ ស្ថាបត្យករ Wilfried van Winden បានដាក់ផ្ទះឈើពណ៌បៃតងបែបប្រពៃណីនៃតំបន់ Zaan ជាច្រើនប្រភេទ ពីផ្ទះកម្មករដល់ផ្ទះមេធាវី ត្រួតគ្នាជាប៉មតែមួយខ្ពស់ប្រហែល 40 ម៉ែត្រ មានបន្ទប់ 160។ វាបានបើកនៅខែមីនា ឆ្នាំ 2010។ ផ្ទះពណ៌ខៀវតែមួយ គេនិយាយថារំលឹកដល់គំនូររបស់ Claude Monet ដែលគូរនៅ Zaandam ក្នុងឆ្នាំ 1871។",
+                "ក្នុងរូបថតរបស់ខ្ញុំ នៅថ្ងៃរដូវក្តៅមានថ្ងៃ និងពពកធំៗ៖ ជញ្ជាំងត្រីកោណពណ៌បៃតង និងបង្អួចដំបូល ត្រួតគ្នាខ្ពស់ពីលើប្រឡាយ និងស្ពាន ផ្ទះពណ៌ខៀវលយចេញនៅជិតកំពូល សណ្ឋាគារមើលពីក្រោមនៅមុខពពកភ្លឺ ប្រឡាយជាមួយរានសណ្ឋាគារ និងផ្លូវទិញទំនិញក្បែរ និងរូបមួយរបស់ខ្ញុំ ជាអ្នកថតរូប ឈរលើស្ពាននៅមុខវា។"
+              ],
+              "src": "Dezeen; e-architect; ArchitectureGuide.nl; Zaanse Schans Foundation; Wikipedia (Zaanse Schans)"
+            },
+            {
+              "key": "stadhuis",
+              "slug": "town-hall-and-station-area",
+              "n": 8,
+              "name": "Town Hall and Station Area",
+              "km": "សាលាក្រុង និងតំបន់ស្ថានីយ៍",
+              "sub": "Inverdan · Sjoerd Soeters",
+              "short": "Giant colourful Zaan-style gables, a wedding tower with two rings and dormers bearing village coats of arms.",
+              "shortkm": "ជញ្ជាំងត្រីកោណបែប Zaan ចម្រុះពណ៌ដ៏ធំ ប៉មរៀបការដែលមានចិញ្ចៀនពីរ និងបង្អួចដំបូលដែលមាននិមិត្តសញ្ញាភូមិ។",
+              "facts": [
+                [
+                  "Plan",
+                  "Inverdan, by Sjoerd Soeters"
+                ],
+                [
+                  "Wedding tower",
+                  "Two 'rings' at the gutter line"
+                ]
+              ],
+              "d": [
+                "Next to the hotel, the Zaanstad Town Hall, designed by Sjoerd Soeters, looks more like a village of oversized Zaan houses than an office, each facade playing with a different idea. Its wedding tower carries two round windows at roof level meant as two wedding rings, around a big clock.",
+                "In my photographs, under a blue summer sky: the row of green, lime and teal gables with a red half-sun above Zaandam station and its glass roof, the word 'ZAANDAM' laid in the station's tiled roof, the wedding tower with its clock and two rings, a dark-green gable with a pale-green arch, a gable made of blue triangles and another of green 'pixels', and a red-tiled roof with dormers in many shades of green and blue, each carrying a coat of arms."
+              ],
+              "dk": [
+                "នៅក្បែរសណ្ឋាគារ សាលាក្រុង Zaanstad ដែលរចនាដោយ Sjoerd Soeters មើលទៅដូចភូមិផ្ទះ Zaan ធំៗជាងការិយាល័យ ដោយមុខនីមួយៗលេងនឹងគំនិតផ្សេងៗគ្នា។ ប៉មរៀបការរបស់វាមានបង្អួចមូលពីរនៅកម្រិតដំបូល ដែលតំណាងឲ្យចិញ្ចៀនរៀបការពីរ នៅជុំវិញនាឡិកាធំមួយ។",
+                "ក្នុងរូបថតរបស់ខ្ញុំ នៅក្រោមមេឃរដូវក្តៅពណ៌ខៀវ៖ ជួរជញ្ជាំងត្រីកោណពណ៌បៃតង បៃតងខ្ចី និងបៃតងខៀវ ជាមួយព្រះអាទិត្យពាក់កណ្តាលពណ៌ក្រហមពីលើស្ថានីយ៍ Zaandam និងដំបូលកញ្ចក់ ពាក្យ 'ZAANDAM' នៅលើដំបូលក្បឿងនៃស្ថានីយ៍ ប៉មរៀបការជាមួយនាឡិកា និងចិញ្ចៀនពីរ ជញ្ជាំងត្រីកោណពណ៌បៃតងចាស់ដែលមានធ្នូពណ៌បៃតងស្រាល ជញ្ជាំងដែលធ្វើពីត្រីកោណពណ៌ខៀវ និងមួយទៀតធ្វើពី 'ភីកសែល' ពណ៌បៃតង និងដំបូលក្បឿងក្រហមដែលមានបង្អួចដំបូលពណ៌បៃតង និងខៀវជាច្រើន ដែលនីមួយៗមាននិមិត្តសញ្ញា។"
+              ],
+              "src": "Dezeen; e-architect; ArchitectureGuide.nl; Zaanse Schans Foundation; Wikipedia (Zaanse Schans)"
+            },
+            {
+              "key": "inverdan",
+              "slug": "new-zaan-style-buildings",
+              "n": 3,
+              "name": "New Zaan-Style Buildings",
+              "km": "អគារថ្មីបែប Zaan",
+              "sub": "Zaandam centre",
+              "short": "Modern office and hotel buildings dressed in the green wooden style of the Zaan region.",
+              "shortkm": "អគារការិយាល័យ និងសណ្ឋាគារទំនើបដែលស្លៀកពាក់តាមរចនាបថឈើពណ៌បៃតងនៃតំបន់ Zaan។",
+              "facts": [
+                [
+                  "Plan",
+                  "Inverdan town-centre renewal"
+                ]
+              ],
+              "d": [
+                "Across the centre of Zaandam, new buildings follow the Inverdan plan's idea of giving the town back its local character, with green wooden-style cladding, white trim and big gables.",
+                "In my photographs: a tall gable of blue triangles above green-and-white striped walls, a gable built of green and white squares like pixels, and the Zaan Hotel with its green facades, red shutters, decorated white gables and a red-tiled corner tower under a clear blue sky."
+              ],
+              "dk": [
+                "នៅទូទាំងកណ្តាល Zaandam អគារថ្មីៗធ្វើតាមគំនិតនៃផែនការ Inverdan ដើម្បីផ្តល់ឲ្យទីក្រុងនូវលក្ខណៈក្នុងស្រុកវិញ ជាមួយការគ្របបែបឈើពណ៌បៃតង ស៊ុមពណ៌ស និងជញ្ជាំងត្រីកោណធំៗ។",
+                "ក្នុងរូបថតរបស់ខ្ញុំ៖ ជញ្ជាំងត្រីកោណខ្ពស់ធ្វើពីត្រីកោណពណ៌ខៀវ ពីលើជញ្ជាំងឆ្នូតបៃតងស ជញ្ជាំងត្រីកោណធ្វើពីការ៉េពណ៌បៃតង និងសដូចភីកសែល និងសណ្ឋាគារ Zaan Hotel ជាមួយមុខពណ៌បៃតង បង្អួចបិទពណ៌ក្រហម ជញ្ជាំងត្រីកោណពណ៌សតុបតែង និងប៉មជ្រុងក្បឿងក្រហម នៅក្រោមមេឃខៀវស្រឡះ។"
+              ],
+              "src": "Dezeen; e-architect; ArchitectureGuide.nl; Zaanse Schans Foundation; Wikipedia (Zaanse Schans)"
+            },
+            {
+              "key": "schans",
+              "slug": "zaanse-schans-houses",
+              "n": 13,
+              "name": "Zaanse Schans – Wooden Houses",
+              "km": "Zaanse Schans – ផ្ទះឈើ",
+              "sub": "Open-air village · opened 1972",
+              "short": "Old green wooden houses beside little canals and bridges, moved here from across the Zaan region.",
+              "shortkm": "ផ្ទះឈើពណ៌បៃតងចាស់ៗក្បែរប្រឡាយ និងស្ពានតូចៗ ដែលត្រូវបានផ្លាស់មកពីទូទាំងតំបន់ Zaan។",
+              "facts": [
+                [
+                  "Houses moved here",
+                  "1961–1974"
+                ],
+                [
+                  "Opened",
+                  "1972, by Queen Juliana"
+                ],
+                [
+                  "Oldest house",
+                  "Het Jagershuis, 1623"
+                ]
+              ],
+              "d": [
+                "The Zaanse Schans is a neighbourhood of Zaandam where, between 1961 and 1974, old wooden houses, mills and workshops from all over the Zaan region were brought together to save them. Queen Juliana officially opened it in 1972. The house with the sign 'Klaas Haremaker & Comp.' was once a 'haremakerij', where horsehair press mats were made for the oil mills; it was donated by the cocoa factory De Zaan when the factory needed its old site.",
+                "In my photographs, on a sunny autumn afternoon: the dark-green Haremaker house with its scalloped white gable and spires, reflected in the canal beside a little bridge and weeping willows; a merchant's house with a tall bell gable and carved crown; a cottage with red shutters among birch trees; and the village of green and black houses, white bridges and pollard willows along the water. Also: a close view of the Haremaker gable with its white spires and painted name sign; little arched green-and-white footbridges over the ditches; cottages with red shutters, tiled roofs and picket fences; a brick cottage beside a green one on a cobbled lane; and a small white domed pavilion with the sign 'De Tinkoepel' beside the lifting bridge over the Zaan."
+              ],
+              "dk": [
+                "Zaanse Schans គឺជាសង្កាត់មួយនៃ Zaandam ដែលចន្លោះឆ្នាំ 1961 ដល់ 1974 ផ្ទះឈើចាស់ៗ រោងម៉ាស៊ីនខ្យល់ និងរោងជាងពីទូទាំងតំបន់ Zaan ត្រូវបានប្រមូលមកទីនេះដើម្បីរក្សាទុក។ ព្រះមហាក្សត្រិយានី Juliana បានសម្ពោធវាជាផ្លូវការនៅឆ្នាំ 1972។ ផ្ទះដែលមានស្លាក 'Klaas Haremaker & Comp.' ធ្លាប់ជារោងធ្វើកម្រាលសក់សេះសម្រាប់រោងម៉ាស៊ីនកិនប្រេង ហើយត្រូវបានរោងចក្រកាកាវ De Zaan ប្រគល់ឲ្យ។",
+                "ក្នុងរូបថតរបស់ខ្ញុំ នៅរសៀលរដូវស្លឹកឈើជ្រុះមានថ្ងៃ៖ ផ្ទះ Haremaker ពណ៌បៃតងចាស់ដែលមានជញ្ជាំងត្រីកោណពណ៌សក្បាច់រលក និងកំពូលស្រួច ឆ្លុះលើប្រឡាយក្បែរស្ពានតូច និងដើមវល្លិ៍ ផ្ទះអ្នកជំនួញដែលមានជញ្ជាំងរាងកណ្តឹងខ្ពស់ និងមកុដឆ្លាក់ ផ្ទះតូចមួយដែលមានបង្អួចបិទពណ៌ក្រហមក្នុងចំណោមដើម birch និងភូមិផ្ទះពណ៌បៃតង និងខ្មៅ ស្ពានពណ៌ស និងដើមវល្លិ៍តាមមាត់ទឹក។ ព្រមទាំងទិដ្ឋភាពជិតនៃជញ្ជាំង Haremaker ជាមួយកំពូលពណ៌ស និងស្លាកឈ្មោះ ស្ពានដើរតូចៗរាងធ្នូពណ៌បៃតងស ផ្ទះតូចៗដែលមានបង្អួចបិទពណ៌ក្រហម ដំបូលក្បឿង និងរបងឈើ ផ្ទះឥដ្ឋក្បែរផ្ទះពណ៌បៃតងលើផ្លូវក្រាលថ្ម និងអគារតូចពណ៌សមានដំបូលមូល ដែលមានស្លាក 'De Tinkoepel' ក្បែរស្ពានលើកឆ្លងទន្លេ Zaan។"
+              ],
+              "src": "Dezeen; e-architect; ArchitectureGuide.nl; Zaanse Schans Foundation; Wikipedia (Zaanse Schans)"
+            },
+            {
+              "key": "windmills",
+              "slug": "zaanse-schans-windmills",
+              "n": 10,
+              "name": "Zaanse Schans – Windmills on the Zaan",
+              "km": "Zaanse Schans – ម៉ាស៊ីនខ្យល់លើទន្លេ Zaan",
+              "sub": "Working mills · 17th century",
+              "short": "A row of historic working windmills standing along the river Zaan under big white clouds.",
+              "shortkm": "ជួរម៉ាស៊ីនខ្យល់ប្រវត្តិសាស្ត្រដែលនៅតែដំណើរការ ឈរតាមទន្លេ Zaan នៅក្រោមពពកសធំៗ។",
+              "facts": [
+                [
+                  "Oldest mill",
+                  "De Zoeker, 1609"
+                ],
+                [
+                  "Others",
+                  "De Kat (1646), De Bonte Hen (1693)"
+                ]
+              ],
+              "d": [
+                "The windmills of the Zaanse Schans stand in a row along the dike of the river Zaan, where hundreds of industrial mills once worked, grinding oil, paint and spices and sawing wood. Among them are De Zoeker, an oil mill from 1609, De Kat from 1646, and De Bonte Hen from 1693, the only mill that has always stood on this dike.",
+                "In my photographs, on a bright autumn day: the line of dark and green mills with their sails turning above the blue, rippling Zaan, wooden mooring posts and jetties, a red buoy and ducks on the water, the tall green sawmill-style mill close by, and one of me, the photographer, standing on the river path with the mills behind. Also: three mills seen from the wooden jetty, the path along the dike leading toward the mills, and a close view of the green mill with its open timber base under a towering white cloud."
+              ],
+              "dk": [
+                "ម៉ាស៊ីនខ្យល់នៃ Zaanse Schans ឈរជាជួរតាមភ្លឺទន្លេ Zaan ជាកន្លែងដែលធ្លាប់មានម៉ាស៊ីនខ្យល់ឧស្សាហកម្មរាប់រយ ធ្វើការកិនប្រេង ពណ៌ គ្រឿងទេស និងអារឈើ។ ក្នុងចំណោមនោះមាន De Zoeker ជារោងកិនប្រេងពីឆ្នាំ 1609 De Kat ពីឆ្នាំ 1646 និង De Bonte Hen ពីឆ្នាំ 1693 ដែលជាម៉ាស៊ីនខ្យល់តែមួយគត់ដែលតែងតែឈរលើភ្លឺនេះ។",
+                "ក្នុងរូបថតរបស់ខ្ញុំ នៅថ្ងៃរដូវស្លឹកឈើជ្រុះភ្លឺស្វាង៖ ជួរម៉ាស៊ីនខ្យល់ពណ៌ខ្មៅ និងបៃតងដែលស្លាបវិល ពីលើទន្លេ Zaan ពណ៌ខៀវមានរលក បង្គោលឈើ និងផែ បណ្តែតក្រហម និងទានៅលើទឹក ម៉ាស៊ីនខ្យល់ពណ៌បៃតងខ្ពស់នៅជិត និងរូបមួយរបស់ខ្ញុំ ជាអ្នកថតរូប ឈរលើផ្លូវមាត់ទន្លេ ជាមួយម៉ាស៊ីនខ្យល់នៅខាងក្រោយ។ ព្រមទាំងម៉ាស៊ីនខ្យល់បីមើលពីផែឈើ ផ្លូវតាមភ្លឺទៅកាន់ម៉ាស៊ីនខ្យល់ និងទិដ្ឋភាពជិតនៃម៉ាស៊ីនខ្យល់ពណ៌បៃតងជាមួយជើងឈើចំហ នៅក្រោមពពកសខ្ពស់។"
+              ],
+              "src": "Dezeen; e-architect; ArchitectureGuide.nl; Zaanse Schans Foundation; Wikipedia (Zaanse Schans)"
+            },
+            {
+              "key": "polder",
+              "slug": "zaanse-schans-meadows",
+              "n": 5,
+              "name": "Zaanse Schans – Meadows and Sheep",
+              "km": "Zaanse Schans – វាលស្មៅ និងចៀម",
+              "sub": "Polder landscape · autumn",
+              "short": "Sheep and goats grazing on wet green meadows between ditches, old black barns and pollard willows.",
+              "shortkm": "ចៀម និងពពែស៊ីស្មៅលើវាលស្មៅបៃតងសើមរវាងប្រឡាយ ជង្រុកខ្មៅចាស់ៗ និងដើមវល្លិ៍កាត់។",
+              "facts": [
+                [
+                  "Landscape",
+                  "Peat meadows and ditches"
+                ],
+                [
+                  "Season",
+                  "Autumn"
+                ]
+              ],
+              "d": [
+                "Around the houses of the Zaanse Schans lie flat green meadows cut by narrow ditches, the typical polder landscape of the Zaan region.",
+                "In my photographs, under big autumn clouds: a ditch mirroring the sky with the barn 'De Haal' and a small windmill beyond, brown sheep grazing in front of black wooden warehouses with a giant yellow clog, goats in a field beside a tall red-tiled drying tower, and a straight path between pollard willows and still water."
+              ],
+              "dk": [
+                "នៅជុំវិញផ្ទះនៃ Zaanse Schans មានវាលស្មៅបៃតងរាបស្មើដែលកាត់ដោយប្រឡាយតូចៗ ជាទេសភាព polder ធម្មតានៃតំបន់ Zaan។",
+                "ក្នុងរូបថតរបស់ខ្ញុំ នៅក្រោមពពករដូវស្លឹកឈើជ្រុះធំៗ៖ ប្រឡាយឆ្លុះមេឃ ជាមួយជង្រុក 'De Haal' និងម៉ាស៊ីនខ្យល់តូចមួយនៅខាងក្រោយ ចៀមពណ៌ត្នោតស៊ីស្មៅនៅមុខឃ្លាំងឈើពណ៌ខ្មៅដែលមានស្បែកជើងឈើពណ៌លឿងដ៏ធំ ពពែក្នុងវាលក្បែរប៉មក្បឿងក្រហមខ្ពស់ និងផ្លូវត្រង់រវាងដើមវល្លិ៍ និងទឹកស្ងប់។"
+              ],
+              "src": "Dezeen; e-architect; ArchitectureGuide.nl; Zaanse Schans Foundation; Wikipedia (Zaanse Schans)"
             }
           ]
         },
@@ -1255,6 +1510,39 @@
                 "ក្នុងរូបថតរបស់ខ្ញុំ៖ ក្លោងទ្វារថ្មរាងស្រួចនៅផ្លូវ Am Burggraben ដែលមានជណ្តើរឡើងទៅភ្នំប្រាសាទ ផ្លូវតូចស្ងាត់ដែលមានផ្ទះពណ៌ខៀវ និងផ្ទាំងផ្សាយពាណិជ្ជកម្មស្រាបៀរចាស់ ផ្ទះឥដ្ឋ និងផ្ទះពណ៌លឿងលើផ្លូវចោត ប៉មវិហារមាននាឡិកាពីលើផ្លូវទិញទំនិញ ផ្លូវដើរដែលមានផ្កាព្រៃពណ៌ស ផ្លូវមួយទៀតដែលមានផ្ទះឥដ្ឋ និងផ្ទះលាបពណ៌ ឆ្ពោះទៅប៉មវិហារដែលមានកំពូលថ្មខ្មៅ និងរូបមាន់មាស ផ្លូវមួយដែលមានឡានចតនៅក្រោមប៉មវិហារដំបូលក្រហម និងទេសភាពលើទីក្រុង ភ្នំ និងស្លាកលាបពណ៌ចាស់របស់ហាង Gaststätte Am Schlossberg។ ខ្ញុំមិនបានដាក់ឈ្មោះវិហារទេ ព្រោះខ្ញុំមិនអាចបញ្ជាក់បាន។"
               ],
               "src": "My own visit."
+            },
+            {
+              "key": "maeuseturm",
+              "slug": "mouse-tower-maeuseturm",
+              "n": 1,
+              "name": "Mouse Tower (Mäuseturm)",
+              "km": "ប៉មកណ្តុរ Mäuseturm",
+              "sub": "River island · rebuilt 1855",
+              "short": "The little cream-coloured toll tower standing on a rock island in the Rhine near Bingen.",
+              "shortkm": "ប៉មយកពន្ធតូចពណ៌ក្រែមដែលឈរលើកោះថ្មក្នុងទន្លេ Rhine ក្បែរ Bingen។",
+              "facts": [
+                [
+                  "Toll tower",
+                  "From 1298"
+                ],
+                [
+                  "Destroyed",
+                  "1689"
+                ],
+                [
+                  "Rebuilt",
+                  "1855, as a Prussian signal tower"
+                ]
+              ],
+              "d": [
+                "The Mouse Tower stands on a small island in the Rhine just outside Bingen. From 1298 it served as a customs tower; it was destroyed by a French army in 1689 and rebuilt in 1855 as a Prussian signal tower, guiding ships through the dangerous waters of the Binger Loch. A famous legend says the cruel Archbishop Hatto of Mainz was eaten alive by mice here, though the name probably comes from 'Maut', toll.",
+                "In my photograph, from a boat on a bright summer day: the tower with its tall corner turret, battlements and small oriel window, the black eagle coat of arms on its wall, and the green hillside with houses rising behind."
+              ],
+              "dk": [
+                "ប៉មកណ្តុរឈរលើកោះតូចមួយក្នុងទន្លេ Rhine នៅក្រៅ Bingen។ ចាប់ពីឆ្នាំ 1298 វាជាប៉មយកពន្ធ។ វាត្រូវបានបំផ្លាញដោយកងទ័ពបារាំងនៅឆ្នាំ 1689 ហើយសាងសង់ឡើងវិញនៅឆ្នាំ 1855 ជាប៉មផ្តល់សញ្ញារបស់ព្រុស្ស៊ី ដើម្បីណែនាំកប៉ាល់ឆ្លងកាត់ទឹកគ្រោះថ្នាក់នៃ Binger Loch។ រឿងព្រេងល្បីមួយនិយាយថា អាចារ្យ Hatto ដ៏ឃោរឃៅនៃ Mainz ត្រូវកណ្តុរស៊ីទាំងរស់នៅទីនេះ ទោះបីជាឈ្មោះនេះប្រហែលមកពីពាក្យ 'Maut' មានន័យថាពន្ធក៏ដោយ។",
+                "ក្នុងរូបថតរបស់ខ្ញុំ ពីលើទូកនៅថ្ងៃរដូវក្តៅភ្លឺស្វាង៖ ប៉មដែលមានប៉មជ្រុងខ្ពស់ កំពែងស្រួច និងបង្អួចលយតូច និមិត្តសញ្ញាឥន្ទ្រីខ្មៅលើជញ្ជាំង និងជម្រាលភ្នំបៃតងដែលមានផ្ទះនៅខាងក្រោយ។"
+              ],
+              "src": "Wikipedia (Mouse Tower); KuLaDig; Rheinhessen Touristik"
             }
           ]
         },
@@ -1769,7 +2057,7 @@
             {
               "key": "heylshof",
               "slug": "museum-heylshof",
-              "n": 3,
+              "n": 4,
               "name": "Museum Heylshof",
               "km": "សារមន្ទីរ Heylshof",
               "sub": "Art museum · beside the cathedral",
@@ -1787,11 +2075,11 @@
               ],
               "d": [
                 "The Heylshof was built for Baron Cornelius Wilhelm von Heyl, a rich Worms industrialist, on the site of the old bishop's palace north of the cathedral. Today it is the Museum Kunsthaus Heylshof, one of the leading art museums of Rhineland-Palatinate, with paintings, glass, porcelain and sculpture.",
-                "The park around it is the place where Martin Luther was questioned before the Emperor in April 1521. In my photographs: the curved sandstone front, the ornate black iron gate and lanterns, and the cathedral's pointed towers above the roof."
+                "The park around it is the place where Martin Luther was questioned before the Emperor in April 1521. In my photographs: the curved sandstone front, the ornate black iron gate and lanterns, and the cathedral's pointed towers above the roof. Also: the red sandstone front of the Heylshof behind its ornate iron gates, with the towers of Worms Cathedral rising behind it on a grey day."
               ],
               "dk": [
                 "Heylshof ត្រូវបានសាងសង់សម្រាប់លោក Baron Cornelius Wilhelm von Heyl ដែលជាអ្នកឧស្សាហកម្មអ្នកមាននៅ Worms នៅលើទីតាំងវាំងអាចារ្យចាស់ ខាងជើងវិហារ។ សព្វថ្ងៃ វាជាសារមន្ទីរ Kunsthaus Heylshof ដែលជាសារមន្ទីរសិល្បៈឈានមុខមួយនៃរដ្ឋ Rhineland-Palatinate មានគំនូរ កញ្ចក់ ប៉សឺឡែន និងរូបចម្លាក់។",
-                "សួនច្បារជុំវិញវា គឺជាកន្លែងដែល Martin Luther ត្រូវបានសួរចម្លើយនៅមុខអធិរាជ ក្នុងខែមេសា ឆ្នាំ 1521។ ក្នុងរូបថតរបស់ខ្ញុំ៖ មុខអគារថ្មភក់រាងកោង ទ្វារដែកខ្មៅ និងចង្កៀងដ៏ស្រស់ស្អាត និងប៉មស្រួចៗរបស់វិហារពីលើដំបូល។"
+                "សួនច្បារជុំវិញវា គឺជាកន្លែងដែល Martin Luther ត្រូវបានសួរចម្លើយនៅមុខអធិរាជ ក្នុងខែមេសា ឆ្នាំ 1521។ ក្នុងរូបថតរបស់ខ្ញុំ៖ មុខអគារថ្មភក់រាងកោង ទ្វារដែកខ្មៅ និងចង្កៀងដ៏ស្រស់ស្អាត និងប៉មស្រួចៗរបស់វិហារពីលើដំបូល។ ព្រមទាំងមុខអគារ Heylshof ថ្មភក់ក្រហមនៅខាងក្រោយទ្វារដែកក្បាច់ ជាមួយប៉មវិហារធំ Worms លេចឡើងពីក្រោយនៅថ្ងៃមេឃស្រទំ។"
               ],
               "src": "Worms Tourist Information (worms-erleben.de); City of Worms (worms.de); Rheinhessen Tourism; Wikipedia"
             },
@@ -2634,13 +2922,13 @@
           "km": "ទីក្រុង Rüdesheim am Rhein",
           "region": "Hesse, Germany",
           "col": 4,
-          "intro": "Rüdesheim, the wine town on the Rhine opposite Bingen, on a summer evening.",
-          "introkm": "Rüdesheim ទីក្រុងស្រាទំពាំងបាយជូរនៅមាត់ទន្លេរ៉ាំង ទល់មុខ Bingen នៅល្ងាចរដូវក្តៅ។",
+          "intro": "Rüdesheim am Rhein, the wine town opposite Bingen: the old town and St. Jakobus, the Niederwald Monument and wide views over the Rhine.",
+          "introkm": "Rüdesheim am Rhein ទីក្រុងស្រាទំពាំងបាយជូរទល់មុខ Bingen៖ ទីក្រុងចាស់ និងវិហារ St. Jakobus វិមាន Niederwald និងទេសភាពធំទូលាយលើទន្លេ Rhine។",
           "places": [
             {
               "key": "oldtown",
               "slug": "ruedesheim-old-town-evening",
-              "n": 2,
+              "n": 4,
               "name": "Rüdesheim Old Town in the Evening",
               "km": "ទីក្រុងចាស់ Rüdesheim ពេលល្ងាច",
               "sub": "Kirchstraße · summer evening",
@@ -2654,13 +2942,112 @@
               ],
               "d": [
                 "Rüdesheim am Rhein is a wine town in the Rhine valley, part of the UNESCO Upper Middle Rhine Valley. Hotel Trapp stands on the Kirchstraße in the heart of the old town.",
-                "In my photographs, on a summer evening: the dark silhouette of the hotel with its onion-domed turret against a sky of little white clouds, and the street with its hanging hotel signs, flower baskets and slate roofs."
+                "In my photographs, on a summer evening: the dark silhouette of the hotel with its onion-domed turret against a sky of little white clouds, and the street with its hanging hotel signs, flower baskets and slate roofs. And by day: the cobbled Oberstraße with yellow houses, a black-and-white half-timbered house with green awnings and painted panels, and the onion-domed tower of St. Jakobus at the end of the street."
               ],
               "dk": [
                 "Rüdesheim am Rhein ជាទីក្រុងស្រាទំពាំងបាយជូរក្នុងជ្រលងទន្លេរ៉ាំង ដែលជាផ្នែកនៃបេតិកភណ្ឌ UNESCO ជ្រលងទន្លេរ៉ាំងកណ្តាលខាងលើ។ Hotel Trapp ស្ថិតនៅផ្លូវ Kirchstraße ចំកណ្តាលទីក្រុងចាស់។",
-                "ក្នុងរូបថតរបស់ខ្ញុំ នៅល្ងាចរដូវក្តៅ៖ ស្រមោលខ្មៅនៃសណ្ឋាគារដែលមានប៉មតូចរាងខ្ទឹម នៅក្រោមមេឃដែលមានពពកសតូចៗ និងផ្លូវដែលមានស្លាកសណ្ឋាគារព្យួរ កន្ត្រកផ្កា និងដំបូលថ្មប៉ៃ។"
+                "ក្នុងរូបថតរបស់ខ្ញុំ នៅល្ងាចរដូវក្តៅ៖ ស្រមោលខ្មៅនៃសណ្ឋាគារដែលមានប៉មតូចរាងខ្ទឹម នៅក្រោមមេឃដែលមានពពកសតូចៗ និងផ្លូវដែលមានស្លាកសណ្ឋាគារព្យួរ កន្ត្រកផ្កា និងដំបូលថ្មប៉ៃ។ និងពេលថ្ងៃ៖ ផ្លូវក្រាលថ្ម Oberstraße ដែលមានផ្ទះពណ៌លឿង ផ្ទះឈើពណ៌ខ្មៅសដែលមានដំបូលក្រណាត់ពណ៌បៃតង និងផ្ទាំងគំនូរ និងប៉មរាងខ្ទឹមនៃវិហារ St. Jakobus នៅចុងផ្លូវ។"
               ],
               "src": "Rüdesheim tourism (ruedesheim.de)"
+            },
+            {
+              "key": "niederwald",
+              "slug": "niederwald-monument",
+              "n": 5,
+              "name": "Niederwald Monument",
+              "km": "វិមាន Niederwalddenkmal",
+              "sub": "1877–1883 · 38 m",
+              "short": "The great bronze Germania high above Rüdesheim, with angels of war and peace and long reliefs.",
+              "shortkm": "រូបសំណាកសំរិទ្ធ Germania ដ៏ធំពីលើ Rüdesheim ជាមួយទេវតាសង្គ្រាម និងសន្តិភាព និងចម្លាក់វែងៗ។",
+              "facts": [
+                [
+                  "Built",
+                  "1877–1883"
+                ],
+                [
+                  "Height",
+                  "38 m"
+                ],
+                [
+                  "Germania figure",
+                  "About 12 m"
+                ],
+                [
+                  "Sculptor",
+                  "Johannes Schilling"
+                ]
+              ],
+              "d": [
+                "The Niederwald Monument stands on the edge of the forest above Rüdesheim. It was built between 1877 and 1883 to plans by the sculptor Johannes Schilling and the architect Karl Weißbach, to commemorate the founding of the German Empire in 1871 after the Franco-Prussian War. The whole monument is 38 metres high, and the figure of Germania at the top, about 12 metres tall, holds the imperial crown and sword. It was inaugurated on 28 September 1883.",
+                "In my photographs, on a cloudy summer day: the front with Germania raising the crown, the great relief of soldiers and princes, and below it the figures of the Rhine and Moselle; the angel of peace with an olive branch and a horn of plenty; Germania from behind with her sword and eagle throne; and the tall stone pedestal rising between dark trees."
+              ],
+              "dk": [
+                "វិមាន Niederwald ឈរនៅមាត់ព្រៃពីលើ Rüdesheim។ វាត្រូវបានសាងសង់ចន្លោះឆ្នាំ 1877 ដល់ 1883 តាមប្លង់របស់ជាងចម្លាក់ Johannes Schilling និងស្ថាបត្យករ Karl Weißbach ដើម្បីរំលឹកការបង្កើតចក្រភពអាល្លឺម៉ង់នៅឆ្នាំ 1871 បន្ទាប់ពីសង្គ្រាមបារាំង-ព្រុស្ស៊ី។ វិមានទាំងមូលខ្ពស់ 38 ម៉ែត្រ ហើយរូប Germania នៅលើកំពូល ខ្ពស់ប្រហែល 12 ម៉ែត្រ កាន់មកុដ និងដាវអធិរាជ។ វាត្រូវបានសម្ពោធនៅថ្ងៃទី 28 ខែកញ្ញា ឆ្នាំ 1883។",
+                "ក្នុងរូបថតរបស់ខ្ញុំ នៅថ្ងៃរដូវក្តៅមានពពក៖ ផ្នែកខាងមុខដែល Germania លើកមកុដ ចម្លាក់ធំនៃទាហាន និងព្រះអង្គម្ចាស់ និងនៅខាងក្រោមរូបទន្លេ Rhine និង Moselle ទេវតាសន្តិភាពកាន់មែកអូលីវ និងស្នែងសម្បូរបែប Germania មើលពីខាងក្រោយជាមួយដាវ និងបល្ល័ង្កឥន្ទ្រី និងជើងថ្មខ្ពស់លេចឡើងនៅចន្លោះដើមឈើខ្មៅ។"
+              ],
+              "src": "Schlösser und Gärten Hessen; ruedesheim.de; Wikipedia (Niederwalddenkmal, Rüdesheim, St. Jakobus); Rheinsteig"
+            },
+            {
+              "key": "views",
+              "slug": "views-over-the-rhine-ruedesheim",
+              "n": 6,
+              "name": "Views over the Rhine",
+              "km": "ទេសភាពលើទន្លេ Rhine",
+              "sub": "From the Niederwald and the vineyards",
+              "short": "Rüdesheim, its river cruise ships, wooded islands and Bingen across the Rhine, seen from the vineyards above.",
+              "shortkm": "Rüdesheim កប៉ាល់ទេសចរណ៍ កោះព្រៃ និង Bingen នៅត្រើយម្ខាងទន្លេ Rhine មើលពីចម្ការទំពាំងបាយជូរខាងលើ។",
+              "facts": [
+                [
+                  "Boosenburg",
+                  "12th-century keep"
+                ],
+                [
+                  "Across the river",
+                  "Bingen am Rhein"
+                ]
+              ],
+              "d": [
+                "From the terrace of the Niederwald Monument and the vineyard paths below it, the Rhine opens wide, with long wooded islands, the roofs of Rüdesheim and Bingen on the far bank. In the town stands the Boosenburg, a castle from the 12th century whose tall stone keep survives beside a Gothic Revival villa.",
+                "In my photographs, under heavy summer clouds: the river and its islands stretching to the horizon, a row of white river cruise ships moored along the quay, the old town with its church tower and castle keeps among the vines, the Boosenburg keep behind its pink-and-white villa, and Bingen spread over the hill across the water."
+              ],
+              "dk": [
+                "ពីរាននៃវិមាន Niederwald និងផ្លូវតាមចម្ការទំពាំងបាយជូរខាងក្រោម ទន្លេ Rhine បើកទូលាយ ជាមួយកោះព្រៃវែងៗ ដំបូលផ្ទះនៃ Rüdesheim និង Bingen នៅត្រើយម្ខាង។ នៅក្នុងទីក្រុងមាន Boosenburg ជាប្រាសាទពីសតវត្សទី 12 ដែលប៉មថ្មខ្ពស់របស់វានៅសល់ក្បែរវីឡាបែប Gothic Revival។",
+                "ក្នុងរូបថតរបស់ខ្ញុំ នៅក្រោមពពករដូវក្តៅក្រាស់៖ ទន្លេ និងកោះរបស់វាលាតសន្ធឹងដល់ជើងមេឃ ជួរកប៉ាល់ទេសចរណ៍ពណ៌សចតតាមមាត់ទន្លេ ទីក្រុងចាស់ជាមួយប៉មវិហារ និងប៉មប្រាសាទនៅក្នុងចំណោមចម្ការទំពាំងបាយជូរ ប៉ម Boosenburg នៅខាងក្រោយវីឡាពណ៌ផ្កាឈូកស និង Bingen លាតសន្ធឹងលើភ្នំឆ្លងទឹក។"
+              ],
+              "src": "Schlösser und Gärten Hessen; ruedesheim.de; Wikipedia (Niederwalddenkmal, Rüdesheim, St. Jakobus); Rheinsteig"
+            },
+            {
+              "key": "jakobus",
+              "slug": "st-jakobus-church",
+              "n": 2,
+              "name": "St. Jakobus Church",
+              "km": "វិហារ St. Jakobus",
+              "sub": "Market square · around 1400",
+              "short": "The parish church on the market square, with its onion-domed tower in red and white.",
+              "shortkm": "វិហារព្រះសហគមន៍នៅទីលានផ្សារ ដែលមានប៉មរាងខ្ទឹមពណ៌ក្រហម និងស។",
+              "facts": [
+                [
+                  "Built",
+                  "14th – early 15th century"
+                ],
+                [
+                  "Destroyed",
+                  "25 November 1944"
+                ],
+                [
+                  "Restored",
+                  "1984/85"
+                ]
+              ],
+              "d": [
+                "The Church of St. James stands on the market square of Rüdesheim. It dates from the 14th or early 15th century and is said to have been founded by the knight Johann Brömser; the weather vane with a crescent moon and star recalls the crusades he took part in. The church was almost completely destroyed in 1944 and rebuilt.",
+                "In my photographs: the slate onion dome with its red-and-white lantern and golden ball, framed by the green branches of a pollarded plane tree under a blue sky, and the tall white tower with its clock seen down a narrow cobbled lane."
+              ],
+              "dk": [
+                "វិហារ St. Jakobus ស្ថិតនៅទីលានផ្សារ Rüdesheim។ វាមានតាំងពីសតវត្សទី 14 ឬដើមសតវត្សទី 15 ហើយគេនិយាយថាត្រូវបានបង្កើតដោយអ្នកចម្បាំង Johann Brömser។ ស្លាកខ្យល់ដែលមានព្រះចន្ទសម្រាប់ និងផ្កាយរំលឹកដល់បូជនីយកិច្ចដែលគាត់បានចូលរួម។ វិហារត្រូវបានបំផ្លាញស្ទើរតែទាំងស្រុងនៅឆ្នាំ 1944 ហើយត្រូវបានសាងសង់ឡើងវិញ។",
+                "ក្នុងរូបថតរបស់ខ្ញុំ៖ ដំបូលរាងខ្ទឹមថ្មរអិលដែលមានប៉មតូចពណ៌ក្រហមស និងបាល់ពណ៌មាស ព័ទ្ធដោយមែកបៃតងនៃដើម plane នៅក្រោមមេឃខៀវ និងប៉មពណ៌សខ្ពស់ដែលមាននាឡិកា មើលតាមផ្លូវតូចក្រាលថ្ម។"
+              ],
+              "src": "Schlösser und Gärten Hessen; ruedesheim.de; Wikipedia (Niederwalddenkmal, Rüdesheim, St. Jakobus); Rheinsteig"
             }
           ]
         },
