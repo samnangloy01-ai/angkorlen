@@ -1603,6 +1603,263 @@
               "src": "Koblenz Tourism (visit-koblenz.de); UNESCO Upper Middle Rhine Valley; Wikipedia"
             }
           ]
+        },
+        {
+          "key": "frankfurt",
+          "name": "Frankfurt",
+          "km": "ទីក្រុង Frankfurt",
+          "region": "Hesse, Germany",
+          "col": 3,
+          "intro": "Frankfurt on a December night: the Römer with its giant Christmas tree, the Gothic cathedral where emperors were crowned, the rebuilt old town, the Alte Oper and the glowing towers of the banking district.",
+          "introkm": "Frankfurt នៅយប់ខែធ្នូ៖ សាលាក្រុង Römer ជាមួយដើមណូអែលដ៏ធំ វិហារ Gothic ដែលអធិរាជធ្លាប់គ្រងរាជ្យ ទីក្រុងចាស់ដែលសាងសង់ឡើងវិញ សាលអូប៉េរ៉ា Alte Oper និងអគារខ្ពស់ៗភ្លឺនៃតំបន់ធនាគារ។",
+          "places": [
+            {
+              "key": "roemer",
+              "slug": "roemer-city-hall-at-christmas",
+              "n": 7,
+              "name": "Römer City Hall at Christmas",
+              "km": "សាលាក្រុង Römer ពេលបុណ្យណូអែល",
+              "sub": "City hall since 1405 · Römerberg",
+              "short": "Frankfurt's stepped-gable city hall at night, with the giant Christmas tree on the Römerberg.",
+              "shortkm": "សាលាក្រុងដំបូលជណ្តើររបស់ Frankfurt ពេលយប់ ជាមួយដើមណូអែលដ៏ធំនៅលើទីលាន Römerberg។",
+              "facts": [
+                [
+                  "City hall since",
+                  "1405"
+                ],
+                [
+                  "Square",
+                  "Römerberg"
+                ]
+              ],
+              "d": [
+                "The Römer has been Frankfurt's city hall since 1405, when the city council bought two merchant houses, 'Zum Römer' and 'Zum Goldenen Schwan'. The real Römer is only the middle one of the three houses with stepped gables; the whole complex now carries its name. Upstairs is the Emperors' Hall, where newly crowned emperors once held their banquets.",
+                "The old town was destroyed by bombing in March 1944, and the Römer was rebuilt after the war. In December the Römerberg square in front of it holds Frankfurt's Christmas market.",
+                "In my photographs, taken on a December night: the giant Christmas tree with its yellow star in front of the three stepped gables, the balcony with statues of emperors and flags, and the gabled houses beside the Römer with their patterned fronts and a golden dome behind. Also: a close view of the Römer front with its clock, golden eagle and statues of emperors, and the whole row with the Christmas tree beside it."
+              ],
+              "dk": [
+                "Römer ជាសាលាក្រុង Frankfurt តាំងពីឆ្នាំ 1405 នៅពេលក្រុមប្រឹក្សាទីក្រុងបានទិញផ្ទះឈ្មួញពីរ គឺ 'Zum Römer' និង 'Zum Goldenen Schwan'។ Römer ពិតប្រាកដគឺមានតែផ្ទះកណ្តាលនៃផ្ទះបីដែលមានដំបូលជណ្តើរ ប៉ុន្តែឥឡូវអគារទាំងមូលហៅតាមឈ្មោះនេះ។ នៅជាន់ខាងលើមានសាល Emperors' Hall ដែលអធិរាជទើបឡើងគ្រងរាជ្យធ្លាប់ធ្វើពិធីជប់លៀង។",
+                "ទីក្រុងចាស់ត្រូវបានបំផ្លាញដោយការទម្លាក់គ្រាប់បែកនៅខែមីនា ឆ្នាំ 1944 ហើយ Römer ត្រូវបានសាងសង់ឡើងវិញក្រោយសង្គ្រាម។ នៅខែធ្នូ ទីលាន Römerberg ខាងមុខវា មានផ្សារណូអែលរបស់ Frankfurt។",
+                "ក្នុងរូបថតរបស់ខ្ញុំ ដែលថតនៅយប់ខែធ្នូ៖ ដើមណូអែលដ៏ធំដែលមានផ្កាយពណ៌លឿង នៅមុខដំបូលជណ្តើរទាំងបី រានហាលដែលមានរូបសំណាកអធិរាជ និងទង់ជាតិ និងផ្ទះដំបូលស្រួចក្បែរ Römer ដែលមានក្បាច់លម្អនៅខាងមុខ និងលំពែងពណ៌មាសនៅខាងក្រោយ។ ព្រមទាំងរូបជិតនៃមុខ Römer ដែលមាននាឡិកា ឥន្ទ្រីពណ៌មាស និងរូបសំណាកអធិរាជ និងជួរអគារទាំងមូលជាមួយដើមណូអែលនៅក្បែរ។"
+              ],
+              "src": "City of Frankfurt (frankfurt.de); Visit Frankfurt; Wikipedia"
+            },
+            {
+              "key": "rathaus",
+              "slug": "new-town-hall-and-ratskeller",
+              "n": 5,
+              "name": "New Town Hall and Ratskeller",
+              "km": "សាលាក្រុងថ្មី និង Ratskeller",
+              "sub": "Römer extension · 1900–1908",
+              "short": "The ornate red-sandstone wing of the city hall, with carved statues, curved gables and the Ratskeller.",
+              "shortkm": "ស្លាបសាលាក្រុងថ្មភក់ក្រហមដ៏ស្រស់ស្អាត ដែលមានរូបសំណាកឆ្លាក់ ដំបូលកោង និង Ratskeller។",
+              "facts": [
+                [
+                  "Built",
+                  "1900–1908"
+                ],
+                [
+                  "Architects",
+                  "Franz von Hoven, Ludwig Neher"
+                ]
+              ],
+              "d": [
+                "Between 1900 and 1908 the city hall was greatly enlarged behind the old Römer, to designs by Franz von Hoven and Ludwig Neher. The new wings stand on both sides of Bethmannstraße and are joined by a covered arched bridge that people call the Bridge of Sighs, after the one in Venice.",
+                "In my photographs, taken at night: the tall red-sandstone front with curved Renaissance-style gables, statues in niches and on the rooftops, the round white corner tower, the word 'Ratskeller' over the arches, and the lit archway beneath the bridge."
+              ],
+              "dk": [
+                "ចន្លោះឆ្នាំ 1900 ដល់ 1908 សាលាក្រុងត្រូវបានពង្រីកយ៉ាងធំនៅពីក្រោយ Römer ចាស់ តាមការរចនារបស់ Franz von Hoven និង Ludwig Neher។ ស្លាបថ្មីៗឈរនៅសងខាងផ្លូវ Bethmannstraße ហើយភ្ជាប់គ្នាដោយស្ពានធ្នូមានដំបូល ដែលគេហៅថា ស្ពានដកដង្ហើមធំ (Bridge of Sighs) តាមឈ្មោះស្ពាននៅ Venice។",
+                "ក្នុងរូបថតរបស់ខ្ញុំ ដែលថតពេលយប់៖ មុខអគារថ្មភក់ក្រហមខ្ពស់ ដែលមានដំបូលកោងបែប Renaissance រូបសំណាកក្នុងរន្ធជញ្ជាំង និងលើដំបូល ប៉មជ្រុងរាងមូលពណ៌ស ពាក្យ 'Ratskeller' ពីលើធ្នូ និងច្រកធ្នូភ្លឺនៅក្រោមស្ពាន។"
+              ],
+              "src": "City of Frankfurt (frankfurt.de); Visit Frankfurt; Wikipedia"
+            },
+            {
+              "key": "dom",
+              "slug": "frankfurt-cathedral",
+              "n": 3,
+              "name": "Frankfurt Cathedral (Kaiserdom)",
+              "km": "វិហារ Frankfurt (Kaiserdom)",
+              "sub": "St. Bartholomew · 95 m tower",
+              "short": "The Gothic Imperial Cathedral of St. Bartholomew, its 95-metre tower lit up at night.",
+              "shortkm": "វិហារអធិរាជ St. Bartholomew បែប Gothic ដែលមានប៉មខ្ពស់ 95 ម៉ែត្រ បំភ្លឺនៅពេលយប់។",
+              "facts": [
+                [
+                  "Tower",
+                  "95 m"
+                ],
+                [
+                  "Coronations",
+                  "1562–1792"
+                ],
+                [
+                  "Rebuilt",
+                  "After the fire of 1867"
+                ]
+              ],
+              "d": [
+                "The Imperial Cathedral of St. Bartholomew was never the seat of a bishop, but it was the election and coronation church of the Holy Roman Empire. From 1356 kings were elected here, and from 1562 to 1792 ten emperors were crowned in front of its altar.",
+                "Work on the Gothic nave began in 1260 and the west tower in 1415. After a great fire in 1867 the tower was finally given its spire, rising to 95 metres. The church was rebuilt again after the bombing of 1944.",
+                "In my photographs, taken at night: the tall red-sandstone tower glowing with orange light in its great windows, the doorway below it, and a carved Gothic arch with the crucifixion and kneeling figures behind a protective net."
+              ],
+              "dk": [
+                "វិហារអធិរាជ St. Bartholomew មិនដែលជាទីស្នាក់ការរបស់ប៊ីស្សពទេ ប៉ុន្តែវាជាវិហារសម្រាប់បោះឆ្នោត និងគ្រងរាជ្យនៃចក្រភពរ៉ូម៉ាំងបរិសុទ្ធ។ ចាប់ពីឆ្នាំ 1356 ស្តេចត្រូវបានបោះឆ្នោតជ្រើសរើសនៅទីនេះ ហើយពីឆ្នាំ 1562 ដល់ 1792 អធិរាជដប់អង្គបានគ្រងរាជ្យនៅមុខអាសនៈរបស់វា។",
+                "ការសាងសង់សាលវិហារ Gothic បានចាប់ផ្តើមនៅឆ្នាំ 1260 ហើយប៉មខាងលិចនៅឆ្នាំ 1415។ ក្រោយអគ្គិភ័យធំនៅឆ្នាំ 1867 ប៉មនេះទើបទទួលបានកំពូលស្រួច ខ្ពស់ 95 ម៉ែត្រ។ វិហារត្រូវបានសាងសង់ឡើងវិញម្តងទៀត ក្រោយការទម្លាក់គ្រាប់បែកឆ្នាំ 1944។",
+                "ក្នុងរូបថតរបស់ខ្ញុំ ដែលថតពេលយប់៖ ប៉មថ្មភក់ក្រហមខ្ពស់ ដែលមានពន្លឺពណ៌ទឹកក្រូចនៅបង្អួចធំៗ ទ្វារចូលខាងក្រោម និងធ្នូ Gothic ឆ្លាក់រូបព្រះយេស៊ូវជាប់ឈើឆ្កាង និងរូបមនុស្សលុតជង្គង់ នៅពីក្រោយសំណាញ់ការពារ។"
+              ],
+              "src": "City of Frankfurt (frankfurt.de); Visit Frankfurt; Wikipedia"
+            },
+            {
+              "key": "nikolai",
+              "slug": "old-st-nicholas-church",
+              "n": 2,
+              "name": "Old St. Nicholas Church",
+              "km": "វិហារចាស់ St. Nicholas",
+              "sub": "Alte Nikolaikirche · Römerberg",
+              "short": "The small red-and-white Gothic church with a green spire on the Römerberg.",
+              "shortkm": "វិហារ Gothic តូចពណ៌ក្រហម និងស ដែលមានកំពូលពណ៌បៃតង នៅលើទីលាន Römerberg។",
+              "facts": [
+                [
+                  "First mentioned",
+                  "1264"
+                ],
+                [
+                  "Carillon",
+                  "47 bells"
+                ]
+              ],
+              "d": [
+                "The Old St. Nicholas Church stands on the south side of the Römerberg. The early Gothic church was first mentioned in 1264 but is older, and from 1290 it served as the chapel of the imperial court. It was one of the very few old buildings in central Frankfurt that survived the bombing of the Second World War almost intact.",
+                "Its tower holds a carillon of 47 bells. In my photographs, taken at night: the slim red-and-white tower with its green copper spire, the steep dark roof with small dormers, and the half-timbered houses beside it."
+              ],
+              "dk": [
+                "វិហារចាស់ St. Nicholas ឈរនៅខាងត្បូងទីលាន Römerberg។ វិហារ Gothic ដំបូងនេះត្រូវបានលើកឡើងដំបូងនៅឆ្នាំ 1264 ប៉ុន្តែវាចាស់ជាងនេះ ហើយចាប់ពីឆ្នាំ 1290 វាធ្លាប់ជាវិហារតូចរបស់តុលាការអធិរាជ។ វាជាអគារចាស់មួយក្នុងចំណោមអគារតិចតួចបំផុតនៅកណ្តាល Frankfurt ដែលរួចផុតពីការទម្លាក់គ្រាប់បែកក្នុងសង្គ្រាមលោកលើកទីពីរ ស្ទើរតែគ្មានការខូចខាត។",
+                "ប៉មរបស់វាមានកណ្តឹងតន្ត្រី 47 គ្រាប់។ ក្នុងរូបថតរបស់ខ្ញុំ ដែលថតពេលយប់៖ ប៉មស្តើងពណ៌ក្រហម និងស ដែលមានកំពូលស្ពាន់ពណ៌បៃតង ដំបូលខ្មៅចោត ដែលមានបង្អួចតូចៗ និងផ្ទះឈើឆ្លាក់ក្បែរវា។"
+              ],
+              "src": "City of Frankfurt (frankfurt.de); Visit Frankfurt; Wikipedia"
+            },
+            {
+              "key": "ostzeile",
+              "slug": "roemerberg-half-timbered-houses",
+              "n": 4,
+              "name": "Römerberg Half-Timbered Houses",
+              "km": "ផ្ទះឈើឆ្លាក់នៅ Römerberg",
+              "sub": "Ostzeile · rebuilt 1981–1983",
+              "short": "The row of tall half-timbered houses on the east side of the Römerberg, lit up at night.",
+              "shortkm": "ជួរផ្ទះឈើឆ្លាក់ខ្ពស់ៗ នៅខាងកើតទីលាន Römerberg បំភ្លឺពេលយប់។",
+              "facts": [
+                [
+                  "Rebuilt",
+                  "1981–1983"
+                ],
+                [
+                  "Where",
+                  "East side of the Römerberg"
+                ]
+              ],
+              "d": [
+                "Across the square from the Römer stands the Ostzeile, the 'east row' of half-timbered houses. The originals from the 15th and 16th centuries were destroyed in the bombing of March 1944. They were rebuilt between 1981 and 1983, following the historic models.",
+                "In my photographs, taken at night: the steep gables with red and black timber patterns, the shop windows glowing at street level, and the old street lamps on the cobbled square. Also: the wide square with the Fountain of Justice, the Old St. Nicholas Church and a banner for the Christmas market."
+              ],
+              "dk": [
+                "ទល់មុខ Römer ឆ្លងទីលាន គឺ Ostzeile ដែលជា 'ជួរខាងកើត' នៃផ្ទះឈើឆ្លាក់។ ផ្ទះដើមពីសតវត្សទី 15 និង 16 ត្រូវបានបំផ្លាញក្នុងការទម្លាក់គ្រាប់បែកខែមីនា ឆ្នាំ 1944។ ពួកវាត្រូវបានសាងសង់ឡើងវិញចន្លោះឆ្នាំ 1981 ដល់ 1983 តាមគំរូប្រវត្តិសាស្ត្រ។",
+                "ក្នុងរូបថតរបស់ខ្ញុំ ដែលថតពេលយប់៖ ដំបូលស្រួចចោតដែលមានលំនាំឈើពណ៌ក្រហម និងខ្មៅ បង្អួចហាងភ្លឺនៅជាន់ផ្ទាល់ដី និងចង្កៀងផ្លូវចាស់ៗនៅលើទីលានក្រាលថ្ម។ ព្រមទាំងទីលានធំដែលមានក្បាលទឹកយុត្តិធម៌ វិហារចាស់ St. Nicholas និងផ្ទាំងផ្សព្វផ្សាយផ្សារណូអែល។"
+              ],
+              "src": "City of Frankfurt (frankfurt.de); Visit Frankfurt; Wikipedia"
+            },
+            {
+              "key": "huehnermarkt",
+              "slug": "huehnermarkt-new-old-town",
+              "n": 2,
+              "name": "Hühnermarkt in the New Old Town",
+              "km": "Hühnermarkt ក្នុងទីក្រុងចាស់ថ្មី",
+              "sub": "Dom-Römer quarter · opened 2018",
+              "short": "The little square at the heart of the rebuilt old town, with the Stoltze Fountain and a Christmas tree.",
+              "shortkm": "ទីលានតូចនៅបេះដូងនៃទីក្រុងចាស់ដែលសាងសង់ឡើងវិញ ដែលមានក្បាលទឹក Stoltze និងដើមណូអែល។",
+              "facts": [
+                [
+                  "Rebuilt",
+                  "2012–2018"
+                ],
+                [
+                  "Fountain",
+                  "Friedrich Stoltze"
+                ]
+              ],
+              "d": [
+                "Between the cathedral and the Römerberg, the old town destroyed in 1944 was rebuilt from 2012 to 2018 as the Dom-Römer quarter, known as the New Old Town. It has 15 careful reconstructions of historic houses and 20 new buildings in the traditional style.",
+                "The Hühnermarkt is its central square. The fountain with the bronze bust honours the Frankfurt poet and satirist Friedrich Stoltze; it returned to this square in 2017. In my photographs, taken at night: the fountain and a lit Christmas tree, the pastel house fronts, the Haus zur Flechte, and the Struwwelpeter Museum on the corner."
+              ],
+              "dk": [
+                "ចន្លោះវិហារ និងទីលាន Römerberg ទីក្រុងចាស់ដែលត្រូវបានបំផ្លាញនៅឆ្នាំ 1944 ត្រូវបានសាងសង់ឡើងវិញពីឆ្នាំ 2012 ដល់ 2018 ជាសង្កាត់ Dom-Römer ដែលគេស្គាល់ថាជាទីក្រុងចាស់ថ្មី។ វាមានផ្ទះប្រវត្តិសាស្ត្រ 15 ខ្នងដែលសាងសង់ឡើងវិញយ៉ាងយកចិត្តទុកដាក់ និងអគារថ្មី 20 ក្នុងរចនាបថប្រពៃណី។",
+                "Hühnermarkt ជាទីលានកណ្តាលរបស់វា។ ក្បាលទឹកដែលមានរូបសំណាកក្បាលសំរិទ្ធ គោរពដល់កវី និងអ្នកនិពន្ធបែបកំប្លែង Friedrich Stoltze នៃ Frankfurt ហើយវាបានត្រឡប់មកទីលាននេះវិញនៅឆ្នាំ 2017។ ក្នុងរូបថតរបស់ខ្ញុំ ដែលថតពេលយប់៖ ក្បាលទឹក និងដើមណូអែលភ្លឺ មុខផ្ទះពណ៌ស្រាលៗ ផ្ទះ Haus zur Flechte និងសារមន្ទីរ Struwwelpeter នៅជ្រុងផ្លូវ។"
+              ],
+              "src": "City of Frankfurt (frankfurt.de); Visit Frankfurt; Wikipedia"
+            },
+            {
+              "key": "alteoper",
+              "slug": "alte-oper-at-christmas",
+              "n": 4,
+              "name": "Alte Oper at Christmas",
+              "km": "សាលអូប៉េរ៉ាចាស់ Alte Oper ពេលបុណ្យណូអែល",
+              "sub": "Opened 1880 · reopened 1981",
+              "short": "Frankfurt's grand old opera house glowing at night, with two lit Christmas trees at its doors.",
+              "shortkm": "សាលអូប៉េរ៉ាចាស់ដ៏ធំរបស់ Frankfurt ភ្លឺពេលយប់ ជាមួយដើមណូអែលភ្លឺពីរនៅមុខទ្វារ។",
+              "facts": [
+                [
+                  "Opened",
+                  "20 October 1880"
+                ],
+                [
+                  "Reopened",
+                  "28 August 1981"
+                ],
+                [
+                  "Architect",
+                  "Richard Lucae"
+                ]
+              ],
+              "d": [
+                "The Alte Oper was designed by the Berlin architect Richard Lucae, paid for by Frankfurt's citizens, and opened on 20 October 1880. The frieze carries the words 'Dem Wahren Schönen Guten', 'To the true, the beautiful, the good'.",
+                "It burned out in an air raid in March 1944 and stood for decades as a ruin. It was rebuilt as a concert hall and reopened on 28 August 1981 with Mahler's Eighth Symphony.",
+                "In my photographs, taken on a December night: the bright stone front with its statues and golden figures on the roof, two lit Christmas trees by the entrance, old lamp posts, and the round fountain on the Opernplatz. The last photo is me in front of it."
+              ],
+              "dk": [
+                "Alte Oper ត្រូវបានរចនាដោយស្ថាបត្យករ Richard Lucae មកពី Berlin បង់ថ្លៃដោយប្រជាពលរដ្ឋ Frankfurt និងបើកនៅថ្ងៃទី 20 ខែតុលា ឆ្នាំ 1880។ ក្បាច់លម្អខាងលើមានពាក្យ 'Dem Wahren Schönen Guten' មានន័យថា 'ចំពោះសេចក្តីពិត សម្រស់ និងសេចក្តីល្អ'។",
+                "វាត្រូវបានឆេះខ្ទេចក្នុងការវាយប្រហារតាមអាកាសនៅខែមីនា ឆ្នាំ 1944 ហើយនៅជាគំនរបាក់បែកអស់រាប់ទសវត្ស។ វាត្រូវបានសាងសង់ឡើងវិញជាសាលប្រគុំតន្ត្រី ហើយបើកឡើងវិញនៅថ្ងៃទី 28 ខែសីហា ឆ្នាំ 1981 ជាមួយ Symphony ទីប្រាំបីរបស់ Mahler។",
+                "ក្នុងរូបថតរបស់ខ្ញុំ ដែលថតនៅយប់ខែធ្នូ៖ មុខអគារថ្មភ្លឺ ដែលមានរូបសំណាក និងរូបពណ៌មាសលើដំបូល ដើមណូអែលភ្លឺពីរនៅមុខច្រកចូល ចង្កៀងផ្លូវចាស់ៗ និងក្បាលទឹករាងមូលនៅលើទីលាន Opernplatz។ រូបចុងក្រោយគឺខ្ញុំនៅមុខវា។"
+              ],
+              "src": "City of Frankfurt (frankfurt.de); Visit Frankfurt; Wikipedia"
+            },
+            {
+              "key": "skyline",
+              "slug": "frankfurt-skyline-at-night",
+              "n": 3,
+              "name": "Frankfurt Skyline at Night",
+              "km": "អគារខ្ពស់ៗរបស់ Frankfurt ពេលយប់",
+              "sub": "Banking district · Gutenberg Monument",
+              "short": "The glowing towers of the banking district, with the Commerzbank Tower and the Gutenberg Monument.",
+              "shortkm": "អគារខ្ពស់ៗភ្លឺនៃតំបន់ធនាគារ ជាមួយប៉ម Commerzbank និងវិមាន Gutenberg។",
+              "facts": [
+                [
+                  "Commerzbank Tower",
+                  "259 m, 1997"
+                ],
+                [
+                  "Gutenberg Monument",
+                  "1858"
+                ]
+              ],
+              "d": [
+                "Frankfurt is Germany's banking city, and its towers rise right beside the old town. The Commerzbank Tower, designed by Norman Foster and finished in 1997, is 259 metres tall and the tallest building in Germany.",
+                "In front of it, on the Rossmarkt, stands the Gutenberg Monument of 1858, with Johannes Gutenberg and the printers Johann Fust and Peter Schöffer. In my photographs, taken at night: the Commerzbank Tower lit yellow with a heart in its windows, construction cranes, the monument, and other towers with red warning lights."
+              ],
+              "dk": [
+                "Frankfurt ជាទីក្រុងធនាគាររបស់អាល្លឺម៉ង់ ហើយអគារខ្ពស់ៗរបស់វាឈរនៅក្បែរទីក្រុងចាស់។ ប៉ម Commerzbank ដែលរចនាដោយ Norman Foster ហើយសាងសង់រួចនៅឆ្នាំ 1997 ខ្ពស់ 259 ម៉ែត្រ ហើយជាអគារខ្ពស់ជាងគេនៅអាល្លឺម៉ង់។",
+                "នៅខាងមុខវា លើទីលាន Rossmarkt មានវិមាន Gutenberg ពីឆ្នាំ 1858 ដែលមានរូប Johannes Gutenberg និងអ្នកបោះពុម្ព Johann Fust និង Peter Schöffer។ ក្នុងរូបថតរបស់ខ្ញុំ ដែលថតពេលយប់៖ ប៉ម Commerzbank ភ្លឺពណ៌លឿង មានរូបបេះដូងនៅបង្អួច ស្ទូចសំណង់ វិមាន និងអគារខ្ពស់ៗផ្សេងទៀតដែលមានភ្លើងព្រមានពណ៌ក្រហម។"
+              ],
+              "src": "City of Frankfurt (frankfurt.de); Visit Frankfurt; Wikipedia"
+            }
+          ]
         }
       ]
     },
