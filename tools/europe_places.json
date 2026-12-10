@@ -52,7 +52,7 @@
             {
               "key": "posthoornkerk",
               "slug": "posthoornkerk",
-              "n": 1,
+              "n": 3,
               "name": "Posthoornkerk",
               "km": "វិហារ Posthoornkerk",
               "sub": "Haarlemmerstraat · 1860–1889",
@@ -75,12 +75,12 @@
               "d": [
                 "The Posthoornkerk is a neo-Gothic church on the Haarlemmerstraat. It was the first building in Amsterdam designed by Pierre Cuypers, the architect who later designed Amsterdam Central Station and the Rijksmuseum.",
                 "It was built in two stages: the choir, transept and nave in 1860–1863, and the front with its towers in 1887–1889. It replaced an older hidden Catholic church called De Posthoorn. The church was saved from demolition and is now used for events.",
-                "In my photograph: the Haarlemmerstraat lined with parked bicycles and shops, with the church spires rising above the houses on the right."
+                "In my photograph: the Haarlemmerstraat lined with parked bicycles and shops, with the church spires rising above the houses on the right. Also: the tall brick front of the church with its two slate spires and gold clock, built by Pierre Cuypers (his first church in Amsterdam, 1860–1863, with the front added 1887–1889), and the nearby St. Antonia girls' school of 1895 with its own pointed spires."
               ],
               "dk": [
                 "Posthoornkerk ជាវិហារបែបហ្គោធិកថ្មីនៅលើផ្លូវ Haarlemmerstraat។ វាជាអគារដំបូងគេនៅអាំស្ទែរដាំ ដែលរចនាដោយលោក Pierre Cuypers ជាស្ថាបត្យករដែលក្រោយមកបានរចនាស្ថានីយរថភ្លើងកណ្តាលអាំស្ទែរដាំ និងសារមន្ទីរ Rijksmuseum។",
                 "វាត្រូវបានសាងសង់ជាពីរដំណាក់កាល៖ ផ្នែកខាងក្នុងនៅឆ្នាំ ១៨៦០–១៨៦៣ និងមុខវិហារជាមួយប៉មនៅឆ្នាំ ១៨៨៧–១៨៨៩។ វាជំនួសវិហារកាតូលិកលាក់កំបាំងចាស់មួយឈ្មោះ De Posthoorn។ វិហារនេះត្រូវបានសង្គ្រោះពីការរុះរើ ហើយសព្វថ្ងៃប្រើសម្រាប់កម្មវិធីផ្សេងៗ។",
-                "ក្នុងរូបថតរបស់ខ្ញុំ៖ ផ្លូវ Haarlemmerstraat ដែលមានកង់ចតជាជួរ និងហាងនានា ហើយកំពូលស្រួចនៃវិហារខ្ពស់លើផ្ទះនៅខាងស្តាំ។"
+                "ក្នុងរូបថតរបស់ខ្ញុំ៖ ផ្លូវ Haarlemmerstraat ដែលមានកង់ចតជាជួរ និងហាងនានា ហើយកំពូលស្រួចនៃវិហារខ្ពស់លើផ្ទះនៅខាងស្តាំ។ ព្រមទាំងមុខវិហារឥដ្ឋខ្ពស់ដែលមានកំពូលថ្មប៉ៃពីរ និងនាឡិកាពណ៌មាស ដែលសាងសង់ដោយ Pierre Cuypers (វិហារដំបូងរបស់គាត់នៅ Amsterdam ឆ្នាំ 1860–1863 ហើយមុខវិហារបន្ថែមឆ្នាំ 1887–1889) និងសាលាក្មេងស្រី St. Antonia ពីឆ្នាំ 1895 នៅក្បែរនោះ ដែលមានកំពូលស្រួចផងដែរ។"
               ],
               "src": "I amsterdam, \"Posthoornkerk\"; Stadsherstel Amsterdam; archimon.nl."
             },
@@ -2397,6 +2397,42 @@
                 "នៅខាងមុខវា លើទីលាន Rossmarkt មានវិមាន Gutenberg ពីឆ្នាំ 1858 ដែលមានរូប Johannes Gutenberg និងអ្នកបោះពុម្ព Johann Fust និង Peter Schöffer។ ក្នុងរូបថតរបស់ខ្ញុំ ដែលថតពេលយប់៖ ប៉ម Commerzbank ភ្លឺពណ៌លឿង មានរូបបេះដូងនៅបង្អួច ស្ទូចសំណង់ វិមាន និងអគារខ្ពស់ៗផ្សេងទៀតដែលមានភ្លើងព្រមានពណ៌ក្រហម។"
               ],
               "src": "City of Frankfurt (frankfurt.de); Visit Frankfurt; Wikipedia"
+            }
+          ]
+        },
+        {
+          "key": "ruedesheim",
+          "name": "Rüdesheim am Rhein",
+          "km": "ទីក្រុង Rüdesheim am Rhein",
+          "region": "Hesse, Germany",
+          "col": 4,
+          "intro": "Rüdesheim, the wine town on the Rhine opposite Bingen, on a summer evening.",
+          "introkm": "Rüdesheim ទីក្រុងស្រាទំពាំងបាយជូរនៅមាត់ទន្លេរ៉ាំង ទល់មុខ Bingen នៅល្ងាចរដូវក្តៅ។",
+          "places": [
+            {
+              "key": "oldtown",
+              "slug": "ruedesheim-old-town-evening",
+              "n": 2,
+              "name": "Rüdesheim Old Town in the Evening",
+              "km": "ទីក្រុងចាស់ Rüdesheim ពេលល្ងាច",
+              "sub": "Kirchstraße · summer evening",
+              "short": "The old town street with Hotel Trapp and its onion-domed turret against an evening sky.",
+              "shortkm": "ផ្លូវទីក្រុងចាស់ដែលមាន Hotel Trapp និងប៉មតូចរាងខ្ទឹម នៅក្រោមមេឃពេលល្ងាច។",
+              "facts": [
+                [
+                  "Where",
+                  "Kirchstraße, old town of Rüdesheim"
+                ]
+              ],
+              "d": [
+                "Rüdesheim am Rhein is a wine town in the Rhine valley, part of the UNESCO Upper Middle Rhine Valley. Hotel Trapp stands on the Kirchstraße in the heart of the old town.",
+                "In my photographs, on a summer evening: the dark silhouette of the hotel with its onion-domed turret against a sky of little white clouds, and the street with its hanging hotel signs, flower baskets and slate roofs."
+              ],
+              "dk": [
+                "Rüdesheim am Rhein ជាទីក្រុងស្រាទំពាំងបាយជូរក្នុងជ្រលងទន្លេរ៉ាំង ដែលជាផ្នែកនៃបេតិកភណ្ឌ UNESCO ជ្រលងទន្លេរ៉ាំងកណ្តាលខាងលើ។ Hotel Trapp ស្ថិតនៅផ្លូវ Kirchstraße ចំកណ្តាលទីក្រុងចាស់។",
+                "ក្នុងរូបថតរបស់ខ្ញុំ នៅល្ងាចរដូវក្តៅ៖ ស្រមោលខ្មៅនៃសណ្ឋាគារដែលមានប៉មតូចរាងខ្ទឹម នៅក្រោមមេឃដែលមានពពកសតូចៗ និងផ្លូវដែលមានស្លាកសណ្ឋាគារព្យួរ កន្ត្រកផ្កា និងដំបូលថ្មប៉ៃ។"
+              ],
+              "src": "Rüdesheim tourism (ruedesheim.de)"
             }
           ]
         }
