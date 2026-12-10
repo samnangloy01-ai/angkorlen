@@ -3163,7 +3163,7 @@
           "introkm": "Mainz នៅលើទន្លេ Rhine៖ វិហារធំថ្មភក់ក្រហម និងទីលានផ្សារ វិហារ St. Stephan និង St. Peter ទីក្រុងចាស់ រោងមហោស្រព និងទ្វាររ៉ូម៉ាំង និងប៉មវិហារធំពីលើដំបូលផ្ទះ។",
           "places": [
             {
-              "key": "dom",
+              "key": "cathedral",
               "slug": "mainz-cathedral",
               "n": 11,
               "name": "Mainz Cathedral (St. Martin)",
@@ -3477,7 +3477,7 @@
               "src": "Bistum Mainz; mainz.de; KuLaDig; Deutsche Stiftung Denkmalschutz; Rheinhessen Touristik; Wikipedia"
             },
             {
-              "key": "stolpersteine",
+              "key": "stones",
               "slug": "stolpersteine-memorial-stones",
               "n": 1,
               "free": true,
