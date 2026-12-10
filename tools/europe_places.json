@@ -2140,6 +2140,89 @@
                 "ក្នុងរូបថតរបស់ខ្ញុំ៖ ផ្លូវដើរដែលមានផ្ទះពណ៌ទឹកក្រូច ផ្កាឈូក និងប្រផេះ និងស្លាកហាង ទីលានក្រាលថ្មដែលមានឆ័ត្រហាងកាហ្វេនៅមុខអគារ Baroque ពណ៌ស និងប៉មវិហារ Liebfrauenkirche នៅខាងក្រោយ និងជួរវីឡាចាស់ៗនៅត្រើយម្ខាងទន្លេ នៅក្រោមពពករដូវក្តៅធំៗ។"
               ],
               "src": "Koblenz Tourism (visit-koblenz.de); UNESCO Upper Middle Rhine Valley; Wikipedia"
+            },
+            {
+              "key": "stjosef",
+              "slug": "st-josef-church",
+              "n": 3,
+              "name": "St. Josef Church",
+              "km": "វិហារ St. Josef",
+              "sub": "Neo-Gothic · 1894–1897",
+              "short": "A neo-Gothic church in the southern quarter, with a great rose window and St. Joseph over the door.",
+              "shortkm": "វិហារ neo-Gothic នៅសង្កាត់ខាងត្បូង ដែលមានបង្អួចផ្កាកុលាបធំ និងរូប St. Joseph នៅពីលើទ្វារ។",
+              "facts": [
+                [
+                  "Built",
+                  "1894–1897"
+                ],
+                [
+                  "Tower",
+                  "Over 90 m, the tallest in Koblenz"
+                ]
+              ],
+              "d": [
+                "St. Josef is the Catholic parish church of Koblenz's Southern Quarter, built at the end of the 19th century as the city grew to the south. Its tower, over 90 metres high, is the tallest in the city.",
+                "In my photographs, on a cloudy autumn day: the carved Gothic doorways with iron-worked doors, the great rose window above the main portal, and the statue of St. Joseph holding the Child Jesus over the door."
+              ],
+              "dk": [
+                "St. Josef ជាវិហារកាតូលិកនៃសង្កាត់ខាងត្បូង Koblenz ដែលសាងសង់នៅចុងសតវត្សទី 19 នៅពេលទីក្រុងពង្រីកទៅខាងត្បូង។ ប៉មរបស់វាខ្ពស់ជាង 90 ម៉ែត្រ ជាប៉មខ្ពស់ជាងគេក្នុងទីក្រុង។",
+                "ក្នុងរូបថតរបស់ខ្ញុំ នៅថ្ងៃមានពពករដូវស្លឹកឈើជ្រុះ៖ ទ្វារចូល Gothic ឆ្លាក់ដែលមានទ្វារដែក បង្អួចផ្កាកុលាបធំពីលើទ្វារធំ និងរូបសំណាក St. Joseph កាន់ព្រះយេស៊ូវតូចនៅពីលើទ្វារ។"
+              ],
+              "src": "Koblenz Tourism (visit-koblenz.de); UNESCO Upper Middle Rhine Valley; Wikipedia"
+            },
+            {
+              "key": "oberpost",
+              "slug": "former-imperial-post-directorate",
+              "n": 2,
+              "name": "Former Imperial Post Directorate",
+              "km": "អតីតអគារនាយកដ្ឋានប្រៃសណីយ៍អធិរាជ",
+              "sub": "Friedrich-Ebert-Ring · 1905",
+              "short": "The sandstone post building with its octagonal tower at the corner of Casinostraße.",
+              "shortkm": "អគារប្រៃសណីយ៍ថ្មភក់ដែលមានប៉មប្រាំបីជ្រុង នៅជ្រុងផ្លូវ Casinostraße។",
+              "facts": [
+                [
+                  "Built",
+                  "From 1905"
+                ],
+                [
+                  "Where",
+                  "Friedrich-Ebert-Ring / Casinostraße"
+                ]
+              ],
+              "d": [
+                "The Imperial Post Directorate was built from 1905 on the Friedrich-Ebert-Ring. Its octagonal tower is a landmark of the ring road, together with the Herz-Jesu-Kirche and the Christuskirche, which share the same style.",
+                "In my photographs, on an autumn day: the tall octagonal tower with its balcony and carved coat of arms, the long sandstone front with Gothic windows, and a bronze bust in the garden in front."
+              ],
+              "dk": [
+                "នាយកដ្ឋានប្រៃសណីយ៍អធិរាជ ត្រូវបានសាងសង់ចាប់ពីឆ្នាំ 1905 នៅលើផ្លូវ Friedrich-Ebert-Ring។ ប៉មប្រាំបីជ្រុងរបស់វាជាសញ្ញាសម្គាល់នៃផ្លូវនេះ រួមជាមួយវិហារ Herz-Jesu និង Christuskirche ដែលមានរចនាបថដូចគ្នា។",
+                "ក្នុងរូបថតរបស់ខ្ញុំ នៅថ្ងៃរដូវស្លឹកឈើជ្រុះ៖ ប៉មប្រាំបីជ្រុងខ្ពស់ដែលមានរានហាល និងនិមិត្តសញ្ញាឆ្លាក់ មុខអគារថ្មភក់វែងដែលមានបង្អួច Gothic និងរូបសំណាកក្បាលសំរិទ្ធនៅក្នុងសួនខាងមុខ។"
+              ],
+              "src": "Koblenz Tourism (visit-koblenz.de); UNESCO Upper Middle Rhine Valley; Wikipedia"
+            },
+            {
+              "key": "casinohouses",
+              "slug": "colourful-houses-near-casinostrasse",
+              "n": 2,
+              "name": "Colourful Houses near Casinostraße",
+              "km": "ផ្ទះចម្រុះពណ៌ក្បែរ Casinostraße",
+              "sub": "Koblenz · autumn",
+              "short": "A row of old cream, yellow, red and green houses with slate roofs.",
+              "shortkm": "ជួរផ្ទះចាស់ពណ៌ក្រែម លឿង ក្រហម និងបៃតង ដែលមានដំបូលថ្មប៉ៃ។",
+              "facts": [
+                [
+                  "Where",
+                  "Near Casinostraße, Koblenz"
+                ]
+              ],
+              "d": [
+                "A short walk from Casinostraße stands this row of old houses painted cream, yellow, red and green.",
+                "In my photographs, on a cloudy autumn day: the stone ground floors with arched doors, bay windows, slate roofs with little dormers, and street works in front with red-and-yellow barriers."
+              ],
+              "dk": [
+                "ចម្ងាយដើរបន្តិចពី Casinostraße មានជួរផ្ទះចាស់ៗលាបពណ៌ក្រែម លឿង ក្រហម និងបៃតង។",
+                "ក្នុងរូបថតរបស់ខ្ញុំ នៅថ្ងៃមានពពករដូវស្លឹកឈើជ្រុះ៖ ជាន់ផ្ទាល់ដីធ្វើពីថ្មដែលមានទ្វាររាងធ្នូ បង្អួចលយចេញ ដំបូលថ្មប៉ៃដែលមានបង្អួចតូចៗ និងការដ្ឋានផ្លូវនៅខាងមុខដែលមានរបាំងក្រហមលឿង។"
+              ],
+              "src": "Koblenz Tourism (visit-koblenz.de); UNESCO Upper Middle Rhine Valley; Wikipedia"
             }
           ]
         },
