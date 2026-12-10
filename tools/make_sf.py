@@ -108,12 +108,21 @@ ld={"@context":"https://schema.org","@type":"CollectionPage","name":"San Francis
 _SP={p['key']:p for p in SF}
 assert sorted(k for g in SF_GROUPS for k in g[4])==sorted(_SP)
 SF_BLOCKS=''.join(blk_section(col,'sf-'+sid,kick,title,intro,ik,''.join(blk_card(f"/san-francisco-{_SP[k]['slug']}.html",img(f"sf-{k}-1.jpg",600)[0],_SP[k]['name']+', '+_SP[k].get('city','San Francisco'),_SP[k]['name'],f"{_SP[k]['sub']} · {_SP[k]['n']} photos",_SP[k]['km']) for k in keys)) for col,sid,kick,title,keys,intro,ik in SF_GROUPS)
+
+# Map of the San Francisco sections (owner 2026-12-10: "put the map also in San Francisco like in Europe")
+SF_LL={'golden-gate':[37.8105,-122.4640],'hills':[37.7960,-122.4180],'downtown':[37.7935,-122.4045],'civic-center':[37.7793,-122.4193],
+ 'golden-gate-park':[37.7700,-122.4700],'fruitvale':[37.7750,-122.2240],'berkeley':[37.8719,-122.2585]}
+_sfpts=json.dumps([[SF_LL[sid][0],SF_LL[sid][1],title,'#sf-'+sid,len(keys)] for col,sid,kick,title,keys,intro,ik in SF_GROUPS],ensure_ascii=False)
+SF_MAP=('<style>.eumap{margin:0 0 44px}.eumap h2{font-family:Georgia,serif}#eumap{height:440px;border-radius:18px;border:1px solid #E6DCCB;background:#e8e0d2}.eublk{scroll-margin-top:12px}html{scroll-behavior:smooth}@media(max-width:900px){#eumap{height:320px}}</style>'
+ '<section class="eumap"><h2>Where the photos were taken · ទីតាំងថតរូប</h2><div id="eumap"></div><p class="kmtxt">Tap a pin to jump to that area. · ចុចលើចំណុច ដើម្បីទៅកាន់តំបន់នោះ។</p></section>'
+ '<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.css"><script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.js"></script>'
+ '<script>(function(){var P='+_sfpts+';if(!window.L)return;var m=L.map("eumap",{scrollWheelZoom:false});L.tileLayer("https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png",{maxZoom:18,attribution:"&copy; OpenStreetMap"}).addTo(m);var b=[];P.forEach(function(p){b.push([p[0],p[1]]);L.circleMarker([p[0],p[1]],{radius:8,color:"#b8321c",fillColor:"#C4472B",fillOpacity:.9,weight:2}).addTo(m).bindPopup("<b>"+p[2]+"</b><br>"+p[4]+" places<br><a href=\\""+p[3]+"\\">See photos →</a>")});m.fitBounds(b,{padding:[25,25]})})()</script>')
 out['san-francisco.html']=head('San Francisco Through My Lens – Photos of 15 Places | AngkorLens',hd,SF_URLS[0],img('sf-goldengate-1.jpg',1200)[0],ld)+f'''
 <style>main{{max-width:1500px}}.list{{grid-template-columns:repeat(4,1fr);gap:18px}}.c img{{height:auto;aspect-ratio:4/3}}.c b{{font-size:19px}}
 @media(max-width:900px){{.list{{grid-template-columns:repeat(2,1fr);gap:12px}}.c b{{font-size:16px}}}}</style>
 {HERO_CSS}<p class="crumb"><a href="/">Home</a> › San Francisco</p>
 {hero_html(SF_SLIDES,'San Francisco','<strong>San Francisco Through My Lens</strong> · សាន់ហ្វ្រាន់ស៊ីស្កូ តាមកែវថតរបស់ខ្ញុំ<br>'+str(sum(1 for p in SF if 'city' not in p))+' places in San Francisco, California, photographed by Samnang Loy. Tap a place to see its photos and story in English and Khmer.<br>ចុចលើកន្លែងណាមួយ ដើម្បីមើលរូបថត និងរឿងរ៉ាវជាភាសាអង់គ្លេស និងខ្មែរ។')}
-{BLK_CSS}{SF_BLOCKS}
+{SF_MAP}{BLK_CSS}{SF_BLOCKS}
 <a class="cta" href="/">← Back to AngkorLens</a></main><footer>© AngkorLens · Samnang Loy</footer>{BLK_JS}{HERO_JS}</body></html>'''
 
 exec(open(S+'make_reno.py').read())
