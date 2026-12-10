@@ -2663,6 +2663,108 @@
               "src": "Rüdesheim tourism (ruedesheim.de)"
             }
           ]
+        },
+        {
+          "key": "ludwigshafen",
+          "name": "Ludwigshafen",
+          "km": "ទីក្រុង Ludwigshafen",
+          "region": "Rhineland-Palatinate, Germany",
+          "col": 2,
+          "intro": "Ludwigshafen am Rhein: the surviving tower of the Lutherkirche, the Luther Fountain on Lutherplatz, and the streets that lead to them.",
+          "introkm": "Ludwigshafen am Rhein៖ ប៉មដែលនៅសល់នៃវិហារ Lutherkirche ប្រភពទឹក Luther នៅ Lutherplatz និងផ្លូវដែលនាំទៅកាន់ទីនោះ។",
+          "places": [
+            {
+              "key": "lutherkirche",
+              "slug": "lutherkirche",
+              "n": 6,
+              "name": "Lutherkirche (Luther Church)",
+              "km": "វិហារ Lutherkirche",
+              "sub": "1858–1864 · tower 61 m",
+              "short": "The red sandstone Gothic Revival tower of Ludwigshafen's oldest Protestant church, the only part that survived the war.",
+              "shortkm": "ប៉មថ្មភក់ក្រហមរចនាបថ Gothic Revival នៃវិហារប្រូតេស្តង់ចាស់ជាងគេនៅ Ludwigshafen ដែលជាផ្នែកតែមួយគត់ដែលនៅសល់ក្រោយសង្គ្រាម។",
+              "facts": [
+                [
+                  "Built",
+                  "August 1858 – November 1864"
+                ],
+                [
+                  "Tower",
+                  "About 61 m"
+                ],
+                [
+                  "Destroyed",
+                  "Second World War (tower survived)"
+                ]
+              ],
+              "d": [
+                "The Lutherkirche was built between 1858 and 1864 and was the oldest Protestant church building in Ludwigshafen. The church was destroyed in the Second World War; only its tall tower survived, and today it is one of the landmarks of the city's skyline. A restaurant and pizzeria now use the old tower building.",
+                "In my photographs: the red sandstone front with its pointed Gothic windows, stone statues and pinnacles under a bright blue sky; the open stone spire and golden clock seen close; the bare rubble-stone wall on the other side, where the nave once stood, with white umbrellas and a wooden cross on the square; and the tower rising at the end of a quiet street."
+              ],
+              "dk": [
+                "វិហារ Lutherkirche ត្រូវបានសាងសង់ចន្លោះឆ្នាំ 1858 ដល់ 1864 ហើយជាអគារវិហារប្រូតេស្តង់ចាស់ជាងគេនៅ Ludwigshafen។ វិហារនេះត្រូវបានបំផ្លាញក្នុងសង្គ្រាមលោកលើកទីពីរ ដោយនៅសល់តែប៉មខ្ពស់របស់វា ដែលសព្វថ្ងៃជានិមិត្តសញ្ញាមួយនៃទេសភាពទីក្រុង។ ឥឡូវនេះ ភោជនីយដ្ឋាន និងហាងភីហ្សាប្រើអគារប៉មចាស់នេះ។",
+                "ក្នុងរូបថតរបស់ខ្ញុំ៖ មុខវិហារថ្មភក់ក្រហមដែលមានបង្អួច Gothic ស្រួច រូបសំណាកថ្ម និងកំពូលតូចៗ នៅក្រោមមេឃពណ៌ខៀវភ្លឺ កំពូលថ្មចំហ និងនាឡិកាពណ៌មាសមើលពីជិត ជញ្ជាំងថ្មរដុបនៅម្ខាងទៀត ជាកន្លែងដែលតួវិហារធ្លាប់ឈរ ជាមួយឆ័ត្រពណ៌ស និងឈើឆ្កាងឈើនៅលើទីលាន និងប៉មដែលលេចឡើងនៅចុងផ្លូវស្ងាត់មួយ។"
+              ],
+              "src": "Structurae; komoot; evangelisch.de (epd); Die Rheinpfalz; Wikipedia (de)"
+            },
+            {
+              "key": "lutherbrunnen",
+              "slug": "luther-fountain",
+              "n": 4,
+              "name": "Luther Fountain (Lutherbrunnen)",
+              "km": "ប្រភពទឹក Lutherbrunnen",
+              "sub": "Lutherplatz · Gernot and Barbara Rumpf",
+              "short": "A bronze-and-sandstone fountain with Martin Luther and his wife, built on the floor plan of the lost church.",
+              "shortkm": "ប្រភពទឹកសំរិទ្ធ និងថ្មភក់ ដែលមានរូប Martin Luther និងភរិយា សាងសង់លើប្លង់នៃវិហារដែលបាត់បង់។",
+              "facts": [
+                [
+                  "Artists",
+                  "Barbara and Gernot Rumpf"
+                ],
+                [
+                  "Square named",
+                  "Lutherplatz, 25 June 2017"
+                ],
+                [
+                  "Restored",
+                  "2025"
+                ]
+              ],
+              "d": [
+                "The Luther Fountain was designed by Barbara and Gernot Rumpf and stands in front of the surviving tower, on the floor plan of the destroyed church. A stream of water runs from the tower to the fountain, with the heads of Martin Luther and his wife Katharina; the fountain also alludes to Luther's conflict with Pope Leo X, and Rumpf filled it with small bronze animals. It was cleaned of thick lime and restored in 2025.",
+                "In my photographs, under grey and blue clouds: the round fountain with its sandstone steps and two great bronze sail-like shapes, Luther holding an open book beside a printing press, and the red church tower rising behind the square."
+              ],
+              "dk": [
+                "ប្រភពទឹក Luther ត្រូវបានរចនាដោយ Barbara និង Gernot Rumpf ហើយឈរនៅមុខប៉មដែលនៅសល់ លើប្លង់នៃវិហារដែលត្រូវបានបំផ្លាញ។ ខ្សែទឹកមួយហូរពីប៉មទៅប្រភពទឹក ដែលមានក្បាលរបស់ Martin Luther និងភរិយា Katharina។ ប្រភពទឹកនេះក៏និយាយពីជម្លោះរបស់ Luther ជាមួយសម្តេចប៉ាប Leo X ហើយ Rumpf បានដាក់សត្វសំរិទ្ធតូចៗជាច្រើន។ វាត្រូវបានសម្អាតកំបោរក្រាស់ និងជួសជុលនៅឆ្នាំ 2025។",
+                "ក្នុងរូបថតរបស់ខ្ញុំ នៅក្រោមពពកពណ៌ប្រផេះ និងខៀវ៖ ប្រភពទឹករាងមូលដែលមានជណ្តើរថ្មភក់ និងរូបសំរិទ្ធធំពីររាងដូចក្ដោង Luther កាន់សៀវភៅបើក នៅក្បែរម៉ាស៊ីនបោះពុម្ព និងប៉មវិហារពណ៌ក្រហមលេចឡើងនៅខាងក្រោយទីលាន។"
+              ],
+              "src": "Structurae; komoot; evangelisch.de (epd); Die Rheinpfalz; Wikipedia (de)"
+            },
+            {
+              "key": "streets",
+              "slug": "streets-to-the-luther-tower",
+              "n": 5,
+              "name": "Streets to the Luther Tower",
+              "km": "ផ្លូវទៅកាន់ប៉ម Luther",
+              "sub": "Ludwigshafen city centre",
+              "short": "Quiet city streets that all lead the eye to the red church tower.",
+              "shortkm": "ផ្លូវទីក្រុងស្ងាត់ៗ ដែលនាំភ្នែកទៅកាន់ប៉មវិហារពណ៌ក្រហម។",
+              "facts": [
+                [
+                  "City",
+                  "Ludwigshafen am Rhein"
+                ]
+              ],
+              "d": [
+                "Ludwigshafen was largely rebuilt after the Second World War, so the old church tower now stands among post-war houses and offices.",
+                "In my photographs, on a grey day: paved streets with cafés, parked cars and modern balconied buildings on both sides, each leading straight to the red sandstone tower and its open spire."
+              ],
+              "dk": [
+                "Ludwigshafen ត្រូវបានសាងសង់ឡើងវិញយ៉ាងច្រើនក្រោយសង្គ្រាមលោកលើកទីពីរ ដូច្នេះប៉មវិហារចាស់ឥឡូវឈរក្នុងចំណោមផ្ទះ និងការិយាល័យក្រោយសង្គ្រាម។",
+                "ក្នុងរូបថតរបស់ខ្ញុំ នៅថ្ងៃមេឃស្រទំ៖ ផ្លូវក្រាលថ្មដែលមានហាងកាហ្វេ រថយន្តចត និងអគារទំនើបមានយ៉រនៅសងខាង ដែលនីមួយៗនាំត្រង់ទៅកាន់ប៉មថ្មភក់ក្រហម និងកំពូលចំហរបស់វា។"
+              ],
+              "src": "Structurae; komoot; evangelisch.de (epd); Die Rheinpfalz; Wikipedia (de)"
+            }
+          ]
         }
       ]
     },
