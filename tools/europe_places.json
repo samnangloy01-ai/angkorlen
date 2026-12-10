@@ -1223,6 +1223,193 @@
               "src": "Cologne Cathedral (koelner-dom.de); UNESCO World Heritage Centre; Cologne Tourism (cologne-tourism.com); City of Cologne (stadt-koeln.de); Wikipedia"
             }
           ]
+        },
+        {
+          "key": "worms",
+          "name": "Worms",
+          "km": "ទីក្រុង Worms",
+          "region": "Rhineland-Palatinate, Germany",
+          "col": 0,
+          "intro": "Worms lies on the Rhine and is one of Germany's oldest cities, the city of the Nibelung legend and of Martin Luther's stand in 1521. Its red sandstone Cathedral of St. Peter rises over the old town. I photographed it on a grey autumn day.",
+          "introkm": "ទីក្រុង Worms ស្ថិតនៅលើទន្លេរ៉ាំង ហើយជាទីក្រុងចាស់ជាងគេមួយរបស់ប្រទេសអាល្លឺម៉ង់ ជាទីក្រុងនៃរឿងព្រេង Nibelung និងជាកន្លែងដែល Martin Luther ឈរការពារជំនឿរបស់គាត់ក្នុងឆ្នាំ 1521។ វិហារ St. Peter ធ្វើពីថ្មភក់ពណ៌ក្រហម លេចឡើងពីលើទីក្រុងចាស់។ ខ្ញុំបានថតវានៅថ្ងៃរដូវស្លឹកឈើជ្រុះមេឃស្រទំ។",
+          "places": [
+            {
+              "key": "cathedral",
+              "slug": "worms-cathedral",
+              "n": 6,
+              "name": "Worms Cathedral (Dom St. Peter)",
+              "km": "វិហារ Worms (Dom St. Peter)",
+              "sub": "Romanesque · 1130–1181",
+              "short": "The red sandstone cathedral of St. Peter, one of the great Romanesque cathedrals of the Rhine.",
+              "shortkm": "វិហារ St. Peter ធ្វើពីថ្មភក់ពណ៌ក្រហម ដែលជាវិហាររ៉ូម៉ាណេស្កដ៏ធំមួយនៃតំបន់ទន្លេរ៉ាំង។",
+              "facts": [
+                [
+                  "Built",
+                  "About 1130–1181"
+                ],
+                [
+                  "Consecrated",
+                  "1181"
+                ],
+                [
+                  "Style",
+                  "Romanesque, four round towers"
+                ]
+              ],
+              "d": [
+                "St. Peter's Cathedral stands on the highest point of the old city of Worms. Together with the cathedrals of Mainz and Speyer, it is one of the finest Romanesque churches on the Rhine. Earlier cathedrals stood here before; the most important was built under Bishop Burchard, who led Worms from 1000 to 1025.",
+                "The building you see today was built between about 1130 and 1181 and consecrated in 1181. The west choir was finished last, with its round rose windows and zig-zag stone decoration. Around 1300 the richly carved Gothic south portal and side chapels were added.",
+                "In my photographs, taken on a grey autumn day: the long south side with its round-arched windows, the four round towers with pointed stone roofs, the west choir with its rose windows, and a tower beside a small formal garden."
+              ],
+              "dk": [
+                "វិហារ St. Peter ឈរនៅលើកន្លែងខ្ពស់បំផុតនៃទីក្រុងចាស់ Worms។ រួមជាមួយវិហារនៅ Mainz និង Speyer វាជាវិហាររ៉ូម៉ាណេស្កដ៏ល្អបំផុតមួយលើទន្លេរ៉ាំង។ មុននេះ មានវិហារផ្សេងទៀតធ្លាប់ឈរនៅទីនេះ ដែលសំខាន់បំផុតត្រូវបានសាងសង់ក្រោមអាចារ្យ Burchard ដែលដឹកនាំ Worms ពីឆ្នាំ 1000 ដល់ 1025។",
+                "អគារដែលឃើញសព្វថ្ងៃ ត្រូវបានសាងសង់ចន្លោះប្រហែលឆ្នាំ 1130 ដល់ 1181 ហើយសម្ពោធនៅឆ្នាំ 1181។ ផ្នែកខាងលិច (west choir) ត្រូវបានបញ្ចប់ចុងក្រោយ ដោយមានបង្អួចផ្កាកុលាបរាងមូល និងការតុបតែងថ្មរាងខ្សែក្រវាត់។ ប្រហែលឆ្នាំ 1300 មានការបន្ថែមទ្វារខាងត្បូងបែបហ្គោធិក ដែលឆ្លាក់យ៉ាងល្អិតល្អន់ និងវិហារតូចៗនៅចំហៀង។",
+                "ក្នុងរូបថតរបស់ខ្ញុំ ដែលថតនៅថ្ងៃរដូវស្លឹកឈើជ្រុះមេឃស្រទំ៖ ផ្នែកខាងត្បូងដ៏វែងដែលមានបង្អួចរាងធ្នូមូល ប៉មមូលទាំងបួនដែលមានដំបូលថ្មស្រួច ផ្នែកខាងលិចដែលមានបង្អួចផ្កាកុលាប និងប៉មមួយក្បែរសួនច្បារតូចមួយ។"
+              ],
+              "src": "Worms Tourist Information (worms-erleben.de); City of Worms (worms.de); Rheinhessen Tourism; Wikipedia"
+            },
+            {
+              "key": "around",
+              "slug": "around-worms-cathedral",
+              "n": 4,
+              "name": "Around the Cathedral",
+              "km": "ជុំវិញវិហារ",
+              "sub": "Lawn · chapels · bronze model",
+              "short": "Old stone coffins, a bronze model of the cathedral and Gothic chapels on the north side.",
+              "shortkm": "មឈូសថ្មចាស់ៗ គំរូសំរិទ្ធនៃវិហារ និងវិហារតូចៗបែបហ្គោធិក នៅខាងជើង។",
+              "facts": [
+                [
+                  "Where",
+                  "Around Worms Cathedral"
+                ]
+              ],
+              "d": [
+                "Walking around the cathedral you find quieter corners: a green lawn with old stone coffins covered in moss, a small bronze model of the whole cathedral, and Gothic chapels with tall pointed windows and stone saints.",
+                "When I visited, part of the cathedral was covered in scaffolding for restoration work."
+              ],
+              "dk": [
+                "ពេលដើរជុំវិញវិហារ អ្នកនឹងឃើញកន្លែងស្ងប់ស្ងាត់៖ វាលស្មៅបៃតងមានមឈូសថ្មចាស់ៗគ្របដោយស្លែ គំរូសំរិទ្ធតូចមួយនៃវិហារទាំងមូល និងវិហារតូចៗបែបហ្គោធិកដែលមានបង្អួចស្រួចខ្ពស់ៗ និងរូបចម្លាក់ពួកបរិសុទ្ធ។",
+                "ពេលខ្ញុំទៅលេង ផ្នែកមួយនៃវិហារត្រូវបានគ្របដោយរន្ទាសម្រាប់ការជួសជុល។"
+              ],
+              "src": "Worms Tourist Information (worms-erleben.de); City of Worms (worms.de); Rheinhessen Tourism; Wikipedia"
+            },
+            {
+              "key": "luther",
+              "slug": "luther-monument",
+              "n": 2,
+              "name": "Luther Monument",
+              "km": "វិមាន Luther",
+              "sub": "1868 · bronze",
+              "short": "The large bronze monument to Martin Luther and the Reformation, unveiled in 1868.",
+              "shortkm": "វិមានសំរិទ្ធដ៏ធំ ឧទ្ទិសដល់ Martin Luther និងកំណែទម្រង់សាសនា បើកសម្ពោធនៅឆ្នាំ 1868។",
+              "facts": [
+                [
+                  "Unveiled",
+                  "25 June 1868"
+                ],
+                [
+                  "Designer",
+                  "Ernst Rietschel"
+                ],
+                [
+                  "Cast at",
+                  "Lauchhammer"
+                ]
+              ],
+              "d": [
+                "In 1521 Martin Luther stood before the Emperor and the princes at the Diet of Worms and refused to take back his writings. The Luther Monument remembers this. It was designed by the Dresden sculptor Ernst Rietschel and unveiled on 25 June 1868. Rietschel died in 1861, so his students Adolf von Donndorf, Gustav Kietz and Johannes Schilling finished it from his plans.",
+                "In my photographs: one of the seated women around the monument, who stands for the city of Magdeburg grieving — her base is signed by Donndorf — and a bronze relief showing Luther with his hammer at a church door, marked as cast and chased at Lauchhammer."
+              ],
+              "dk": [
+                "នៅឆ្នាំ 1521 Martin Luther បានឈរនៅមុខអធិរាជ និងព្រះអង្គម្ចាស់នានា នៅក្នុងសភា Worms ហើយបដិសេធមិនដកស្នាដៃនិពន្ធរបស់គាត់វិញ។ វិមាន Luther រំលឹកពីព្រឹត្តិការណ៍នេះ។ វាត្រូវបានរចនាដោយជាងចម្លាក់ Ernst Rietschel មកពីទីក្រុង Dresden ហើយបើកសម្ពោធនៅថ្ងៃទី 25 ខែមិថុនា ឆ្នាំ 1868។ Rietschel បានស្លាប់នៅឆ្នាំ 1861 ដូច្នេះសិស្សរបស់គាត់ Adolf von Donndorf, Gustav Kietz និង Johannes Schilling បានបញ្ចប់វាតាមប្លង់របស់គាត់។",
+                "ក្នុងរូបថតរបស់ខ្ញុំ៖ រូបស្ត្រីអង្គុយម្នាក់នៅជុំវិញវិមាន តំណាងឱ្យទីក្រុង Magdeburg កំពុងកាន់ទុក្ខ — ជើងទម្ររបស់នាងមានហត្ថលេខា Donndorf — និងផ្ទាំងចម្លាក់សំរិទ្ធបង្ហាញ Luther កាន់ញញួរនៅមុខទ្វារវិហារ ដែលមានអក្សរថាចាក់ និងឆ្លាក់នៅ Lauchhammer។"
+              ],
+              "src": "Worms Tourist Information (worms-erleben.de); City of Worms (worms.de); Rheinhessen Tourism; Wikipedia"
+            },
+            {
+              "key": "heylshof",
+              "slug": "museum-heylshof",
+              "n": 3,
+              "name": "Museum Heylshof",
+              "km": "សារមន្ទីរ Heylshof",
+              "sub": "Art museum · beside the cathedral",
+              "short": "A red sandstone art museum with a beautiful iron gate, with the cathedral towers rising behind.",
+              "shortkm": "សារមន្ទីរសិល្បៈធ្វើពីថ្មភក់ពណ៌ក្រហម មានទ្វារដែកដ៏ស្រស់ស្អាត ហើយប៉មវិហារលេចឡើងនៅខាងក្រោយ។",
+              "facts": [
+                [
+                  "Built for",
+                  "Baron Cornelius W. von Heyl"
+                ],
+                [
+                  "Today",
+                  "Art museum (Kunsthaus Heylshof)"
+                ]
+              ],
+              "d": [
+                "The Heylshof was built for Baron Cornelius Wilhelm von Heyl, a rich Worms industrialist, on the site of the old bishop's palace north of the cathedral. Today it is the Museum Kunsthaus Heylshof, one of the leading art museums of Rhineland-Palatinate, with paintings, glass, porcelain and sculpture.",
+                "The park around it is the place where Martin Luther was questioned before the Emperor in April 1521. In my photographs: the curved sandstone front, the ornate black iron gate and lanterns, and the cathedral's pointed towers above the roof."
+              ],
+              "dk": [
+                "Heylshof ត្រូវបានសាងសង់សម្រាប់លោក Baron Cornelius Wilhelm von Heyl ដែលជាអ្នកឧស្សាហកម្មអ្នកមាននៅ Worms នៅលើទីតាំងវាំងអាចារ្យចាស់ ខាងជើងវិហារ។ សព្វថ្ងៃ វាជាសារមន្ទីរ Kunsthaus Heylshof ដែលជាសារមន្ទីរសិល្បៈឈានមុខមួយនៃរដ្ឋ Rhineland-Palatinate មានគំនូរ កញ្ចក់ ប៉សឺឡែន និងរូបចម្លាក់។",
+                "សួនច្បារជុំវិញវា គឺជាកន្លែងដែល Martin Luther ត្រូវបានសួរចម្លើយនៅមុខអធិរាជ ក្នុងខែមេសា ឆ្នាំ 1521។ ក្នុងរូបថតរបស់ខ្ញុំ៖ មុខអគារថ្មភក់រាងកោង ទ្វារដែកខ្មៅ និងចង្កៀងដ៏ស្រស់ស្អាត និងប៉មស្រួចៗរបស់វិហារពីលើដំបូល។"
+              ],
+              "src": "Worms Tourist Information (worms-erleben.de); City of Worms (worms.de); Rheinhessen Tourism; Wikipedia"
+            },
+            {
+              "key": "siegfried",
+              "slug": "siegfried-fountain",
+              "n": 1,
+              "name": "Siegfried Fountain",
+              "km": "ក្បាលទឹក Siegfried",
+              "sub": "1921 · beside the cathedral",
+              "short": "A stone fountain for the hero Siegfried of the Nibelung legend, with the cathedral's east towers behind.",
+              "shortkm": "ក្បាលទឹកថ្មឧទ្ទិសដល់វីរបុរស Siegfried នៃរឿងព្រេង Nibelung ដែលមានប៉មខាងកើតនៃវិហារនៅខាងក្រោយ។",
+              "facts": [
+                [
+                  "Installed",
+                  "1921"
+                ],
+                [
+                  "Donated by",
+                  "Cornelius Wilhelm von Heyl"
+                ]
+              ],
+              "d": [
+                "Worms is the city of the Nibelungenlied, the great medieval German epic, and its hero Siegfried. The Siegfried Fountain, between the cathedral and the market square, was donated by Cornelius Wilhelm von Heyl. Planning began in 1890, but because of the war it was only set up in 1921. It survived the bombing of the Second World War almost undamaged.",
+                "In my photograph: the stone fountain with water running from small spouts, and the round east towers of the cathedral behind."
+              ],
+              "dk": [
+                "Worms ជាទីក្រុងនៃរឿង Nibelungenlied ដែលជាវីរកថាអាល្លឺម៉ង់ដ៏ធំពីមជ្ឈិមសម័យ និងវីរបុរសរបស់វាគឺ Siegfried។ ក្បាលទឹក Siegfried ដែលស្ថិតនៅចន្លោះវិហារ និងទីលានផ្សារ ត្រូវបានបរិច្ចាគដោយលោក Cornelius Wilhelm von Heyl។ ផែនការចាប់ផ្តើមនៅឆ្នាំ 1890 ប៉ុន្តែដោយសារសង្គ្រាម វាទើបតែដំឡើងនៅឆ្នាំ 1921។ វានៅរស់រានស្ទើរតែគ្មានការខូចខាត ពីការទម្លាក់គ្រាប់បែកក្នុងសង្គ្រាមលោកលើកទីពីរ។",
+                "ក្នុងរូបថតរបស់ខ្ញុំ៖ ក្បាលទឹកថ្មដែលមានទឹកហូរពីបំពង់តូចៗ និងប៉មមូលខាងកើតនៃវិហារនៅខាងក្រោយ។"
+              ],
+              "src": "Worms Tourist Information (worms-erleben.de); City of Worms (worms.de); Rheinhessen Tourism; Wikipedia"
+            },
+            {
+              "key": "streets",
+              "slug": "streets-of-worms",
+              "n": 2,
+              "name": "Streets of Worms",
+              "km": "ផ្លូវក្នុងទីក្រុង Worms",
+              "sub": "Old town",
+              "short": "A narrow cobbled street in the old town after the rain, with flower boxes on the balconies.",
+              "shortkm": "ផ្លូវតូចចង្អៀតក្រាលថ្មក្នុងទីក្រុងចាស់ ក្រោយភ្លៀង ដែលមានផ្កានៅលើយ៉។",
+              "facts": [
+                [
+                  "Where",
+                  "Old town of Worms"
+                ]
+              ],
+              "d": [
+                "Worms calls itself one of Germany's oldest cities, with traces of settlement going back thousands of years on the hill where the cathedral now stands.",
+                "In my photographs: a narrow cobbled street shining after the rain, with orange and cream houses, red geraniums on a balcony and a small car coming down the lane."
+              ],
+              "dk": [
+                "Worms ហៅខ្លួនឯងថាជាទីក្រុងចាស់ជាងគេមួយរបស់ប្រទេសអាល្លឺម៉ង់ ដោយមានដានការតាំងទីលំនៅរាប់ពាន់ឆ្នាំ នៅលើភ្នំដែលវិហារឈរសព្វថ្ងៃ។",
+                "ក្នុងរូបថតរបស់ខ្ញុំ៖ ផ្លូវតូចក្រាលថ្មភ្លឺរលោងក្រោយភ្លៀង ផ្ទះពណ៌ទឹកក្រូច និងពណ៌ក្រែម ផ្កា geranium ពណ៌ក្រហមនៅលើយ៉ និងឡានតូចមួយកំពុងបើកចុះមក។"
+              ],
+              "src": "Worms Tourist Information (worms-erleben.de); City of Worms (worms.de); Rheinhessen Tourism; Wikipedia"
+            }
+          ]
         }
       ]
     },
