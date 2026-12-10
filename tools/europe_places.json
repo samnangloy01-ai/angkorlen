@@ -3437,6 +3437,226 @@
             }
           ],
           "col": 8
+        },
+        {
+          "key": "lucerne",
+          "name": "Lucerne",
+          "km": "ទីក្រុង Lucerne",
+          "region": "Canton of Lucerne, Switzerland",
+          "col": 6,
+          "intro": "Lucerne on the River Reuss on a grey autumn day: the Chapel Bridge and Water Tower, the Renaissance Town Hall, the painted guild houses, the Musegg Wall and the Hofkirche.",
+          "introkm": "Lucerne នៅលើទន្លេ Reuss នៅថ្ងៃរដូវស្លឹកឈើជ្រុះមេឃស្រទំ៖ ស្ពាន Chapel Bridge និងប៉មទឹក សាលាក្រុងបែប Renaissance អគារសមាគមដែលមានគំនូរ កំពែង Musegg និងវិហារ Hofkirche។",
+          "places": [
+            {
+              "key": "chapelbridge",
+              "slug": "chapel-bridge-and-water-tower",
+              "n": 6,
+              "name": "Chapel Bridge and Water Tower",
+              "km": "ស្ពាន Chapel Bridge និងប៉មទឹក",
+              "sub": "Kapellbrücke · 14th century",
+              "short": "Lucerne's famous covered wooden bridge and its eight-sided stone tower standing in the River Reuss.",
+              "shortkm": "ស្ពានឈើមានដំបូលដ៏ល្បីរបស់ Lucerne និងប៉មថ្មប្រាំបីជ្រុងដែលឈរក្នុងទន្លេ Reuss។",
+              "facts": [
+                [
+                  "Bridge built",
+                  "Around 1365"
+                ],
+                [
+                  "Water Tower",
+                  "Around 1290–1300"
+                ],
+                [
+                  "Fire",
+                  "18 August 1993"
+                ]
+              ],
+              "d": [
+                "The Chapel Bridge (Kapellbrücke) was built around 1365 as part of Lucerne's fortifications and is the oldest covered wooden bridge in Europe. The octagonal Water Tower beside it is older still, built around 1290–1300, and over the centuries served as an archive, treasury and prison.",
+                "Under its roof hang triangular paintings from the 17th century showing scenes from Lucerne's and Switzerland's history. A fire on the night of 18 August 1993 destroyed most of the bridge and many paintings; it was rebuilt in eight months and reopened in April 1994.",
+                "In my photographs, on a cloudy autumn day: the long mossy roof of the bridge and the stone tower reflected in the green river, the hills of Lucerne behind, and one of the old painted panels under the roof showing a battle of knights on horseback. Also: the bridge seen from the Rathausquai beside a great round stone tower, with the Jesuit Church behind, and a wide view of the Water Tower in front of the whole old-town riverfront."
+              ],
+              "dk": [
+                "ស្ពាន Chapel Bridge (Kapellbrücke) ត្រូវបានសាងសង់ប្រហែលឆ្នាំ 1365 ជាផ្នែកនៃប្រព័ន្ធការពារទីក្រុង Lucerne ហើយជាស្ពានឈើមានដំបូលចាស់ជាងគេនៅអឺរ៉ុប។ ប៉មទឹកប្រាំបីជ្រុងក្បែរវាចាស់ជាងនេះទៅទៀត សាងសង់ប្រហែលឆ្នាំ 1290–1300 ហើយធ្លាប់ជាកន្លែងរក្សាឯកសារ ឃ្លាំងទ្រព្យ និងគុក។",
+                "នៅក្រោមដំបូលរបស់វា មានគំនូររាងត្រីកោណពីសតវត្សទី 17 បង្ហាញរឿងរ៉ាវប្រវត្តិសាស្ត្រ Lucerne និងស្វីស។ អគ្គិភ័យនៅយប់ថ្ងៃទី 18 ខែសីហា ឆ្នាំ 1993 បានបំផ្លាញស្ពានភាគច្រើន និងគំនូរជាច្រើន។ វាត្រូវបានសាងសង់ឡើងវិញក្នុងរយៈពេលប្រាំបីខែ ហើយបើកឡើងវិញនៅខែមេសា ឆ្នាំ 1994។",
+                "ក្នុងរូបថតរបស់ខ្ញុំ នៅថ្ងៃមានពពករដូវស្លឹកឈើជ្រុះ៖ ដំបូលស្ពានវែងមានស្លែ និងប៉មថ្មឆ្លុះលើទន្លេពណ៌បៃតង ភ្នំនៃ Lucerne នៅខាងក្រោយ និងផ្ទាំងគំនូរចាស់មួយនៅក្រោមដំបូល បង្ហាញសមរភូមិអ្នកចម្បាំងជិះសេះ។ ព្រមទាំងស្ពានមើលពី Rathausquai ក្បែរប៉មថ្មមូលដ៏ធំ ដែលមានវិហារ Jesuit នៅខាងក្រោយ និងទេសភាពធំនៃប៉មទឹកនៅមុខមាត់ទន្លេទីក្រុងចាស់ទាំងមូល។"
+              ],
+              "src": "Lucerne Tourism (luzern.com); City of Lucerne; Wikipedia"
+            },
+            {
+              "key": "riverfront",
+              "slug": "reuss-riverfront",
+              "n": 3,
+              "name": "Riverfront on the Reuss",
+              "km": "មាត់ទន្លេ Reuss",
+              "sub": "Rathausquai · old town",
+              "short": "The colourful row of old houses and grand hotels along the river, mirrored in the water.",
+              "shortkm": "ជួរផ្ទះចាស់ៗចម្រុះពណ៌ និងសណ្ឋាគារធំៗតាមមាត់ទន្លេ ឆ្លុះលើទឹក។",
+              "facts": [
+                [
+                  "River",
+                  "Reuss"
+                ],
+                [
+                  "Where",
+                  "Old town, Rathausquai"
+                ]
+              ],
+              "d": [
+                "Along the north bank of the Reuss, opposite the Chapel Bridge, runs a row of old town houses, cafés and hotels, from the stone Town Hall to the grand white hotels with their painted fronts.",
+                "In my photographs, on a grey autumn morning: pink, yellow and white houses with green shutters, the Hotel des Alpes and its neighbour flying Swiss and other flags, white market tents along the quay, the Town Hall tower in the distance, and the whole row reflected in the calm river."
+              ],
+              "dk": [
+                "តាមច្រាំងខាងជើងនៃទន្លេ Reuss ទល់មុខស្ពាន Chapel Bridge មានជួរផ្ទះទីក្រុងចាស់ ហាងកាហ្វេ និងសណ្ឋាគារ ចាប់ពីសាលាក្រុងថ្ម រហូតដល់សណ្ឋាគារពណ៌សធំៗដែលមានគំនូរលើមុខ។",
+                "ក្នុងរូបថតរបស់ខ្ញុំ នៅព្រឹករដូវស្លឹកឈើជ្រុះមេឃស្រទំ៖ ផ្ទះពណ៌ផ្កាឈូក លឿង និងស ដែលមានបង្អួចបិទពណ៌បៃតង សណ្ឋាគារ Hotel des Alpes និងសណ្ឋាគារក្បែរវាដែលមានទង់ស្វីស និងទង់ផ្សេងទៀត តង់ផ្សារពណ៌សតាមមាត់ទន្លេ ប៉មសាលាក្រុងនៅឆ្ងាយ និងជួរផ្ទះទាំងមូលឆ្លុះលើទន្លេស្ងប់ស្ងាត់។"
+              ],
+              "src": "Lucerne Tourism (luzern.com); City of Lucerne; Wikipedia"
+            },
+            {
+              "key": "rathaus",
+              "slug": "town-hall-and-jesuit-church",
+              "n": 2,
+              "name": "Town Hall and Jesuit Church",
+              "km": "សាលាក្រុង និងវិហារ Jesuit",
+              "sub": "Kornmarkt · 1602–1606",
+              "short": "The Renaissance Town Hall with its old clock tower, and the white Jesuit Church across the river.",
+              "shortkm": "សាលាក្រុងបែប Renaissance ដែលមានប៉មនាឡិកាចាស់ និងវិហារ Jesuit ពណ៌សនៅត្រើយម្ខាងទន្លេ។",
+              "facts": [
+                [
+                  "Town Hall",
+                  "1602–1606"
+                ],
+                [
+                  "Jesuit Church",
+                  "1666–1677"
+                ],
+                [
+                  "Church towers",
+                  "Added 1893"
+                ]
+              ],
+              "d": [
+                "The Town Hall on the Kornmarkt was built between 1602 and 1606 by Anton Isenmann in the style of the Italian Renaissance. Its tall stone tower is older, built in 1505 as part of the town wall, and carries a great blue-and-red clock face with a golden sun and moon.",
+                "Across the river stands the Jesuit Church, built from 1666 and consecrated in 1677, the first large Baroque church in Switzerland; its two onion-domed towers were added in 1893. In my photographs: the clock tower from below, and the church seen from the Town Hall arcades, with a covered market stall and a footbridge over the river."
+              ],
+              "dk": [
+                "សាលាក្រុងនៅ Kornmarkt ត្រូវបានសាងសង់ចន្លោះឆ្នាំ 1602 ដល់ 1606 ដោយ Anton Isenmann តាមរចនាបថ Renaissance អ៊ីតាលី។ ប៉មថ្មខ្ពស់របស់វាចាស់ជាង ដែលសាងសង់នៅឆ្នាំ 1505 ជាផ្នែកនៃកំពែងទីក្រុង ហើយមាននាឡិកាធំពណ៌ខៀវក្រហមដែលមានព្រះអាទិត្យ និងព្រះចន្ទពណ៌មាស។",
+                "នៅត្រើយម្ខាងទន្លេ មានវិហារ Jesuit ដែលសាងសង់ចាប់ពីឆ្នាំ 1666 និងសម្ពោធនៅឆ្នាំ 1677 ជាវិហារ Baroque ធំដំបូងគេនៅស្វីស។ ប៉មលំពែងរាងខ្ទឹមពីររបស់វាត្រូវបានបន្ថែមនៅឆ្នាំ 1893។ ក្នុងរូបថតរបស់ខ្ញុំ៖ ប៉មនាឡិកាមើលពីក្រោម និងវិហារមើលពីតំបន់ធ្នូនៃសាលាក្រុង ដែលមានតូបផ្សារ និងស្ពានដើរឆ្លងទន្លេ។"
+              ],
+              "src": "Lucerne Tourism (luzern.com); City of Lucerne; Wikipedia"
+            },
+            {
+              "key": "pfistern",
+              "slug": "zunfthaus-zu-pfistern",
+              "n": 2,
+              "name": "Zunfthaus zu Pfistern",
+              "km": "អគារសមាគម Zunfthaus zu Pfistern",
+              "sub": "Painted guild house · Kornmarkt",
+              "short": "The bakers' guild house covered in painted vines, coats of arms and a knight, beside the Town Hall.",
+              "shortkm": "អគារសមាគមអ្នកដុតនំ ដែលគ្របដោយគំនូរវល្លិ៍ និមិត្តសញ្ញា និងអ្នកចម្បាំង នៅក្បែរសាលាក្រុង។",
+              "facts": [
+                [
+                  "Where",
+                  "Kornmarkt, next to the Town Hall"
+                ]
+              ],
+              "d": [
+                "Next to the Town Hall stands the Zunfthaus zu Pfistern, the old guild house of Lucerne's bakers, now a restaurant. Its front is painted with a great tree of coats of arms, vines, a knight in armour and its name in old Gothic letters.",
+                "In my photographs: the stone steps down from the Kornmarkt between the Town Hall and the painted house, a golden pretzel sign, the fish market sign, and the footbridge across the river to the white theatre and autumn trees on the far bank."
+              ],
+              "dk": [
+                "នៅក្បែរសាលាក្រុង មានអគារ Zunfthaus zu Pfistern ដែលជាអគារសមាគមចាស់របស់អ្នកដុតនំនៅ Lucerne ឥឡូវជាភោជនីយដ្ឋាន។ មុខរបស់វាមានគំនូរដើមឈើធំនៃនិមិត្តសញ្ញា វល្លិ៍ អ្នកចម្បាំងពាក់អាវក្រោះ និងឈ្មោះរបស់វាជាអក្សរ Gothic ចាស់។",
+                "ក្នុងរូបថតរបស់ខ្ញុំ៖ ជណ្តើរថ្មចុះពី Kornmarkt រវាងសាលាក្រុង និងអគារគំនូរ ស្លាកនំ pretzel ពណ៌មាស ស្លាកផ្សារត្រី និងស្ពានដើរឆ្លងទន្លេទៅកាន់រោងមហោស្រពពណ៌ស និងដើមឈើរដូវស្លឹកឈើជ្រុះនៅត្រើយម្ខាង។"
+              ],
+              "src": "Lucerne Tourism (luzern.com); City of Lucerne; Wikipedia"
+            },
+            {
+              "key": "musegg",
+              "slug": "musegg-wall",
+              "n": 7,
+              "name": "Musegg Wall",
+              "km": "កំពែង Musegg",
+              "sub": "Around 1400 · nine towers",
+              "short": "Lucerne's long medieval town wall on the hill, with its tall stone towers and battlements.",
+              "shortkm": "កំពែងទីក្រុងមជ្ឈិមសម័យវែងរបស់ Lucerne នៅលើភ្នំ ដែលមានប៉មថ្មខ្ពស់ៗ និងកំពែងស្រួច។",
+              "facts": [
+                [
+                  "Built",
+                  "Around 1400"
+                ],
+                [
+                  "Length",
+                  "About 800 m"
+                ],
+                [
+                  "Towers",
+                  "Nine"
+                ]
+              ],
+              "d": [
+                "The Musegg Wall was built around 1400, after the Battle of Sempach, as part of Lucerne's fortifications. About 800 metres long with nine towers, it is one of the longest and best-preserved town walls in Switzerland, and forms a crown above the old town.",
+                "In my photographs, on a grey autumn day: a gate tower with its arched passage, a bare tree and yellow leaves, the blue-and-white Lucerne colours painted at the top; a stone knight with a spear on the wall; the long white wall with its rows of little arches and battlements seen across a green field; towers with steep pointed roofs, one wrapped in scaffolding; and a road passing through three arches under the wall."
+              ],
+              "dk": [
+                "កំពែង Musegg ត្រូវបានសាងសង់ប្រហែលឆ្នាំ 1400 បន្ទាប់ពីសមរភូមិ Sempach ជាផ្នែកនៃប្រព័ន្ធការពារទីក្រុង Lucerne។ វាវែងប្រហែល 800 ម៉ែត្រ ហើយមានប៉មប្រាំបួន ជាកំពែងទីក្រុងវែង និងរក្សាបានល្អជាងគេមួយនៅស្វីស និងដូចមកុដពីលើទីក្រុងចាស់។",
+                "ក្នុងរូបថតរបស់ខ្ញុំ នៅថ្ងៃរដូវស្លឹកឈើជ្រុះមេឃស្រទំ៖ ប៉មទ្វារដែលមានច្រកធ្នូ ដើមឈើគ្មានស្លឹក និងស្លឹកលឿង ពណ៌ខៀវសរបស់ Lucerne នៅលើកំពូល រូបសំណាកអ្នកចម្បាំងថ្មកាន់លំពែងនៅលើជញ្ជាំង កំពែងពណ៌សវែងដែលមានធ្នូតូចៗ និងកំពែងស្រួច មើលពីវាលស្មៅបៃតង ប៉មដែលមានដំបូលស្រួចចោត មួយត្រូវបានរុំដោយរន្ទា និងផ្លូវឆ្លងកាត់ធ្នូបីនៅក្រោមកំពែង។"
+              ],
+              "src": "Lucerne Tourism (luzern.com); City of Lucerne; Wikipedia"
+            },
+            {
+              "key": "hofkirche",
+              "slug": "church-of-st-leodegar",
+              "n": 2,
+              "name": "Church of St. Leodegar (Hofkirche)",
+              "km": "វិហារ St. Leodegar (Hofkirche)",
+              "sub": "Rebuilt 1633–1639 · twin spires",
+              "short": "Lucerne's main church, with two tall needle spires above a white Renaissance front.",
+              "shortkm": "វិហារសំខាន់របស់ Lucerne ដែលមានកំពូលស្រួចខ្ពស់ពីរ ពីលើមុខវិហារ Renaissance ពណ៌ស។",
+              "facts": [
+                [
+                  "Rebuilt",
+                  "1633–1639"
+                ],
+                [
+                  "Towers",
+                  "From the older church"
+                ]
+              ],
+              "d": [
+                "The Church of St. Leodegar, known as the Hofkirche, is the parish church of Lucerne and one of the most important Renaissance churches in Switzerland. A fire in 1633 destroyed the older church, leaving only its two towers; the new church was built between 1633 and 1639 between them.",
+                "In my photographs: the two tall spires and the white front with its clock, seen up the street through the tram wires, with the broad stone steps and an autumn tree in front."
+              ],
+              "dk": [
+                "វិហារ St. Leodegar ដែលគេស្គាល់ថា Hofkirche ជាវិហារព្រះសហគមន៍របស់ Lucerne ហើយជាវិហារ Renaissance សំខាន់ជាងគេមួយនៅស្វីស។ អគ្គិភ័យនៅឆ្នាំ 1633 បានបំផ្លាញវិហារចាស់ ដោយនៅសល់តែប៉មពីររបស់វា។ វិហារថ្មីត្រូវបានសាងសង់ចន្លោះឆ្នាំ 1633 ដល់ 1639 នៅចន្លោះប៉មទាំងពីរ។",
+                "ក្នុងរូបថតរបស់ខ្ញុំ៖ កំពូលស្រួចខ្ពស់ពីរ និងមុខវិហារពណ៌សដែលមាននាឡិកា មើលពីផ្លូវតាមខ្សែភ្លើងរថយន្តក្រុង ជាមួយជណ្តើរថ្មធំទូលាយ និងដើមឈើរដូវស្លឹកឈើជ្រុះនៅខាងមុខ។"
+              ],
+              "src": "Lucerne Tourism (luzern.com); City of Lucerne; Wikipedia"
+            },
+            {
+              "key": "streets",
+              "slug": "old-town-streets-lucerne",
+              "n": 7,
+              "name": "Streets and Squares of Lucerne",
+              "km": "ផ្លូវ និងទីលាននៃ Lucerne",
+              "sub": "Lucerne",
+              "short": "Old-town streets, painted houses, autumn trees and a square hung with Christmas stars.",
+              "shortkm": "ផ្លូវទីក្រុងចាស់ ផ្ទះមានគំនូរ ដើមឈើរដូវស្លឹកឈើជ្រុះ និងទីលានដែលព្យួរផ្កាយបុណ្យណូអែល។",
+              "facts": [
+                [
+                  "Season",
+                  "Autumn"
+                ]
+              ],
+              "d": [
+                "A walk through Lucerne's old town on an autumn day.",
+                "In my photographs: the Löwengraben, a curving street of white, blue and yellow houses with shops, leading toward the old city wall on the hill; and a quiet path covered in fallen leaves under a great red beech tree, with a green bench and a lamp post. Also: a hillside of fallen leaves under golden trees, a street of tall early-1900s houses climbing the hill, the yellow 'zum Weggistor' house with a painting of the old city gate, a cobbled square hung with golden Christmas stars, and a grand school building dated 1878 with a stone relief of children along its steps."
+              ],
+              "dk": [
+                "ការដើរលេងក្នុងទីក្រុងចាស់ Lucerne នៅថ្ងៃរដូវស្លឹកឈើជ្រុះ។",
+                "ក្នុងរូបថតរបស់ខ្ញុំ៖ ផ្លូវ Löwengraben ដែលកោង មានផ្ទះពណ៌ស ខៀវ និងលឿង និងហាង នាំទៅកាន់កំពែងទីក្រុងចាស់នៅលើភ្នំ និងផ្លូវដើរស្ងប់ស្ងាត់គ្របដោយស្លឹកឈើជ្រុះ នៅក្រោមដើម beech ពណ៌ក្រហមធំ ដែលមានកៅអីពណ៌បៃតង និងបង្គោលភ្លើង។ ព្រមទាំងជម្រាលភ្នំពេញដោយស្លឹកឈើជ្រុះនៅក្រោមដើមឈើពណ៌មាស ផ្លូវដែលមានផ្ទះខ្ពស់ៗពីដើមសតវត្សទី 20 ឡើងភ្នំ ផ្ទះពណ៌លឿង 'zum Weggistor' ដែលមានគំនូរទ្វារទីក្រុងចាស់ ទីលានក្រាលថ្មដែលព្យួរផ្កាយបុណ្យណូអែលពណ៌មាស និងអគារសាលាធំដែលមានឆ្នាំ 1878 និងចម្លាក់ថ្មរូបកុមារតាមជណ្តើរ។"
+              ],
+              "src": "Lucerne Tourism (luzern.com); City of Lucerne; Wikipedia"
+            }
+          ]
         }
       ]
     }
