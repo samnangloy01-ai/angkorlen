@@ -29,8 +29,8 @@ html{scroll-behavior:smooth}.eublk{scroll-margin-top:70px}
 @media(max-width:900px){.eublk{padding:20px}.eurow{grid-template-columns:repeat(2,1fr)}.eublk{grid-template-columns:1fr}}
 </style>'''
 EU_URL='https://www.angkorlens.com/europe.html'; SF_URLS.append(EU_URL)
-EULB=LB.replace('Unlock Original Temple Photos','Unlock the Original Photo').replace('Support AngkorLens and unlock access to original-resolution temple photographs. Your membership supports heritage documentation and research.','You receive the full-resolution JPG of this photo by email within 24 hours, for personal use or printing. Membership unlocks every photo on AngkorLens.').replace('Support Khmer heritage documentation','Support AngkorLens photography')
-PRICE='<p class="lockmsg">🔒 Tap any photo to see it larger. <strong>Original photo $4.99</strong> – the full-resolution JPG, emailed within 24 hours. Or every photo: $15/month · $150/year.<br>ចុចលើរូប ដើម្បីមើលធំ។ <strong>រូបដើម $4.99</strong> – ឯកសារ JPG ទំហំពេញ ផ្ញើតាមអ៊ីមែលក្នុង ២៤ ម៉ោង។ ឬរូបទាំងអស់៖ $15/ខែ · $150/ឆ្នាំ។</p>'
+EULB=LB.replace('Unlock Original Temple Photos','Unlock the Original Photo').replace('Support AngkorLens and unlock access to original-resolution temple photographs. Your membership supports heritage documentation and research.','After payment you can download the full-resolution JPG right away, for personal use or printing. Membership unlocks every photo on AngkorLens.').replace('Support Khmer heritage documentation','Support AngkorLens photography').replace('After payment, Samnang Loy will email you within 24 hours.','After payment, the download page opens right away. Questions: WhatsApp +85593496561 or Telegram @samnang676.')
+PRICE='<p class="lockmsg">🔒 Tap any photo to see it larger. <strong>Original photo $4.99</strong> – download the full-resolution JPG right after payment. Or every photo: $15/month · $150/year.<br>ចុចលើរូប ដើម្បីមើលធំ។ <strong>រូបដើម $4.99</strong> – ទាញយករូប JPG ទំហំពេញភ្លាមៗ ក្រោយបង់ប្រាក់។ ឬរូបទាំងអស់៖ $15/ខែ · $150/ឆ្នាំ។</p>'
 ALL=[]
 for c in EU['countries']:
     for ci in c['cities']:
