@@ -244,7 +244,7 @@ PJS=('<!--ALPOPMAP-->'+ALCSS+'<div id="mapPayModal" class="photo-membership-over
  '<div class="photo-plan yearly" style="margin-top:18px"><h3>All Temple Maps</h3><div class="photo-plan-price">$10.99 <span>/ one time</span></div>'
  '<ul><li>GPS map for every temple</li><li>Use as many times as you like</li><li>Support Khmer heritage documentation</li></ul>'
  '<button class="photo-pay-btn" onclick="try{localStorage.setItem(\'al_maps_ret\',location.pathname)}catch(e){}alPay(\'maps\')">Unlock all maps — $10.99</button></div>'
- '<p class="photo-membership-note"><strong>Secure payment by Stripe.</strong> AngkorLens never sees or stores your card details. After payment, Samnang Loy will email you within 24 hours.</p></div></div>'
+ '<p class="photo-membership-note"><strong>Secure payment by Stripe.</strong> AngkorLens never sees or stores your card details. After payment, the download page opens right away. Questions: WhatsApp +85593496561 or Telegram @samnang676.</p></div></div>'
  '<script>window.AL_PM='+json.dumps(PM,ensure_ascii=False).replace('</','<\\/')+';window.AL_PT='+json.dumps(PT,ensure_ascii=False)+';window.AL_PN='+json.dumps(PN,ensure_ascii=False)+';'+'window.AL_OLD='+json.dumps(OLDSL)+';'+'window.AL_PH='+json.dumps(json.load(open(R+'tools/popup_hist.json')),ensure_ascii=False).replace('</','<\\/')+';'
  '(function(){var K="al_maps_v1",U="al_maps_unlocked",F=5,m=document.getElementById("mapPayModal");'
  'function get(){try{var a=JSON.parse(localStorage.getItem(K)||"[]");return Array.isArray(a)?a:[]}catch(e){return[]}}'
