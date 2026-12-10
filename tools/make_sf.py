@@ -61,17 +61,54 @@ def hero_html(slides,name,ptext):
     ims=''.join((f'<img class="on" src="{img(f,1920)[0]}" alt="{html.escape(a)}" fetchpriority="high">' if i==0 else f'<img data-src="{img(f,1920)[0]}" alt="{html.escape(a)}">') for i,(f,a) in enumerate(slides))
     return f'<section class="euhero">{ims}<div><small>EXPLORE</small><h1>Welcome to <em>{html.escape(name)}</em></h1><p>{ptext}</p></div></section>'
 SF_SLIDES=[["sf-goldengate-1.jpg","The Golden Gate Bridge"],["sf-painted-1.jpg","The Painted Ladies and the city skyline"],["sf-coit-5.jpg","Downtown San Francisco from Coit Tower"],["sf-lombard-3.jpg","Lombard Street"],["sf-palace-1.jpg","Palace of Fine Arts"],["sf-cityhall-14.jpg","San Francisco City Hall lit up at night"],["sf-teagarden-1.jpg","Japanese Tea Garden"],["sf-goldengate-13.jpg","The Golden Gate Bridge"]]
+# Shared coloured sections + one-row scrolling cards (same look as Europe) — owner 2026-12-09
+BLK_CSS='''<style>.eublk{display:grid;grid-template-columns:1fr 2.2fr;gap:34px;align-items:start;margin:0 0 50px;padding:30px;border-radius:22px;background:var(--bg);border-left:8px solid var(--ac)}
+.eublk .k{color:var(--ac);letter-spacing:.18em;font-weight:800;font-size:13px}
+.eublk h2{font-size:clamp(34px,4vw,54px);line-height:1.05;margin:8px 0 14px}
+.eublk h2 em{display:block;font-family:Georgia,serif;color:var(--ac)}
+.eublk>div{min-width:0}.eusc{position:relative}.euc{display:flex;flex-wrap:nowrap;gap:20px;overflow-x:auto;scroll-snap-type:x mandatory;scroll-behavior:smooth;padding-bottom:10px;-webkit-overflow-scrolling:touch}.euc a{flex:0 0 min(300px,72vw);scroll-snap-align:start}.eunav{position:absolute;top:calc(min(300px,72vw)/2 - 22px);width:44px;height:44px;border-radius:50%;border:0;background:rgba(255,255,255,.92);box-shadow:0 2px 8px rgba(0,0,0,.25);font-size:26px;line-height:44px;cursor:pointer;color:#222;z-index:2}.eunav.l{left:-10px}.eunav.r{right:-10px}
+.euc a{text-decoration:none;color:#221F1C}.euc img{width:100%;aspect-ratio:1/1;object-fit:cover;border-radius:6px;display:block;background:#e8e0d2}
+.euc b{display:block;font-size:21px;margin:12px 0 4px;line-height:1.2;color:#1f1a17}.euc span{display:block;font-size:15px;color:#4a4540}.euc i{display:block;font-style:normal;color:#7A5A1E;font-size:14px;margin-top:4px}
+.eublk.c0{--bg:#fbe3df;--ac:#b8321c}.eublk.c1{--bg:#dfeaf8;--ac:#1f5fa8}.eublk.c2{--bg:#e2f1df;--ac:#2f7a2a}.eublk.c3{--bg:#fbf0d6;--ac:#a86a00}.eublk.c4{--bg:#ece2f6;--ac:#6b3fa0}.eublk.c5{--bg:#dcf2f0;--ac:#137a72}.eublk.c6{--bg:#fde4ef;--ac:#b0306a}.eublk.c7{--bg:#e6ebef;--ac:#34566b}.eublk.c8{--bg:#fdeadb;--ac:#c2551a}.eublk.c9{--bg:#e4f3e6;--ac:#4a7a1d}
+@media(max-width:900px){.eublk{padding:20px;grid-template-columns:1fr}}
+</style>'''
+BLK_JS='<script>document.querySelectorAll(".eusc").forEach(function(w){var c=w.querySelector(".euc");function st(){var l=w.querySelector(".l"),r=w.querySelector(".r");l.style.display=c.scrollLeft>5?"":"none";r.style.display=c.scrollLeft+c.clientWidth<c.scrollWidth-5?"":"none"}w.querySelector(".l").onclick=function(){c.scrollBy({left:-c.clientWidth*0.8})};w.querySelector(".r").onclick=function(){c.scrollBy({left:c.clientWidth*0.8})};c.addEventListener("scroll",st);addEventListener("resize",st);st()})</script>'
+def blk_card(href,src,alt,name,line,km):
+    return f'<a href="{href}"><img loading="lazy" src="{src}" alt="{html.escape(alt)}"><b>{html.escape(name)}</b><span>{html.escape(line)}</span><i>{html.escape(km)}</i></a>'
+def blk_section(col,sid,kicker,title,intro,introkm,cards):
+    return (f'<section class="eublk c{col}" id="{sid}"><div><div class="k">{html.escape(kicker)}</div><h2>Must-See <em>{html.escape(title)}</em></h2>'
+            f'<p>{html.escape(intro)}</p><p class="kmtxt">{html.escape(introkm)}</p></div><div class="eusc"><button class="eunav l" aria-label="Scroll left">‹</button>'
+            f'<div class="euc">{cards}</div><button class="eunav r" aria-label="Scroll right">›</button></div></section>')
+SF_GROUPS=[
+ (0,'golden-gate','THE BAY','Golden Gate & the Marina',['goldengate','palace'],
+  'The red bridge over the Golden Gate strait and the Palace of Fine Arts by its lagoon in the Marina District.',
+  'ស្ពានពណ៌ក្រហមឆ្លងកាត់ច្រកសមុទ្រ Golden Gate និងវិមានវិចិត្រសិល្បៈក្បែរបឹងរបស់វា នៅសង្កាត់ Marina។'),
+ (1,'hills','HILLS & VIEWS','Hills & Views',['lombard','coit','painted','hills'],
+  'The winding curves of Lombard Street, the view from Coit Tower, the Victorian houses of Alamo Square and the city seen from its hills.',
+  'ផ្លូវកោងៗ Lombard Street ទិដ្ឋភាពពីលើប៉ម Coit Tower ផ្ទះបុរាណ Victorian នៅ Alamo Square និងទីក្រុងមើលពីលើភ្នំ។'),
+ (3,'downtown','DOWNTOWN','Downtown, Chinatown & Nob Hill',['ferry','chinatown','california','grace'],
+  'The Ferry Building on the waterfront, the lanterns of Chinatown, the cable cars on California Street and Grace Cathedral on Nob Hill.',
+  'អគារ Ferry Building នៅមាត់សមុទ្រ ចង្កៀងក្រហមនៅសង្កាត់ចិន រថភ្លើងខ្សែកាបនៅផ្លូវ California និងវិហារ Grace Cathedral លើភ្នំ Nob Hill។'),
+ (4,'civic-center','CIVIC CENTER','City Hall',['civic','cityhall'],
+  'San Francisco City Hall with its great dome, by day and lit up in colours for Pride at night.',
+  'សាលាក្រុង San Francisco ដែលមានដំបូលមូលធំ ទាំងពេលថ្ងៃ និងពេលយប់ភ្លឺពណ៌ក្នុងពិធីបុណ្យ Pride។'),
+ (2,'golden-gate-park','GOLDEN GATE PARK','Golden Gate Park',['teagarden','pavilion','bandshell'],
+  'The Japanese Tea Garden, the Chinese Pavilion at Stow Lake and the Music Concourse Bandshell, all inside Golden Gate Park.',
+  'សួនតែជប៉ុន ពន្លាចិននៅបឹង Stow Lake និងឆាកតន្ត្រី Music Concourse ដែលសុទ្ធតែស្ថិតនៅក្នុងសួន Golden Gate Park។')]
 cards=''.join(f'<a class="c" href="/san-francisco-{p["slug"]}.html"><img loading="lazy" src="{img(f"sf-{p["key"]}-1.jpg",480)[0]}" alt="{html.escape(p["name"])}, San Francisco"><b>{html.escape(p["name"])}</b><i>{html.escape(p["km"])}</i><span>{html.escape(p["sub"])} · {p["n"]} photos</span></a>' for p in SF)
 hd='Photographs of San Francisco by Samnang Loy: Golden Gate Bridge, Painted Ladies, Lombard Street, Chinatown, City Hall, Palace of Fine Arts and more, in English and Khmer.'
 ld={"@context":"https://schema.org","@type":"CollectionPage","name":"San Francisco Through My Lens","description":hd,"url":SF_URLS[0],
     "hasPart":[{"@type":"TouristAttraction","name":p['name'],"url":f"https://www.angkorlens.com/san-francisco-{p['slug']}.html"} for p in SF]}
+_SP={p['key']:p for p in SF}
+assert sorted(k for g in SF_GROUPS for k in g[4])==sorted(_SP)
+SF_BLOCKS=''.join(blk_section(col,'sf-'+sid,kick,title,intro,ik,''.join(blk_card(f"/san-francisco-{_SP[k]['slug']}.html",img(f"sf-{k}-1.jpg",600)[0],_SP[k]['name']+', San Francisco',_SP[k]['name'],f"{_SP[k]['sub']} · {_SP[k]['n']} photos",_SP[k]['km']) for k in keys)) for col,sid,kick,title,keys,intro,ik in SF_GROUPS)
 out['san-francisco.html']=head('San Francisco Through My Lens – Photos of 15 Places | AngkorLens',hd,SF_URLS[0],img('sf-goldengate-1.jpg',1200)[0],ld)+f'''
 <style>main{{max-width:1500px}}.list{{grid-template-columns:repeat(4,1fr);gap:18px}}.c img{{height:auto;aspect-ratio:4/3}}.c b{{font-size:19px}}
 @media(max-width:900px){{.list{{grid-template-columns:repeat(2,1fr);gap:12px}}.c b{{font-size:16px}}}}</style>
 {HERO_CSS}<p class="crumb"><a href="/">Home</a> › San Francisco</p>
 {hero_html(SF_SLIDES,'San Francisco','<strong>San Francisco Through My Lens</strong> · សាន់ហ្វ្រាន់ស៊ីស្កូ តាមកែវថតរបស់ខ្ញុំ<br>'+str(len(SF))+' places in San Francisco, California, photographed by Samnang Loy. Tap a place to see its photos and story in English and Khmer.<br>ចុចលើកន្លែងណាមួយ ដើម្បីមើលរូបថត និងរឿងរ៉ាវជាភាសាអង់គ្លេស និងខ្មែរ។')}
-<div class="list">{cards}</div>
-<a class="cta" href="/">← Back to AngkorLens</a></main><footer>© AngkorLens · Samnang Loy</footer>{HERO_JS}</body></html>'''
+{BLK_CSS}{SF_BLOCKS}
+<a class="cta" href="/">← Back to AngkorLens</a></main><footer>© AngkorLens · Samnang Loy</footer>{BLK_JS}{HERO_JS}</body></html>'''
 
 exec(open(S+'make_reno.py').read())
 exec(open(S+'make_europe.py').read())
