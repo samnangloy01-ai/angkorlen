@@ -47,10 +47,10 @@ for j,(c,ci,p) in enumerate(ALL):
 <section class="story"><div class="facts">{facts}</div>{en}<p style="font-size:14px;color:#6b6258"><em>Sources: {html.escape(p['src'])}</em></p>
 <hr><div class="kmtxt">{km}</div></section>
 {PROMO}
-{'<h2 style="font-family:Georgia,serif">More photos · រូបថតបន្ថែម</h2><p class="lockmsg">🔒 Tap any photo to see it full size or buy the original. · ចុចលើរូប ដើម្បីមើលទំហំធំ ឬទិញរូបដើម។</p><div class="grid">'+thumbs+'</div>' if thumbs else ''}
+{'<p class="lockmsg" style="font-weight:700">🕯️ This memorial photo is shared free, in remembrance. It is not for sale. · រូបរំលឹកនេះចែកជូនដោយឥតគិតថ្លៃ ដើម្បីការចងចាំ។ មិនមែនសម្រាប់លក់ទេ។</p>' if p.get('free') else ''}{'<h2 style="font-family:Georgia,serif">More photos · រូបថតបន្ថែម</h2><p class="lockmsg">🔒 Tap any photo to see it full size or buy the original. · ចុចលើរូប ដើម្បីមើលទំហំធំ ឬទិញរូបដើម។</p><div class="grid">'+thumbs+'</div>' if thumbs else ''}
 <a class="cta" href="/europe.html">← All of Europe</a>
 <h2 style="font-family:Georgia,serif;margin-top:34px">More in {html.escape(ci['name'])}</h2><nav class="more">{more}</nav>
-</main><footer>© AngkorLens · Samnang Loy</footer>'''+LB+'</body></html>'
+</main><footer>© AngkorLens · Samnang Loy</footer>'''+('' if p.get('free') else LB)+'</body></html>'
 # hub
 ALLC=[('netherlands','The Netherlands','ហូឡង់'),('belgium','Belgium','បែលហ្សិក'),('germany','Germany','អាល្លឺម៉ង់'),('france','France','បារាំង'),('switzerland','Switzerland','ស្វីស')]
 have={c['key']:c for c in EU['countries']}
