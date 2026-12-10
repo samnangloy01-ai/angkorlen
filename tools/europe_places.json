@@ -3044,9 +3044,44 @@
               "src": "Rüdesheim tourism (ruedesheim.de)"
             },
             {
+              "key": "adlerturm",
+              "slug": "adlerturm-eagle-tower",
+              "n": 1,
+              "name": "Adlerturm (Eagle Tower)",
+              "km": "ប៉ម Adlerturm (ប៉មឥន្ទ្រី)",
+              "sub": "Late Gothic tower · 2nd half of the 15th century",
+              "short": "A tall white late Gothic tower with red battlements, left from Rüdesheim's old town wall by the Rhine.",
+              "shortkm": "ប៉មពណ៌សខ្ពស់បែប Gothic ចុងក្រោយ មានកំពែងរាងធ្មេញពណ៌ក្រហម ដែលនៅសល់ពីកំពែងទីក្រុងចាស់ Rüdesheim ក្បែរទន្លេ Rhine។",
+              "facts": [
+                [
+                  "Built",
+                  "2nd half of the 15th century"
+                ],
+                [
+                  "Was",
+                  "Corner tower of the town wall"
+                ],
+                [
+                  "Name",
+                  "From the inn 'Zum Adler'"
+                ]
+              ],
+              "d": [
+                "The Adlerturm is a late Gothic defensive tower, one of the last pieces of Rüdesheim's medieval town fortifications. It was built in the second half of the 15th century as the south-eastern corner of the town wall, and it once stood right on the bank of the Rhine.",
+                "In the 19th century the tower held an inn called 'Zum Adler' (The Eagle), which gave the tower its name. The poet Johann Wolfgang von Goethe stayed there on his visits to Rüdesheim and enjoyed the view over the Rhine from its windows.",
+                "In my photograph, on a sunny summer day with big white clouds: the round white tower with red window frames, its crown of battlements and small turrets above a row of red stone arches, a red flag on top, the lower round bastion with its own battlements, a pink house with blue shutters beside it, and flower boxes in the front."
+              ],
+              "dk": [
+                "Adlerturm ជាប៉មការពារបែប Gothic ចុងក្រោយ ដែលជាផ្នែកចុងក្រោយមួយនៃកំពែងការពារទីក្រុង Rüdesheim សម័យមជ្ឈិមសម័យ។ វាត្រូវបានសាងសង់នៅពាក់កណ្តាលទីពីរនៃសតវត្សទី 15 ជាជ្រុងខាងត្បូងឆៀងខាងកើតនៃកំពែងទីក្រុង ហើយធ្លាប់ឈរនៅមាត់ទន្លេ Rhine ផ្ទាល់។",
+                "នៅសតវត្សទី 19 ប៉មនេះមានផ្ទះសំណាក់មួយឈ្មោះ 'Zum Adler' (ឥន្ទ្រី) ដែលជាប្រភពឈ្មោះរបស់ប៉ម។ កវី Johann Wolfgang von Goethe បានស្នាក់នៅទីនោះពេលមកលេង Rüdesheim ហើយបានរីករាយមើលទេសភាពទន្លេ Rhine ពីបង្អួចរបស់វា។",
+                "ក្នុងរូបថតរបស់ខ្ញុំ នៅថ្ងៃរដូវក្តៅមានពន្លឺថ្ងៃ និងពពកសធំៗ៖ ប៉មមូលពណ៌សដែលមានស៊ុមបង្អួចក្រហម កំពូលកំពែងរាងធ្មេញ និងប៉មតូចៗ ពីលើជួរធ្នូថ្មក្រហម ទង់ក្រហមនៅលើកំពូល បន្ទាយមូលខាងក្រោមដែលមានកំពែងរាងធ្មេញ ផ្ទះពណ៌ផ្កាឈូកមានបង្អួចបិទពណ៌ខៀវនៅក្បែរ និងប្រអប់ផ្កានៅខាងមុខ។"
+              ],
+              "src": "Rüdesheim Tourist AG (ruedesheim.de); Rheinsteig; tower plaque (hmdb.org)"
+            },
+            {
               "key": "niederwald",
               "slug": "niederwald-monument",
-              "n": 5,
+              "n": 6,
               "name": "Niederwald Monument",
               "km": "វិមាន Niederwalddenkmal",
               "sub": "1877–1883 · 38 m",
@@ -3072,18 +3107,18 @@
               ],
               "d": [
                 "The Niederwald Monument stands on the edge of the forest above Rüdesheim. It was built between 1877 and 1883 to plans by the sculptor Johannes Schilling and the architect Karl Weißbach, to commemorate the founding of the German Empire in 1871 after the Franco-Prussian War. The whole monument is 38 metres high, and the figure of Germania at the top, about 12 metres tall, holds the imperial crown and sword. It was inaugurated on 28 September 1883.",
-                "In my photographs, on a cloudy summer day: the front with Germania raising the crown, the great relief of soldiers and princes, and below it the figures of the Rhine and Moselle; the angel of peace with an olive branch and a horn of plenty; Germania from behind with her sword and eagle throne; and the tall stone pedestal rising between dark trees."
+                "In my photographs, on a cloudy summer day: the front with Germania raising the crown, the great relief of soldiers and princes, and below it the figures of the Rhine and Moselle; the angel of peace with an olive branch and a horn of plenty; Germania from behind with her sword and eagle throne; and the tall stone pedestal rising between dark trees. And from a boat on the Rhine: the monument high above the steep terraced vineyards and their stone walls."
               ],
               "dk": [
                 "វិមាន Niederwald ឈរនៅមាត់ព្រៃពីលើ Rüdesheim។ វាត្រូវបានសាងសង់ចន្លោះឆ្នាំ 1877 ដល់ 1883 តាមប្លង់របស់ជាងចម្លាក់ Johannes Schilling និងស្ថាបត្យករ Karl Weißbach ដើម្បីរំលឹកការបង្កើតចក្រភពអាល្លឺម៉ង់នៅឆ្នាំ 1871 បន្ទាប់ពីសង្គ្រាមបារាំង-ព្រុស្ស៊ី។ វិមានទាំងមូលខ្ពស់ 38 ម៉ែត្រ ហើយរូប Germania នៅលើកំពូល ខ្ពស់ប្រហែល 12 ម៉ែត្រ កាន់មកុដ និងដាវអធិរាជ។ វាត្រូវបានសម្ពោធនៅថ្ងៃទី 28 ខែកញ្ញា ឆ្នាំ 1883។",
-                "ក្នុងរូបថតរបស់ខ្ញុំ នៅថ្ងៃរដូវក្តៅមានពពក៖ ផ្នែកខាងមុខដែល Germania លើកមកុដ ចម្លាក់ធំនៃទាហាន និងព្រះអង្គម្ចាស់ និងនៅខាងក្រោមរូបទន្លេ Rhine និង Moselle ទេវតាសន្តិភាពកាន់មែកអូលីវ និងស្នែងសម្បូរបែប Germania មើលពីខាងក្រោយជាមួយដាវ និងបល្ល័ង្កឥន្ទ្រី និងជើងថ្មខ្ពស់លេចឡើងនៅចន្លោះដើមឈើខ្មៅ។"
+                "ក្នុងរូបថតរបស់ខ្ញុំ នៅថ្ងៃរដូវក្តៅមានពពក៖ ផ្នែកខាងមុខដែល Germania លើកមកុដ ចម្លាក់ធំនៃទាហាន និងព្រះអង្គម្ចាស់ និងនៅខាងក្រោមរូបទន្លេ Rhine និង Moselle ទេវតាសន្តិភាពកាន់មែកអូលីវ និងស្នែងសម្បូរបែប Germania មើលពីខាងក្រោយជាមួយដាវ និងបល្ល័ង្កឥន្ទ្រី និងជើងថ្មខ្ពស់លេចឡើងនៅចន្លោះដើមឈើខ្មៅ។ និងពីលើទូកក្នុងទន្លេ Rhine៖ វិមាននៅខ្ពស់ពីលើចម្ការទំពាំងបាយជូររាបស្មើជាថ្នាក់ៗដ៏ចោត និងជញ្ជាំងថ្មរបស់វា។"
               ],
               "src": "Schlösser und Gärten Hessen; ruedesheim.de; Wikipedia (Niederwalddenkmal, Rüdesheim, St. Jakobus); Rheinsteig"
             },
             {
               "key": "views",
               "slug": "views-over-the-rhine-ruedesheim",
-              "n": 6,
+              "n": 31,
               "name": "Views over the Rhine",
               "km": "ទេសភាពលើទន្លេ Rhine",
               "sub": "From the Niederwald and the vineyards",
@@ -3101,13 +3136,46 @@
               ],
               "d": [
                 "From the terrace of the Niederwald Monument and the vineyard paths below it, the Rhine opens wide, with long wooded islands, the roofs of Rüdesheim and Bingen on the far bank. In the town stands the Boosenburg, a castle from the 12th century whose tall stone keep survives beside a Gothic Revival villa.",
-                "In my photographs, under heavy summer clouds: the river and its islands stretching to the horizon, a row of white river cruise ships moored along the quay, the old town with its church tower and castle keeps among the vines, the Boosenburg keep behind its pink-and-white villa, and Bingen spread over the hill across the water."
+                "In my photographs, under heavy summer clouds: the river and its islands stretching to the horizon, a row of white river cruise ships moored along the quay, the old town with its church tower and castle keeps among the vines, the Boosenburg keep behind its pink-and-white villa, and Bingen spread over the hill across the water.",
+                "In my other photographs, on bright summer days and under grey clouds: Rüdesheim's roofs, church tower and castle keeps between the vineyards and the river, the wooded islands and cruise ships on the Rhine, Bingen spread below its wooded hill across the water, a wide panorama with the Niederwald Monument on the left, winding paths through the vineyards, the terrace of the monument above the river, and, far across the river, the neo-Gothic pilgrimage chapel of St. Roch on the Rochusberg above Bingen, built in 1895.",
+                "From the river itself: the St. Roch Chapel high on its wooded hill above the willows on the far bank, once rising above a bank of morning mist, a close view of the cruise ships at the quay, and the houses of the far shore below a green hillside under grey clouds."
               ],
               "dk": [
                 "ពីរាននៃវិមាន Niederwald និងផ្លូវតាមចម្ការទំពាំងបាយជូរខាងក្រោម ទន្លេ Rhine បើកទូលាយ ជាមួយកោះព្រៃវែងៗ ដំបូលផ្ទះនៃ Rüdesheim និង Bingen នៅត្រើយម្ខាង។ នៅក្នុងទីក្រុងមាន Boosenburg ជាប្រាសាទពីសតវត្សទី 12 ដែលប៉មថ្មខ្ពស់របស់វានៅសល់ក្បែរវីឡាបែប Gothic Revival។",
-                "ក្នុងរូបថតរបស់ខ្ញុំ នៅក្រោមពពករដូវក្តៅក្រាស់៖ ទន្លេ និងកោះរបស់វាលាតសន្ធឹងដល់ជើងមេឃ ជួរកប៉ាល់ទេសចរណ៍ពណ៌សចតតាមមាត់ទន្លេ ទីក្រុងចាស់ជាមួយប៉មវិហារ និងប៉មប្រាសាទនៅក្នុងចំណោមចម្ការទំពាំងបាយជូរ ប៉ម Boosenburg នៅខាងក្រោយវីឡាពណ៌ផ្កាឈូកស និង Bingen លាតសន្ធឹងលើភ្នំឆ្លងទឹក។"
+                "ក្នុងរូបថតរបស់ខ្ញុំ នៅក្រោមពពករដូវក្តៅក្រាស់៖ ទន្លេ និងកោះរបស់វាលាតសន្ធឹងដល់ជើងមេឃ ជួរកប៉ាល់ទេសចរណ៍ពណ៌សចតតាមមាត់ទន្លេ ទីក្រុងចាស់ជាមួយប៉មវិហារ និងប៉មប្រាសាទនៅក្នុងចំណោមចម្ការទំពាំងបាយជូរ ប៉ម Boosenburg នៅខាងក្រោយវីឡាពណ៌ផ្កាឈូកស និង Bingen លាតសន្ធឹងលើភ្នំឆ្លងទឹក។",
+                "ក្នុងរូបថតផ្សេងទៀតរបស់ខ្ញុំ នៅថ្ងៃរដូវក្តៅភ្លឺស្វាង និងក្រោមពពកប្រផេះ៖ ដំបូលផ្ទះ ប៉មវិហារ និងប៉មប្រាសាទនៃ Rüdesheim នៅចន្លោះចម្ការទំពាំងបាយជូរ និងទន្លេ កោះព្រៃ និងកប៉ាល់ទេសចរណ៍លើទន្លេ Rhine ទីក្រុង Bingen លាតសន្ធឹងនៅក្រោមភ្នំព្រៃរបស់វានៅត្រើយម្ខាង ទេសភាពពេញវង់ធំទូលាយដែលមានវិមាន Niederwald នៅខាងឆ្វេង ផ្លូវកោងៗកាត់ចម្ការទំពាំងបាយជូរ រាននៃវិមាននៅពីលើទន្លេ និងនៅឆ្ងាយត្រើយម្ខាងទន្លេ វិហារធម្មយាត្រា St. Roch បែប neo-Gothic នៅលើភ្នំ Rochusberg ពីលើ Bingen ដែលសាងសង់ឆ្នាំ 1895។",
+                "ពីលើទន្លេផ្ទាល់៖ វិហារ St. Roch ខ្ពស់លើភ្នំព្រៃរបស់វា ពីលើដើមស្រល់ទឹក (willow) នៅត្រើយម្ខាង ម្តងលេចឡើងពីលើអ័ព្ទពេលព្រឹក ទិដ្ឋភាពជិតនៃកប៉ាល់ទេសចរណ៍នៅកំពង់ផែ និងផ្ទះនៅត្រើយម្ខាងនៅក្រោមភ្នំបៃតង ក្រោមពពកប្រផេះ។"
               ],
-              "src": "Schlösser und Gärten Hessen; ruedesheim.de; Wikipedia (Niederwalddenkmal, Rüdesheim, St. Jakobus); Rheinsteig"
+              "src": "Schlösser und Gärten Hessen; ruedesheim.de; Wikipedia (Niederwalddenkmal, Rüdesheim, St. Jakobus); Rheinsteig; Rheinhessen Touristik (Rochuskapelle)"
+            },
+            {
+              "key": "fog",
+              "slug": "misty-morning-on-the-rhine",
+              "n": 8,
+              "name": "Misty Morning on the Rhine",
+              "km": "ព្រឹកអ័ព្ទលើទន្លេ Rhine",
+              "sub": "Rhine kilometre 526 · near Rüdesheim",
+              "short": "Pollarded plane trees, white benches and a low sun glowing through thick fog on the Rhine bank.",
+              "shortkm": "ដើមឈើ plane ដែលកាត់មែក កៅអីពណ៌ស និងព្រះអាទិត្យទាបភ្លឺកាត់អ័ព្ទក្រាស់ នៅមាត់ទន្លេ Rhine។",
+              "facts": [
+                [
+                  "Where",
+                  "Rhine bank at kilometre 526, near Rüdesheim"
+                ],
+                [
+                  "Kilometre signs",
+                  "Mark the distance along the Rhine for ships"
+                ]
+              ],
+              "d": [
+                "Along the Rhine, large white signs with black numbers mark the river kilometres for shipping. Kilometre 526 lies near Rüdesheim, where the Middle Rhine Valley begins on many maps.",
+                "In my photographs, on a cold misty morning: a row of pollarded plane trees with knobbly branches along a stone quay, white benches on the frosty grass, tall poplars fading into the fog, the pale sun glowing through the mist above the trees and shining on the water, and the white sign '526' in front of the bare trees."
+              ],
+              "dk": [
+                "តាមបណ្តោយទន្លេ Rhine មានស្លាកសញ្ញាពណ៌សធំៗដែលមានលេខខ្មៅ សម្គាល់គីឡូម៉ែត្រទន្លេសម្រាប់កប៉ាល់។ គីឡូម៉ែត្រទី 526 ស្ថិតនៅជិត Rüdesheim ដែលជាកន្លែងចាប់ផ្តើមជ្រលងទន្លេ Rhine កណ្តាលនៅលើផែនទីជាច្រើន។",
+                "ក្នុងរូបថតរបស់ខ្ញុំ នៅព្រឹកត្រជាក់មានអ័ព្ទ៖ ជួរដើមឈើ plane ដែលកាត់មែក មានមែកដុះជាដុំៗតាមមាត់កំពង់ថ្ម កៅអីពណ៌សលើស្មៅមានទឹកកក ដើម poplar ខ្ពស់ៗបាត់ក្នុងអ័ព្ទ ព្រះអាទិត្យស្លេកភ្លឺកាត់អ័ព្ទពីលើដើមឈើ និងចាំងលើទឹក និងស្លាកពណ៌ស '526' នៅមុខដើមឈើគ្មានស្លឹក។"
+              ],
+              "src": "ADAC Maps (Rheintal); Wikipedia (Rüdesheim am Rhein)"
             },
             {
               "key": "jakobus",
