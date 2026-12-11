@@ -784,6 +784,7 @@ tick();setInterval(function(){if(!document.hidden)tick()},5000);
 }
 if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",go);else go();
 })();</script><!--/ALHEROTOP-->
+<style id="al-tourclamp">.altr-desc{display:-webkit-box;-webkit-line-clamp:3;line-clamp:3;-webkit-box-orient:vertical;overflow:hidden;flex:0 0 auto;max-height:4.8em}.altr-foot{margin-top:auto}.altr-fd{font-size:13px;line-height:1.55;color:#6b6256;margin:-4px 0 12px}</style>
 </head>
 <body class="bg-[#fafafa] text-neutral-800 antialiased min-h-screen flex flex-col justify-between">
 
@@ -5925,6 +5926,7 @@ window.alvdMove=function(d){t.scrollBy({left:d*Math.max(300,t.clientWidth*0.8),b
   <button type="button" class="altr-x" aria-label="Close" onclick="altrClose()">&times;</button>
   <h3 id="altrTitle">Booking request</h3>
   <p class="altr-ft" id="altrTourName"></p>
+  <p class="altr-fd" id="altrTourDesc"></p>
   <label for="altrTour">Tour</label><select id="altrTour"></select>
   <label for="altrName">Your full name</label><input id="altrName" required autocomplete="name">
   <div class="altr-row2"><div><label for="altrDate">Tour date</label><input id="altrDate" type="date" required></div>
@@ -5969,7 +5971,7 @@ T.forEach(function(t){
 });
 var M=document.getElementById('altrModal');
 function cur(){for(var i=0;i<T.length;i++)if(T[i][0]===sel.value)return T[i];return T[0];}
-function upd(){var t=cur(),n=Math.max(1,parseInt(document.getElementById('altrGuests').value||'1',10));document.getElementById('altrTotal').textContent='$'+(t[4]*n).toFixed(2);document.getElementById('altrTourName').textContent=t[2];}
+function upd(){var t=cur(),n=Math.max(1,parseInt(document.getElementById('altrGuests').value||'1',10));document.getElementById('altrTotal').textContent='$'+(t[4]*n).toFixed(2);document.getElementById('altrTourName').textContent=t[2];var _d=document.getElementById('altrTourDesc');if(_d)_d.textContent=t[5];}
 window.altrOpen=function(id){if(id)sel.value=id;upd();var d=document.getElementById('altrDate');if(!d.min){var x=new Date();x.setDate(x.getDate()+1);d.min=x.toISOString().slice(0,10);}M.classList.add('open');document.body.style.overflow='hidden';};
 window.altrClose=function(){M.classList.remove('open');document.body.style.overflow='';};
 g.addEventListener('click',function(e){var b=e.target.closest('[data-tour]');if(b)altrOpen(b.getAttribute('data-tour'));});
