@@ -385,7 +385,7 @@ HT=('<!--ALHEROTOP--><style id="al-herotop">'
  'header button.al-soc{background:#B8862F!important}'
  'header .al-tour-btn{background:#B8862F!important;color:#fff!important;border-color:#B8862F!important}'
  'header nav{margin-left:12px!important;margin-right:8px!important}'
- 'header nav>*+*{margin-left:14px!important}'
+ 'header nav>*+*{margin-left:12px!important}header .al-soc+.al-soc,header .al-soc+.al-tour-btn{margin-left:6px!important}'
  '</style><link rel="preconnect" href="https://wsrv.nl" crossorigin><script>'+HEROJS+'</script><!--/ALHEROTOP-->')
 if '<!--ALHEROTOP-->' in s:
     s=s[:s.index('<!--ALHEROTOP-->')]+HT+s[s.index('<!--/ALHEROTOP-->')+17:]
@@ -435,4 +435,18 @@ if _o in s and 'id="altrTourDesc"' not in s:
 _o="document.getElementById('altrTourName').textContent=t[2];}"
 if _o in s:
     s=s.replace(_o,"document.getElementById('altrTourName').textContent=t[2];var _d=document.getElementById('altrTourDesc');if(_d)_d.textContent=t[5];}",1)
+# TikTok @angkorlens next to the other icons (owner, 2026-12-11)
+_tt_d='<a href="https://www.tiktok.com/@angkorlens" target="_blank" rel="noopener noreferrer" class="w-9 h-9 rounded-full al-soc flex items-center justify-center transition" title="TikTok: @angkorlens">\n                        <i class="fa-brands fa-tiktok text-sm"></i>\n                    </a>\n                    '
+_ig_d='<a href="https://www.instagram.com/samnang_2022" target="_blank" rel="noopener noreferrer" class="w-9 h-9 rounded-full al-soc'
+if 'title="TikTok: @angkorlens"' not in s and _ig_d in s:
+    _i=s.index(_ig_d); _j=s.index('</a>',_i)+4
+    s=s[:_j]+'\n                    '+_tt_d.rstrip()+s[_j:]
+_ig_m='<a href="https://www.instagram.com/samnang_2022" target="_blank" class="w-8 h-8 rounded-full'
+if 'aria-label="TikTok"' not in s and _ig_m in s:
+    _i=s.index(_ig_m); _j=s.index('</a>',_i)+4
+    s=s[:_j]+'\n                <a href="https://www.tiktok.com/@angkorlens" target="_blank" aria-label="TikTok" class="w-8 h-8 rounded-full bg-black text-white flex items-center justify-center"><i class="fa-brands fa-tiktok text-xs"></i></a>'+s[_j:]
+if '"https://www.tiktok.com/@angkorlens"]' not in s:
+    s=s.replace('"https://www.instagram.com/samnang_2022"]','"https://www.instagram.com/samnang_2022","https://www.tiktok.com/@angkorlens"]',1)
+if 'a.al-soc[href*=tiktok]' not in s:
+    s=s.replace('header button.al-soc{background:#B8862F!important}','header a.al-soc[href*=tiktok]{background:#000!important}header button.al-soc{background:#B8862F!important}',1)
 open(f,'w').write(s); print('homepage top: wide hero, coloured icons')
