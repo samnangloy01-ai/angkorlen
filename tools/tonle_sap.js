@@ -21,6 +21,8 @@ function open(){var O=document.getElementById('alst'),SC=document.getElementById
 function hook(){var o=window.alsfStory;if(!o||o.__tl)return;
  var w=function(k){if(k==='tonlesap'&&open())return;return o.apply(this,arguments);};w.__tl=1;window.alsfStory=w;
  var oh=window.openHeritageIndexItem;if(typeof oh==='function'&&!oh.__tl){var wh=function(it){if(it&&/^floating village$/i.test(String(it.name||'').trim())&&open())return;return oh.apply(this,arguments);};wh.__tl=1;window.openHeritageIndexItem=wh;}
+ function hc(){if(location.hash==='#tonlesap')open();}window.addEventListener('hashchange',hc);setTimeout(hc,300);
+ document.addEventListener('click',function(ev){var a=ev.target.closest&&ev.target.closest('a[href="/#tonlesap"]');if(a&&open()){ev.preventDefault();var r=document.getElementById('alSR');if(r)r.style.display='none';}});
  var SC=document.getElementById('alstSc');if(SC)SC.addEventListener('click',function(ev){var im=ev.target.closest('img[data-buy]');if(im&&typeof window.openPhotoMembership==='function')window.openPhotoMembership(im.getAttribute('data-buy'));});}
 if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',hook);else hook();
 })();

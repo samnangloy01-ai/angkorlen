@@ -161,6 +161,8 @@ for p in sorted(glob.glob(R+'temple-*.html')):
     name=html.unescape(g(r'<h1>(.*?)</h1>')); km=html.unescape(g(r'<p class="km">(.*?)</p>')); sub=html.unescape(g(r'<p class="sub">(.*?)</p>'))
     story=re.sub(r'\s+',' ',html.unescape(re.sub(r'<[^>]+>',' ',g(r'<section class="story">(.*?)</section>'))))[:260]
     idx.append({'u':'/temple-'+slug+'.html','n':name,'k':km,'s':sub if sub!=name else '','t':thumbs.get(slug,''),'x':(slug.replace('-',' ')+' '+story).lower()})
+# Search also finds the Tonle Sap floating villages story on the homepage (owner, 2026-12-11)
+idx.append({'u':'/#tonlesap','n':'Floating Villages · Tonle Sap','k':'ភូមិបណ្តែតទឹក ទន្លេសាប','s':'Chong Khneas · Mechrey','t':'https://angkorlens-photos.samnangloy01.workers.dev/sf-tonlesap-1-t.jpg','x':'floating village villages tonle sap lake chong khneas mechrey boats ចុងឃ្នៀស មេជ្រៃ'})
 SJS=('<!--ALSEARCH--><style>#alSR{position:absolute;left:0;right:0;top:100%;margin-top:8px;background:#fff;border-radius:14px;box-shadow:0 18px 40px rgba(0,0,0,.25);'
  'text-align:left;max-height:420px;overflow:auto;z-index:60;display:none}#alSR a{display:flex;gap:12px;align-items:center;padding:9px 12px;color:#221F1C;text-decoration:none;border-bottom:1px solid #f1ece4}'
  '#alSR a:hover,#alSR a.on{background:#FBF7F0}#alSR img{width:56px;height:42px;object-fit:cover;border-radius:8px;flex:none;background:#eee}#alSR b{display:block;font-size:15px}'
