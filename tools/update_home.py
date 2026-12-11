@@ -407,4 +407,17 @@ if _o in s: s=s.replace(_o,'function frame(){var start=pos;for(var x=start;x<sta
 _o='var slideTimer=null,bookTimer=null;\nfunction build(){'
 if _o in s and 'al-ad-warm' not in s:
     s=s.replace(_o,'var slideTimer=null,bookTimer=null;\n/* al-ad-warm */setTimeout(function(){if(member())return;for(var i=0;i<4&&i<PH.length;i++){var im=new Image();im.src=ws(PH[i][0],1200)}},3000);\nfunction build(){',1)
+# Easier to find (owner, 2026-12-11): Khmer words in the title, a share picture, links to Samnang's accounts for Google
+_T_OLD='AngkorLens | Khmer Temples, Architecture & Heritage'
+_T_NEW='AngkorLens | Khmer Temples · ប្រាសាទខ្មែរ · Architecture & Heritage'
+s=s.replace('<title>'+_T_OLD+'</title>','<title>'+_T_NEW+'</title>',1)
+s=s.replace('property="og:title" content="'+_T_OLD+'"','property="og:title" content="'+_T_NEW+'"',1)
+s=s.replace('name="twitter:title" content="'+_T_OLD+'"','name="twitter:title" content="'+_T_NEW+'"',1)
+if 'property="og:image"' not in s:
+    _oi='https://wsrv.nl/?url=https%3A%2F%2Fangkorlens-photos.samnangloy01.workers.dev%2Fal-feature-angkor-wat.jpg&w=1200&h=630&fit=cover&output=jpg'
+    _i=s.index('<meta property="og:title"')
+    s=s[:_i]+'<meta property="og:image" content="'+_oi+'"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="Angkor Wat, Cambodia, photographed by Samnang Loy"><meta name="twitter:image" content="'+_oi+'">\n    '+s[_i:]
+_o='"url": "https://www.angkorlens.com/"\n        }\n      ]'
+if _o in s and '"sameAs"' not in s:
+    s=s.replace(_o,'"url": "https://www.angkorlens.com/",\n          "sameAs": ["https://www.youtube.com/@Urbanwalkstudio","https://www.facebook.com/UrbanExplorer4K","https://www.instagram.com/samnang_2022"]\n        }\n      ]',1)
 open(f,'w').write(s); print('homepage top: wide hero, coloured icons')
