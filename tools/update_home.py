@@ -420,4 +420,9 @@ if 'property="og:image"' not in s:
 _o='"url": "https://www.angkorlens.com/"\n        }\n      ]'
 if _o in s and '"sameAs"' not in s:
     s=s.replace(_o,'"url": "https://www.angkorlens.com/",\n          "sameAs": ["https://www.youtube.com/@Urbanwalkstudio","https://www.facebook.com/UrbanExplorer4K","https://www.instagram.com/samnang_2022"]\n        }\n      ]',1)
+# Tour cards: Samnang's own photos where he has that temple (owner, 2026-12-11). Other tours keep their credited photos.
+_TOWN={'big':'sf-preahkhan-6c.jpg','beng':'sf-bengmealea-8.jpg','kulen':'sf-thousandlinga-2.jpg','roluos':'sf-bakong-2.jpg','srei':'sf-banteaysrei-1.jpg'}
+for _k,_f in _TOWN.items():
+    _u='https://wsrv.nl/?url='+quote('https://angkorlens-photos.samnangloy01.workers.dev/'+_f,safe='')+'&w=900&q=85&output=jpg'
+    s=re.sub(r"(\n\['"+_k+r"',(?:'[^'\n]*'|\d+),(?:'[^'\n]*'|\d+),(?:'[^'\n]*'|\d+),(?:'[^'\n]*'|\d+),'[^'\n]*'),'[^'\n]*'(?:,'[^'\n]*','[^'\n]*')?\]",lambda m:m.group(1)+",'"+_u+"']",s,count=1)
 open(f,'w').write(s); print('homepage top: wide hero, coloured icons')
