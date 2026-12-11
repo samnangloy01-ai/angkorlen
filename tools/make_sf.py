@@ -1,5 +1,9 @@
 # San Francisco hub + place pages. Run from make.py (uses CSS, LB, img, out, html, json, quote, S).
 SF=json.load(open(S+'sf_places.json'))
+# Corner photo ad on San Francisco pages shows San Francisco photos (owner, 2026-12-11)
+_U=[];[_U.append(f'[WS("sf-{q["key"]}-{i}.jpg"),{json.dumps(q["name"])},"/san-francisco-{q["slug"]}.html"]') for i in (1,2,3) for q in SF if i<=q['n']]
+_k=PROMO.index('P=[[WS("al-feature-angkor-wat.jpg")');_k=PROMO.index('];',_k)+2
+PROMO_SF=PROMO[:_k]+'\nif(/^[/]san-francisco/.test(location.pathname))P=['+','.join(_U[:40])+'];'+PROMO[_k:]
 _t=out['temples.html']; COOKIE=_t[_t.find('<script>/* Google tag'):_t.find('</script></head>')+9]
 SFCSS='''.facts{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 6px}.facts span{background:#fff;border:1px solid #E6DCCB;border-radius:999px;padding:5px 12px;font-size:14px}
 .look{background:#fff7e6;border-radius:14px;padding:12px 16px;margin-top:14px}.kmtxt{font-size:16px;line-height:1.9}
@@ -36,7 +40,7 @@ for j,p in enumerate(SF):
 <div class="mapbox" style="margin:6px 0 18px;padding:12px 16px;background:#fff;border:1px solid #E6DCCB;border-radius:14px;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px"><span>📍 <strong>{html.escape(n)}</strong>, {cty}, California</span><a href="{maps}" target="_blank" rel="noopener" style="display:inline-block;padding:7px 14px;border-radius:999px;background:#8A5A2B;color:#fff;text-decoration:none;font-weight:700;font-size:14px">Open in Google Maps · បើកផែនទី</a></div>
 <section class="story"><div class="facts">{facts}</div>{en}<p class="look"><strong>Look closely:</strong> {html.escape(p['look'])}</p>
 <hr><div class="kmtxt">{km}<p class="look"><strong>សូមសង្កេតមើល៖</strong> {html.escape(p['lk'])}</p></div></section>
-{PROMO}
+{PROMO_SF}
 <h2 style="font-family:Georgia,serif">More photos · រូបថតបន្ថែម</h2><p class="lockmsg">🔒 Tap any photo to see it full size or buy the original. · ចុចលើរូប ដើម្បីមើលទំហំធំ ឬទិញរូបដើម។</p><div class="grid">{thumbs}</div>
 <a class="cta" href="/san-francisco.html">← All San Francisco places</a>
 <h2 style="font-family:Georgia,serif;margin-top:34px">More in San Francisco</h2><nav class="more">{more}</nav>

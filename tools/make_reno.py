@@ -35,6 +35,10 @@ RENO=[
  'ផ្លូវភ្នំកោងៗ ស្លាកសញ្ញាវេន ច្រកចេញស្ងាត់ និងស្លាកសញ្ញាទៅ U.S. 50 និង South Lake Tahoe។')]
 HUBSTYLE = ('<style>main{max-width:1500px}.list{grid-template-columns:repeat(4,1fr);gap:18px}.c img{height:auto;aspect-ratio:4/3}.c b{font-size:19px}'
             '@media(max-width:900px){.list{grid-template-columns:repeat(2,1fr);gap:12px}.c b{font-size:16px}}</style>')
+# Corner photo ad on Reno pages shows Reno photos (owner, 2026-12-11)
+_U=[];[_U.append(f'[WS("{r[5][i]}"),{json.dumps(r[2])},"/reno-{r[1]}.html"]') for i in (0,1,2) for r in RENO if i<len(r[5])]
+_k=PROMO.index('P=[[WS("al-feature-angkor-wat.jpg")');_k=PROMO.index('];',_k)+2
+PROMO_RENO=PROMO[:_k]+'\nif(/^[/]reno/.test(location.pathname))P=['+','.join(_U[:40])+'];'+PROMO[_k:]
 def _n(ims): return f'{len(ims)} photo' + ('s' if len(ims) > 1 else '')
 def _cards(sec): return ''.join(
     f'<a class="c" href="/reno-{sl}.html"><img loading="lazy" src="{img(ims[0],480)[0]}" alt="{html.escape(t)}, Reno, Nevada"><b>{html.escape(t)}</b><i>{html.escape(k)}</i><span>{html.escape(sub)} · {_n(ims)}</span></a>'
@@ -71,7 +75,7 @@ for s_, sl, t, k, sub, ims, en, kh in RENO:
 <figure class="ph hero-w"><img class="hero" draggable="false" src="{img(ims[0],900)[0]}" alt="{html.escape(t)}, Reno, Nevada"><span class="wm">© AngkorLens · Samnang Loy</span></figure>
 <p class="by">Photographs by Samnang Loy · AngkorLens</p>
 <section class="story"><p>{html.escape(en)}</p><hr><div class="kmtxt"><p>{html.escape(kh)}</p></div></section>
-{PROMO}
+{PROMO_RENO}
 {grid}
 <a class="cta" href="/reno-lake-tahoe.html">← All Reno places</a>
 <h2 style="font-family:Georgia,serif;margin-top:34px">More in Reno</h2><nav class="more">{more}</nav>

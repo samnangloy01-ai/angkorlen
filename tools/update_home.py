@@ -296,6 +296,18 @@ for _f in ['index.html','temples.html','san-francisco.html','reno-lake-tahoe.htm
         _i=_s.rfind('</body>')
         if _i<0: continue
         _s=_s[:_i]+_PROMO+'\n'+_s[_i:]
+    # San Francisco and Reno hubs: same local photos in the corner ad as their place pages (owner, 2026-12-11)
+    for _hub,_pat,_re in (('san-francisco.html','san-francisco-*.html','\nif(/^[/]san-francisco/'),('reno-lake-tahoe.html','reno-*.html','\nif(/^[/]reno/')):
+        if _p.endswith('/'+_hub) or _p==R+_hub:
+            for _q in sorted(_glob.glob(R+_pat)):
+                if _q.endswith(_hub): continue
+                _t=open(_q,encoding='utf-8').read()
+                if _re in _t:
+                    _o=_t[_t.index(_re):_t.index('];',_t.index(_re))+2]
+                    if _o not in _s:
+                        _k=_s.index('P=[[WS("al-feature-angkor-wat.jpg")',_s.index('<!--alPromo-->'));_k=_s.index('];',_k)+2
+                        _s=_s[:_k]+_o+_s[_k:]
+                    break
     open(_p,'w',encoding='utf-8').write(_s)
 print('promo on main pages: done')
 
@@ -360,9 +372,10 @@ open(f,'w').write(s); print('homepage layout: travel menu, travel tiles, Cambodi
 # ---- Homepage top: wide hero photo, coloured icons, gold "Book a tour" (owner approved 2026-12-11) ----
 # CSS only. Photos are not changed; the dark layer is only behind the title and search box.
 # Safe to run again: replaces the block between its markers.
+HEROJS='(function(){\n/* Hero slideshow (owner 2026-12-11): full screen; a wide photo alone, tall photos 2 or 3 side by side.\n   Loads only the photos it needs. PORT = the tall photos in the slideshow. */\nvar PORT=["IMG_9605.JPG","0011222.jpg","100114459.jpg","1010007.jpg","20100071.jpg","IMG_0091.JPG","IMG_3134.jpg","IMG_7885.JPG","IMG_8523.JPG","IMG_9396.JPG","IMG_9421.JPG","IMG_9489.JPG","sf-sakkraob-4.jpg","IMG_34054 2.jpeg"];\nfunction fname(u){var m=(u||"").match(/url=([^&]*)/);return decodeURIComponent(m?m[1]:u).split("/").pop()}\nfunction go(){\nvar sec=document.querySelector("section.hero-banner");if(!sec||sec.querySelector(".al-hs"))return;\nvar sl=[].slice.call(sec.querySelectorAll("img.slide"));if(!sl.length)return;\nvar L=sl.map(function(im){return im.getAttribute("data-src")||im.getAttribute("src")});\nvar tall=L.map(function(u){return PORT.indexOf(fname(u))>=0});\nvar a=(sec.clientWidth||1200)/(sec.clientHeight||700),n=a<1?1:Math.max(2,Math.min(3,Math.floor(a/0.7)));\nvar F=[],used={},i,j;\nfor(i=0;i<L.length;i++){if(used[i])continue;used[i]=1;\n if(!tall[i]||n<2){F.push([i]);continue}\n var g=[i];for(j=i+1;j<L.length&&g.length<n;j++)if(tall[j]&&!used[j]){g.push(j);used[j]=1}\n for(j=0;j<L.length&&g.length<n;j++)if(tall[j]&&g.indexOf(j)<0)g.push(j);\n F.push(g)}\nvar hs=document.createElement("div");hs.className="al-hs";hs.innerHTML=\'<div class="fr on"></div><div class="fr"></div>\';sec.insertBefore(hs,sec.firstChild);\nsec.classList.add("al-hs-on");\nvar frs=hs.querySelectorAll(".fr"),front=0,k=-1,cache={};\nfunction load(x){if(!cache[x])cache[x]=new Promise(function(res){var im=new Image();im.decoding="async";im.alt=sl[x].alt||"Temple photo";im.onload=function(){res(im)};im.onerror=function(){res(null)};im.src=L[x]});return cache[x]}\nfunction pre(f){F[f%F.length].forEach(load)}\nfunction show(ims){ims=ims.filter(Boolean);if(!ims.length)return;var back=frs[1-front];back.innerHTML="";ims.forEach(function(im){back.appendChild(im.cloneNode())});\n if(ims.length===1&&ims[0].naturalHeight>ims[0].naturalWidth)back.classList.add("one");else back.classList.remove("one");\n frs[front].classList.remove("on");back.classList.add("on");front=1-front}\nvar busy=0;function tick(){if(busy)return;busy=1;k=(k+1)%F.length;Promise.all(F[k].map(load)).then(show).then(function(){busy=0;pre(k+1)},function(){busy=0})}\ntick();setInterval(function(){if(!document.hidden)tick()},5000);\n}\nif(document.readyState==="loading")document.addEventListener("DOMContentLoaded",go);else go();\n})();'
 f=R+'index.html'; s=open(f).read()
 HT=('<!--ALHEROTOP--><style id="al-herotop">'
- 'section.hero-banner{max-width:none!important;border-radius:0!important;margin:0!important;min-height:80vh;padding-top:0!important;padding-bottom:0!important}'
+ 'section.hero-banner{max-width:none!important;border-radius:0!important;margin:0!important;padding-top:0!important;padding-bottom:0!important;height:calc(100vh - 80px);height:calc(100svh - 80px);min-height:520px}section.hero-banner.al-hs-on img.slide{display:none!important}.al-hs{position:absolute;inset:0;z-index:1;background:#15130f}.al-hs .fr{position:absolute;inset:0;display:flex;gap:4px;opacity:0;transition:opacity 1s}.al-hs .fr.on{opacity:1}.al-hs .fr img{flex:1 1 0;min-width:0;width:100%;height:100%;object-fit:cover;display:block}.al-hs .fr.one img{object-fit:contain}'
  'section.hero-banner>.absolute.inset-0.z-10{background:radial-gradient(ellipse 55% 45% at 50% 50%,rgba(0,0,0,.45),rgba(0,0,0,.12) 70%,rgba(0,0,0,0) 100%)!important}'
  'section.hero-banner h1{text-shadow:0 2px 14px rgba(0,0,0,.55)}'
  'header .al-soc{color:#fff!important;border:none!important}'
@@ -373,9 +386,25 @@ HT=('<!--ALHEROTOP--><style id="al-herotop">'
  'header .al-tour-btn{background:#B8862F!important;color:#fff!important;border-color:#B8862F!important}'
  'header nav{margin-left:12px!important;margin-right:8px!important}'
  'header nav>*+*{margin-left:14px!important}'
- '</style><!--/ALHEROTOP-->')
+ '</style><link rel="preconnect" href="https://wsrv.nl" crossorigin><script>'+HEROJS+'</script><!--/ALHEROTOP-->')
 if '<!--ALHEROTOP-->' in s:
     s=s[:s.index('<!--ALHEROTOP-->')]+HT+s[s.index('<!--/ALHEROTOP-->')+17:]
 else:
     s=s.replace('</head>',HT+'\n</head>',1)
+# Slideshow photos load only when needed: keep the first one, the others wait in data-src
+_a=s.index('<section class="hero-banner'); _b=s.index('</section>',_a)
+_h=s[_a:_b]; _n=[0]
+def _ds(m):
+    _n[0]+=1
+    t=m.group(0)
+    if _n[0]==1: return t.replace(' loading="lazy"','').replace('<img ','<img fetchpriority="high" ',1) if 'fetchpriority' not in t else t
+    return t.replace(' src="',' data-src="',1)
+_h=re.sub(r'<img [^>]*class="slide[^"]*"[^>]*>',_ds,_h)
+s=s[:_a]+_h+s[_b:]
+# Photo ad in the temple popup: load its next photos together, and get the first ones ready early
+_o='function frame(){var start=pos;return load(start).then('
+if _o in s: s=s.replace(_o,'function frame(){var start=pos;for(var x=start;x<start+6;x++)load(x);return load(start).then(',1)
+_o='var slideTimer=null,bookTimer=null;\nfunction build(){'
+if _o in s and 'al-ad-warm' not in s:
+    s=s.replace(_o,'var slideTimer=null,bookTimer=null;\n/* al-ad-warm */setTimeout(function(){if(member())return;for(var i=0;i<4&&i<PH.length;i++){var im=new Image();im.src=ws(PH[i][0],1200)}},3000);\nfunction build(){',1)
 open(f,'w').write(s); print('homepage top: wide hero, coloured icons')
