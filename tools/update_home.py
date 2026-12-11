@@ -58,6 +58,15 @@ def blurb(e):
     return t
 def fcard(e): return (f'<a class="alfx-c" href="{href(e)}"><span class="alfx-i"><img loading="lazy" decoding="async" src="{imc(e["i"][0],800,800)}" srcset="{srcset(e["i"][0],1,(480,800,1100))}" sizes="(max-width:860px) 78vw, 320px" alt="{html.escape(e["name"])}">{badge(e)}</span>'
     f'<b>{html.escape(e["name"])}</b><i>{html.escape(e["km"])}</i><span class="alrow-p">{PIN}{html.escape(loc(e))}</span><p>{html.escape(blurb(e))}</p></a>')
+# Featured temples (owner asked 2026-12-10): shown first in "Explore our Temple Collection" and on its collection page.
+# They are older temple pages, not in new_temples.json, so the book counts don't change; the "See all" number includes them.
+FEATURED=[
+ {'slug':'bakong-temple','i':'sf-bakong-1.jpg','name':'Bakong Temple','km':'ប្រាសាទបាគង','loc':'Roluos, Siem Reap',
+  'p':'Built by King Indravarman I and dedicated to Shiva in 881 CE, a five-level sandstone temple-mountain at Roluos, the ancient Hariharalaya.'},
+ {'slug':'banteay-srei','i':'sf-banteaysrei-1.jpg','name':'Banteay Srei','km':'ប្រាសាទបន្ទាយស្រី','loc':'Siem Reap',
+  'p':'Founded in 967 CE and dedicated to Shiva, built by the Brahmin advisor Yajnavaraha and his brother Vishnukumara in pink sandstone.'}]
+def ffcard(e): return (f'<a class="alfx-c" href="/temple-{e["slug"]}.html"><span class="alfx-i"><img loading="lazy" decoding="async" src="{imc(e["i"],800,800)}" srcset="{srcset(e["i"],1,(480,800,1100))}" sizes="(max-width:860px) 78vw, 320px" alt="{html.escape(e["name"])}"></span>'
+    f'<b>{html.escape(e["name"])}</b><i>{html.escape(e["km"])}</i><span class="alrow-p">{PIN}{html.escape(e["loc"])}</span><p>{html.escape(e["p"])}</p></a>')
 FSTYLE='''<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Pacifico&display=swap" rel="stylesheet">
 <style>
 .alfx{max-width:1280px;margin:0 auto;padding:56px 24px 40px;display:grid;grid-template-columns:minmax(260px,.9fr) 2.1fr;gap:40px;align-items:start}
@@ -98,9 +107,9 @@ for k in range(len(books)-1,-1,-1):
                '<h2><span class="t1">Explore our</span><span class="t2">Temple Collection</span></h2>'
                '<p class="kmt">ស្វែងរកបណ្តុំប្រាសាទរបស់យើង</p>'
                '<p class="ds">From hidden brick towers in the forest to bridges and gates of the Khmer Empire, these are the newest temples I have photographed and written about. Each one has its history in English and Khmer, photos and a GPS map.</p>'
-               f'<a class="alfx-btn" href="/{cp}">See all ({n}) · មើលទាំងអស់</a></div>\n'
+               f'<a class="alfx-btn" href="/{cp}">See all ({n+len(FEATURED)}) · មើលទាំងអស់</a></div>\n'
                ' <div class="alfx-r"><div class="alfx-a"><button type="button" class="r" aria-label="Next">→</button><button type="button" class="l" aria-label="Previous" disabled>←</button></div>\n'
-               '  <div class="alfx-s">'+''.join(fcard(e) for e in collapse(reversed(b)))+'</div></div>\n</section></div>\n')
+               '  <div class="alfx-s">'+''.join(ffcard(x) for x in FEATURED)+''.join(fcard(e) for e in collapse(reversed(b)))+'</div></div>\n</section></div>\n')
         continue
     rows+=(f'<div style="background:#fafafa;width:100%;padding:1px 0 30px"><section class="alrow" id="{sid}" aria-label="{html.escape(t.split(" · ")[0])}">\n'
            f' <div class="alrow-h"><h2>{html.escape(t)} ({n})</h2><a href="/{cp}">View all</a></div>\n'
@@ -124,12 +133,14 @@ CT=[('Explore our temple collection','ស្វែងរកបណ្តុំប
 for k in range(len(books)):
     b=books[k]; j=len(books)-1-k; en,kmT=CT[j] if j<len(CT) else ('More temples','ប្រាសាទផ្សេងទៀត')
     cards=''.join(allc[e['slug']] for e in reversed(b) if e['slug'] in allc)
+    nb=len(b)
+    if j==0: cards=''.join(allc[x['slug']] for x in FEATURED if x['slug'] in allc)+cards; nb+=len(FEATURED)
     pg=re.sub(r'<!--TMAP-->.*?<!--/TMAP-->','',tp,1,flags=re.S)  # the all-temples map is only for temples.html
-    pg=re.sub(r'<title>.*?</title>',f'<title>{en} – {len(b)} Khmer Temples | AngkorLens</title>',pg,1)
+    pg=re.sub(r'<title>.*?</title>',f'<title>{en} – {nb} Khmer Temples | AngkorLens</title>',pg,1)
     pg=re.sub(r'<link rel="canonical" href="[^"]*">',f'<link rel="canonical" href="https://www.angkorlens.com/{collpage(k)}">',pg,1)
-    pg=re.sub(r'<meta name="description" content="[^"]*">',f'<meta name="description" content="{en}: {len(b)} Khmer temples photographed by AngkorLens, with history in English and Khmer.">',pg,1)
+    pg=re.sub(r'<meta name="description" content="[^"]*">',f'<meta name="description" content="{en}: {nb} Khmer temples photographed by AngkorLens, with history in English and Khmer.">',pg,1)
     pg=re.sub(r'<p class="crumb">.*?</p>',f'<p class="crumb"><a href="/">Home</a> › <a href="/temples.html">Temple guides</a> › {en}</p>',pg,1)
-    pg=re.sub(r'<h1>.*?</h1><p class="km">.*?</p><p class="sub">.*?</p>',f'<h1>{en}</h1><p class="km">{kmT}</p><p class="sub">{len(b)} temples · <a href="/temples.html">See all temples</a></p>',pg,1)
+    pg=re.sub(r'<h1>.*?</h1><p class="km">.*?</p><p class="sub">.*?</p>',f'<h1>{en}</h1><p class="km">{kmT}</p><p class="sub">{nb} temples · <a href="/temples.html">See all temples</a></p>',pg,1)
     pg=re.sub(r'<div class="list">.*?</div></main>','<div class="list">'+cards.replace('\\','\\\\')+'</div></main>',pg,1,flags=re.S)
     open(R+collpage(k),'w').write(pg)
 f=R+'index.html'; s=open(f).read()
@@ -287,3 +298,61 @@ for _f in ['index.html','temples.html','san-francisco.html','reno-lake-tahoe.htm
         _s=_s[:_i]+_PROMO+'\n'+_s[_i:]
     open(_p,'w',encoding='utf-8').write(_s)
 print('promo on main pages: done')
+
+# ---- Homepage layout (owner approved 2026-12-10) ----
+# Travel Photos menu, Europe book names, full-width "Travel Photos" tiles, Cambodia-only "Places" circles.
+# Safe to run again: each step looks for its marker or the old text first.
+f=R+'index.html'; s=open(f).read()
+TRNAV=('<!--ALTRNAV--><div class="angkor-nav-item">\n'
+ '                    <button type="button" class="angkor-nav-trigger">Travel Photos 🌍 <span class="chevron">⌄</span></button>\n'
+ '                    <div class="angkor-dropdown">\n'
+ '                        <span class="dropdown-label">Europe · 5 countries</span>\n'
+ '                        <a href="/europe.html">All of Europe</a>\n'
+ '                        <a href="/europe.html#eu-oppenheim">Germany</a>\n'
+ '                        <a href="/europe.html#eu-zaandam">The Netherlands</a>\n'
+ '                        <a href="/europe.html#eu-ghent">Belgium</a>\n'
+ '                        <a href="/europe.html#eu-strasbourg">France</a>\n'
+ '                        <a href="/europe.html#eu-basel">Switzerland</a>\n'
+ '                        <span class="dropdown-label">USA</span>\n'
+ '                        <a href="/san-francisco.html">San Francisco</a>\n'
+ '                        <a href="/reno-lake-tahoe.html">Reno &amp; Lake Tahoe</a>\n'
+ '                        <span style="display:block;padding:11px 18px;color:#aaa;font-size:16px">New York · coming soon</span>\n'
+ '                    </div>\n'
+ '                </div><!--/ALTRNAV-->')
+if '<!--ALTRNAV-->' in s:
+    s=s[:s.index('<!--ALTRNAV-->')]+TRNAV+s[s.index('<!--/ALTRNAV-->')+15:]
+else:
+    k=s.index('<button type="button" class="angkor-nav-trigger">Books'); k=s.rindex('<div class="angkor-nav-item">',0,k)
+    s=s[:k]+TRNAV+'\n                '+s[k:]
+s=s.replace('<a href="#book-eu1">Rivers, Castles &amp; Old Cities — Book One</a>','<a href="#book-eu1">Europe Book One: Rivers, Castles &amp; Old Cities</a>')
+s=s.replace('<a href="#book-eu2">Rivers, Castles &amp; Old Cities — Book Two</a>','<a href="#book-eu2">Europe Book Two: Rivers, Castles &amp; Old Cities</a>')
+TILES=[('eu','Europe','5 countries · ៥ ប្រទេស','/europe.html','europe-1.jpg','50% 0%','Cologne Cathedral and Hohenzollern Bridge, Germany'),
+ ('de','Germany','Oppenheim · Katharinenkirche','/europe.html#eu-oppenheim','eu-oppenheim-katharinen-7.jpg','50% 55%',"St. Catherine's Church, Oppenheim, Germany"),
+ ('nl','The Netherlands','Zaanse Schans windmills','/europe.html#eu-zaandam','eu-zaandam-windmills-8.jpg','55% 45%','Windmills at Zaanse Schans, the Netherlands'),
+ ('be','Belgium',"Ghent · St Nicholas' Church",'/europe.html#eu-ghent','eu-ghent-nicholas-1.jpg','55% 45%',"St Nicholas' Church and the Belfry, Ghent, Belgium"),
+ ('fr','France','Strasbourg','/europe.html#eu-strasbourg','eu-strasbourg-cathedral-1.jpg','50% 20%','Strasbourg Cathedral, France'),
+ ('ch','Switzerland','Basel','/europe.html#eu-basel','eu-basel-minster-1.jpg','50% 25%','Basel Minster, Switzerland'),
+ ('sf','San Francisco','USA','/san-francisco.html','sf-painted-1.jpg','50% 60%','Painted Ladies and the San Francisco skyline'),
+ ('rn','Reno &amp; Lake Tahoe','USA','/reno-lake-tahoe.html','reno-1.jpg','50% 40%','Reno Arch, Nevada')]
+TR=('<!--ALTRAVEL--><style>.alh.altr{max-width:none;padding:64px 10px 8px}.altr-g{display:grid;grid-template-columns:repeat(12,1fr);grid-template-rows:42vh 42vh 46vh;gap:10px;'
+ "grid-template-areas:'eu eu eu eu eu eu de de de nl nl nl' 'eu eu eu eu eu eu be be be fr fr fr' 'ch ch ch ch sf sf sf sf rn rn rn rn'}"
+ '.altr-g a{position:relative;border-radius:14px;overflow:hidden;display:block;color:#fff;text-decoration:none;background:#221F1C;min-height:220px}'
+ '.altr-g img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform .6s}.altr-g a:hover img{transform:scale(1.04)}'
+ '.altr-g a::after{content:"";position:absolute;inset:0;background:linear-gradient(to top,rgba(0,0,0,.6),rgba(0,0,0,0) 45%)}'
+ '.altr-g .tx{position:absolute;left:24px;bottom:20px;z-index:1}.altr-g b{display:block;font-size:clamp(22px,2.2vw,30px);font-weight:600}.altr-g .eu b{font-size:clamp(30px,3vw,42px)}'
+ '.altr-g small{display:block;font-size:16px;opacity:.9}'
+ "@media (max-width:860px){.altr-g{grid-template-columns:1fr 1fr;grid-template-rows:none;grid-auto-rows:240px;grid-template-areas:'eu eu' 'de nl' 'be fr' 'ch ch' 'sf rn'}.altr-g .eu{min-height:320px}}</style>\n"
+ '<section class="alh altr" aria-label="Travel Photos">\n <h2>Travel Photos · ដំណើរកម្សាន្ត</h2><p class="sub">Europe and the USA through my lens</p>\n <div class="altr-g">\n'
+ +''.join(f'  <a href="{u}" class="{a}" style="grid-area:{a}"><img src="{im(f_,1600 if a=="eu" else 1100)}" alt="{html.escape(al)}" loading="lazy" decoding="async" style="object-position:{p_}"><span class="tx"><b>{t}</b><small>{html.escape(sb)}</small></span></a>\n' for a,t,sb,u,f_,p_,al in TILES)
+ +' </div>\n</section><!--/ALTRAVEL-->')
+if '<!--ALTRAVEL-->' in s:
+    s=s[:s.index('<!--ALTRAVEL-->')]+TR+s[s.index('<!--/ALTRAVEL-->')+16:]
+elif '<section class="alh" aria-label="Dive into">' in s:
+    a_=s.index('<section class="alh" aria-label="Dive into">'); b_=s.index('</section>',a_)+10
+    s=s[:a_]+TR+s[b_:]
+# Places circles: Cambodia only (Reno, San Francisco and Europe now live in Travel Photos)
+s=s.replace('<section class="alh" aria-label="Places I have photographed">\n <h2>Places I\'ve photographed</h2><p class="sub">Where do you want to visit today?</p>',
+ '<section class="alh" aria-label="Places I have photographed in Cambodia">\n <h2>Places I\'ve photographed in Cambodia</h2><p class="sub">Temples and heritage · ប្រាសាទ និងបេតិកភណ្ឌ</p>')
+for href_ in ('/reno-lake-tahoe.html','/san-francisco.html','/europe.html'):
+    s=re.sub(r'\n  <a href="'+re.escape(href_)+r'"><div class="c">.*?</a>(?=\n)','',s,count=1)
+open(f,'w').write(s); print('homepage layout: travel menu, travel tiles, Cambodia circles')
