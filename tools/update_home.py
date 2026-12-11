@@ -356,3 +356,26 @@ s=s.replace('<section class="alh" aria-label="Places I have photographed">\n <h2
 for href_ in ('/reno-lake-tahoe.html','/san-francisco.html','/europe.html'):
     s=re.sub(r'\n  <a href="'+re.escape(href_)+r'"><div class="c">.*?</a>(?=\n)','',s,count=1)
 open(f,'w').write(s); print('homepage layout: travel menu, travel tiles, Cambodia circles')
+
+# ---- Homepage top: wide hero photo, coloured icons, gold "Book a tour" (owner approved 2026-12-11) ----
+# CSS only. Photos are not changed; the dark layer is only behind the title and search box.
+# Safe to run again: replaces the block between its markers.
+f=R+'index.html'; s=open(f).read()
+HT=('<!--ALHEROTOP--><style id="al-herotop">'
+ 'section.hero-banner{max-width:none!important;border-radius:0!important;margin:0!important;min-height:80vh;padding-top:0!important;padding-bottom:0!important}'
+ 'section.hero-banner>.absolute.inset-0.z-10{background:radial-gradient(ellipse 55% 45% at 50% 50%,rgba(0,0,0,.45),rgba(0,0,0,.12) 70%,rgba(0,0,0,0) 100%)!important}'
+ 'section.hero-banner h1{text-shadow:0 2px 14px rgba(0,0,0,.55)}'
+ 'header .al-soc{color:#fff!important;border:none!important}'
+ 'header a.al-soc[href*=youtube]{background:#FF0000!important}'
+ 'header a.al-soc[href*=facebook]{background:#1877F2!important}'
+ 'header a.al-soc[href*=instagram]{background:radial-gradient(circle at 30% 107%,#fdf497 0%,#fd5949 45%,#d6249f 60%,#285AEB 90%)!important}'
+ 'header button.al-soc{background:#B8862F!important}'
+ 'header .al-tour-btn{background:#B8862F!important;color:#fff!important;border-color:#B8862F!important}'
+ 'header nav{margin-left:12px!important;margin-right:8px!important}'
+ 'header nav>*+*{margin-left:14px!important}'
+ '</style><!--/ALHEROTOP-->')
+if '<!--ALHEROTOP-->' in s:
+    s=s[:s.index('<!--ALHEROTOP-->')]+HT+s[s.index('<!--/ALHEROTOP-->')+17:]
+else:
+    s=s.replace('</head>',HT+'\n</head>',1)
+open(f,'w').write(s); print('homepage top: wide hero, coloured icons')
