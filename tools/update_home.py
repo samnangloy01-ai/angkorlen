@@ -425,4 +425,14 @@ _TOWN={'big':'sf-preahkhan-6c.jpg','beng':'sf-bengmealea-8.jpg','kulen':'sf-thou
 for _k,_f in _TOWN.items():
     _u='https://wsrv.nl/?url='+quote('https://angkorlens-photos.samnangloy01.workers.dev/'+_f,safe='')+'&w=900&q=85&output=jpg'
     s=re.sub(r"(\n\['"+_k+r"',(?:'[^'\n]*'|\d+),(?:'[^'\n]*'|\d+),(?:'[^'\n]*'|\d+),(?:'[^'\n]*'|\d+),'[^'\n]*'),'[^'\n]*'(?:,'[^'\n]*','[^'\n]*')?\]",lambda m:m.group(1)+",'"+_u+"']",s,count=1)
+# Tour cards (owner, 2026-12-11): descriptions show 3 lines so the cards line up; the full text shows in the booking popup.
+s=re.sub(r'<style id="al-tourclamp">.*?</style>\n','',s,flags=re.S)
+if 'al-tourclamp' not in s:
+    s=s.replace('</head>','<style id="al-tourclamp">.altr-desc{display:-webkit-box;-webkit-line-clamp:3;line-clamp:3;-webkit-box-orient:vertical;overflow:hidden;flex:0 0 auto;max-height:4.8em}.altr-foot{margin-top:auto}.altr-fd{font-size:13px;line-height:1.55;color:#6b6256;margin:-4px 0 12px}</style>\n</head>',1)
+_o='<p class="altr-ft" id="altrTourName"></p>'
+if _o in s and 'id="altrTourDesc"' not in s:
+    s=s.replace(_o,_o+'\n  <p class="altr-fd" id="altrTourDesc"></p>',1)
+_o="document.getElementById('altrTourName').textContent=t[2];}"
+if _o in s:
+    s=s.replace(_o,"document.getElementById('altrTourName').textContent=t[2];var _d=document.getElementById('altrTourDesc');if(_d)_d.textContent=t[5];}",1)
 open(f,'w').write(s); print('homepage top: wide hero, coloured icons')
