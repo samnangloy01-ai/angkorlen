@@ -1611,7 +1611,7 @@
             {
               "key": "town",
               "slug": "bacharach-from-the-rhine",
-              "n": 2,
+              "n": 4,
               "name": "Bacharach from the Rhine",
               "km": "Bacharach មើលពីទន្លេ Rhine",
               "sub": "Town wall begun 1344",
@@ -1638,14 +1638,183 @@
               "d": [
                 "Bacharach lies on the left bank of the Rhine below steep vineyards. Work on its town wall began in 1344 and was finished around 1400, and the wall is still almost complete on the river side.",
                 "Above the roofs rises St. Peter's Church, built in the early 13th century, whose tower got its late Gothic top storey in 1478. Behind it stands the Wernerkapelle, a Gothic chapel of red sandstone built between 1289 and 1430 and partly destroyed in 1689 during the War of the Palatine Succession; the roofless ruin is a famous sight of Rhine Romanticism. Up in the vineyards stands the Postenturm, a tower of the 14th-century wall, with 58 steps to a lookout at the top.",
-                "In my photographs, taken from the boat under a cloudy sky: St. Peter's tower and the red ruin of the Wernerkapelle behind the riverside houses, the Postenturm among the vineyards, a white wall tower by the river, and the old town wall climbing the slope like a staircase."
+                "In my photographs, taken from the boat under a cloudy sky: St. Peter's tower and the red ruin of the Wernerkapelle behind the riverside houses, the Postenturm among the vineyards, a white wall tower by the river, and the old town wall climbing the slope like a staircase.",
+                "Two more photographs, from the river by the landing stage with its green buoy and \"Bacharach\" sign: the red Wernerkapelle ruin, a dark corner tower of the wall, St. Peter's tower and the Postenturm high in the vineyards, with the town's riverside houses below."
               ],
               "dk": [
                 "Bacharach ស្ថិតនៅត្រើយខាងឆ្វេងនៃទន្លេ Rhine នៅក្រោមចម្ការទំពាំងបាយជូរចោត។ ការសាងសង់កំពែងទីក្រុងបានចាប់ផ្តើមនៅឆ្នាំ 1344 ហើយបានបញ្ចប់ប្រហែលឆ្នាំ 1400 ហើយកំពែងនៅតែស្ទើរតែពេញលេញនៅខាងមាត់ទន្លេ។",
                 "នៅលើដំបូលផ្ទះមានវិហារ St. Peter ដែលសាងសង់នៅដើមសតវត្សទី 13 ហើយប៉មរបស់វាទទួលបានជាន់ខាងលើបែបហ្គោធិកចុងក្រោយនៅឆ្នាំ 1478។ នៅខាងក្រោយវាមានវិហារតូច Wernerkapelle ជាវិហារហ្គោធិកធ្វើពីថ្មភក់ក្រហម សាងសង់ចន្លោះឆ្នាំ 1289 និង 1430 ហើយត្រូវបានបំផ្លាញមួយផ្នែកនៅឆ្នាំ 1689 ក្នុងសង្គ្រាមស្នងរាជ្យ Palatinate។ កំទេចកំទីគ្មានដំបូលនេះ ជាទេសភាពល្បីនៃសម័យមនោសញ្ចេតនាទន្លេ Rhine។ ឡើងលើក្នុងចម្ការទំពាំងបាយជូរ មានប៉ម Postenturm ជាប៉មនៃកំពែងសតវត្សទី 14 ដែលមានជណ្តើរ 58 កាំឡើងទៅកន្លែងមើលទេសភាពនៅលើកំពូល។",
-                "ក្នុងរូបថតរបស់ខ្ញុំ ដែលថតពីលើទូកក្រោមមេឃមានពពក៖ ប៉មវិហារ St. Peter និងកំទេចកំទីក្រហមនៃ Wernerkapelle នៅខាងក្រោយផ្ទះតាមមាត់ទន្លេ ប៉ម Postenturm ក្នុងចម្ការទំពាំងបាយជូរ ប៉មកំពែងពណ៌សមួយក្បែរទន្លេ និងកំពែងទីក្រុងចាស់ឡើងតាមជម្រាលដូចជណ្តើរ។"
+                "ក្នុងរូបថតរបស់ខ្ញុំ ដែលថតពីលើទូកក្រោមមេឃមានពពក៖ ប៉មវិហារ St. Peter និងកំទេចកំទីក្រហមនៃ Wernerkapelle នៅខាងក្រោយផ្ទះតាមមាត់ទន្លេ ប៉ម Postenturm ក្នុងចម្ការទំពាំងបាយជូរ ប៉មកំពែងពណ៌សមួយក្បែរទន្លេ និងកំពែងទីក្រុងចាស់ឡើងតាមជម្រាលដូចជណ្តើរ។",
+                "រូបថតពីរទៀត ពីលើទន្លេក្បែរកំពង់ចតដែលមានបណ្តែតពណ៌បៃតង និងស្លាក \"Bacharach\"៖ កំទេចកំទីក្រហមនៃ Wernerkapelle ប៉មជ្រុងពណ៌ងងឹតនៃកំពែង ប៉មវិហារ St. Peter និងប៉ម Postenturm ខ្ពស់នៅក្នុងចម្ការទំពាំងបាយជូរ ជាមួយផ្ទះតាមមាត់ទន្លេនៃទីក្រុងនៅខាងក្រោម។"
               ],
               "src": "Wikipedia, \"Bacharach\"; Lonely Planet (Wernerkapelle, Postenturm); ich-geh-wandern.de, \"Stadtrundgang Bacharach\"."
+            },
+            {
+              "key": "stahleck",
+              "slug": "burg-stahleck",
+              "n": 1,
+              "name": "Burg Stahleck",
+              "km": "ប្រាសាទ Stahleck",
+              "sub": "Above Bacharach · youth hostel since 1925",
+              "short": "The castle above Bacharach, blown up in 1689 and rebuilt from 1925 as a youth hostel.",
+              "shortkm": "ប្រាសាទនៅលើ Bacharach ដែលត្រូវបានបំផ្ទុះនៅឆ្នាំ 1689 ហើយសាងសង់ឡើងវិញចាប់ពីឆ្នាំ 1925 ជាផ្ទះសំណាក់យុវជន។",
+              "facts": [
+                [
+                  "Founded",
+                  "11th–12th century, by the Archbishops of Cologne"
+                ],
+                [
+                  "Counts Palatine",
+                  "From 1142/43, Hermann von Stahleck"
+                ],
+                [
+                  "Destroyed",
+                  "1689, blown up by French troops"
+                ],
+                [
+                  "Rebuilt",
+                  "From 1925, as a youth hostel"
+                ]
+              ],
+              "d": [
+                "Burg Stahleck stands on the hill above Bacharach. It was probably founded by the Archbishops of Cologne in the 11th or 12th century. In 1142/43 Count Hermann von Stahleck was made Count Palatine of the Rhine, which marked the rise of both the castle and the town.",
+                "In the War of the Palatine Succession French troops blew up the castle in 1689, and it stayed a ruin for more than two centuries. A Rhineland heritage society bought the ruins in 1909, and from 1925 the castle was rebuilt following its historical appearance, as a youth hostel. It is still a youth hostel today.",
+                "In my photograph, taken from the river under big clouds: the round keep with its pointed roof and flags, the hall with its steep roof, the castle walls above vineyards and a wooded slope, and a white tower of the Bacharach town wall at the foot of the hill."
+              ],
+              "dk": [
+                "ប្រាសាទ Stahleck ឈរលើភ្នំនៅខាងលើ Bacharach។ ប្រហែលជាវាត្រូវបានបង្កើតដោយអាចារ្យនៃ Cologne នៅសតវត្សទី 11 ឬ 12។ នៅឆ្នាំ 1142/43 Count Hermann von Stahleck ត្រូវបានតែងតាំងជា Count Palatine នៃទន្លេ Rhine ដែលជាការចាប់ផ្តើមនៃការរីកចម្រើនរបស់ប្រាសាទ និងទីក្រុង។",
+                "ក្នុងសង្គ្រាមស្នងរាជ្យ Palatinate កងទ័ពបារាំងបានបំផ្ទុះប្រាសាទនេះនៅឆ្នាំ 1689 ហើយវានៅជាកំទេចកំទីអស់ជាងពីរសតវត្ស។ សមាគមបេតិកភណ្ឌ Rhineland មួយបានទិញកំទេចកំទីនេះនៅឆ្នាំ 1909 ហើយចាប់ពីឆ្នាំ 1925 ប្រាសាទត្រូវបានសាងសង់ឡើងវិញតាមរូបរាងប្រវត្តិសាស្ត្ររបស់វា ជាផ្ទះសំណាក់យុវជន។ សព្វថ្ងៃវានៅតែជាផ្ទះសំណាក់យុវជន។",
+                "ក្នុងរូបថតរបស់ខ្ញុំ ដែលថតពីលើទន្លេក្រោមពពកធំៗ៖ ប៉មមូលដែលមានដំបូលស្រួច និងទង់ អគារធំដែលមានដំបូលចោត កំពែងប្រាសាទនៅលើចម្ការទំពាំងបាយជូរ និងជម្រាលមានព្រៃ និងប៉មពណ៌សនៃកំពែងទីក្រុង Bacharach នៅជើងភ្នំ។"
+              ],
+              "src": "Welterbe Oberes Mittelrheintal, \"Burg Stahleck\"; Rheinsteig, \"Burg Stahleck\"; KuLaDig, \"Burg Stahleck in Bacharach\"; Great Castles, \"Burg Stahleck\"."
+            },
+            {
+              "key": "fuerstenberg",
+              "slug": "fuerstenberg-ruins",
+              "n": 2,
+              "name": "Fürstenberg Ruins, Rheindiebach",
+              "km": "កំទេចកំទីប្រាសាទ Fürstenberg, Rheindiebach",
+              "sub": "Just south of Bacharach · built 1219",
+              "short": "An unrestored castle ruin above Rheindiebach, built in 1219 and destroyed in 1689.",
+              "shortkm": "កំទេចកំទីប្រាសាទដែលមិនបានជួសជុល នៅលើ Rheindiebach សាងសង់នៅឆ្នាំ 1219 ហើយត្រូវបានបំផ្លាញនៅឆ្នាំ 1689។",
+              "facts": [
+                [
+                  "Built",
+                  "1219, by Archbishop Engelbert I of Cologne"
+                ],
+                [
+                  "Destroyed",
+                  "1689, by French troops"
+                ],
+                [
+                  "Conserved",
+                  "Since 1993"
+                ]
+              ],
+              "d": [
+                "The ruins of Burg Fürstenberg stand above the village of Rheindiebach, just south of Bacharach, among vineyards where the Manubach valley opens to the Rhine. Archbishop Engelbert I of Cologne built the castle in 1219 to protect his lands around Bacharach and to collect tolls.",
+                "French troops destroyed it in 1689 during the War of the Palatine Succession. Unlike many Rhine castles, it was never rebuilt, so its walls still show their medieval stonework. Since 1993 the owner has been conserving it with the state heritage office. It is private and not open to visitors.",
+                "In my photographs, taken from the boat: the round keep with its battlements and flag above the ruined walls on a wooded hill, with the Rhine kilometre sign 541 on the bank and wind turbines on the ridge behind; and a wider view with the houses of Rheindiebach below the vineyards."
+              ],
+              "dk": [
+                "កំទេចកំទីប្រាសាទ Fürstenberg ឈរនៅលើភូមិ Rheindiebach ខាងត្បូង Bacharach បន្តិច នៅកណ្តាលចម្ការទំពាំងបាយជូរ ត្រង់កន្លែងដែលជ្រលង Manubach បើកចេញទៅទន្លេ Rhine។ អាចារ្យ Engelbert I នៃ Cologne បានសាងសង់ប្រាសាទនេះនៅឆ្នាំ 1219 ដើម្បីការពារដីរបស់គាត់ជុំវិញ Bacharach និងដើម្បីយកពន្ធ។",
+                "កងទ័ពបារាំងបានបំផ្លាញវានៅឆ្នាំ 1689 ក្នុងសង្គ្រាមស្នងរាជ្យ Palatinate។ ខុសពីប្រាសាទជាច្រើនតាមទន្លេ Rhine វាមិនដែលត្រូវបានសាងសង់ឡើងវិញទេ ដូច្នេះជញ្ជាំងរបស់វានៅតែបង្ហាញការរៀបថ្មសម័យកណ្តាល។ តាំងពីឆ្នាំ 1993 ម្ចាស់បានថែរក្សាវាជាមួយការិយាល័យបេតិកភណ្ឌរដ្ឋ។ វាជាកម្មសិទ្ធិឯកជន ហើយមិនបើកឲ្យភ្ញៀវចូលទស្សនាទេ។",
+                "ក្នុងរូបថតរបស់ខ្ញុំ ដែលថតពីលើទូក៖ ប៉មមូលដែលមានកំពែងរាងធ្មេញ និងទង់ នៅលើជញ្ជាំងបាក់បែកលើភ្នំមានព្រៃ ជាមួយស្លាកគីឡូម៉ែត្រទន្លេ Rhine លេខ 541 នៅលើមាត់ទន្លេ និងទួរប៊ីនខ្យល់នៅលើជួរភ្នំខាងក្រោយ និងទេសភាពធំទូលាយជាមួយផ្ទះនៃ Rheindiebach នៅក្រោមចម្ការទំពាំងបាយជូរ។"
+              ],
+              "src": "Rheinsteig / bacharach.de, \"Ruine Fürstenberg\"; KuLaDig, \"Ruine Burg Fürstenberg\"; ich-geh-wandern.de; Great Castles, \"Burg Fürstenberg\"."
+            }
+          ]
+        },
+        {
+          "key": "trechtingshausen",
+          "name": "Trechtingshausen & Niederheimbach",
+          "km": "Trechtingshausen និង Niederheimbach",
+          "region": "Rhineland-Palatinate, Germany",
+          "col": 5,
+          "intro": "Two castles between Bingen and Bacharach, seen from the river: Burg Reichenstein above Trechtingshausen and Burg Sooneck above Niederheimbach.",
+          "introkm": "ប្រាសាទពីរចន្លោះ Bingen និង Bacharach មើលពីលើទន្លេ៖ ប្រាសាទ Reichenstein នៅលើ Trechtingshausen និងប្រាសាទ Sooneck នៅលើ Niederheimbach។",
+          "ll": [
+            50.01,
+            7.84
+          ],
+          "places": [
+            {
+              "key": "reichenstein",
+              "slug": "burg-reichenstein",
+              "n": 3,
+              "name": "Burg Reichenstein",
+              "km": "ប្រាសាទ Reichenstein",
+              "sub": "Trechtingshausen · neo-Gothic rebuild 1899–1902",
+              "short": "A robber-knight castle above Trechtingshausen, rebuilt in neo-Gothic style around 1900.",
+              "shortkm": "ប្រាសាទរបស់អ្នកជិះសេះចោរប្លន់នៅលើ Trechtingshausen ដែលសាងសង់ឡើងវិញបែបហ្គោធិកថ្មីប្រហែលឆ្នាំ 1900។",
+              "facts": [
+                [
+                  "First record",
+                  "2 April 1214"
+                ],
+                [
+                  "Also called",
+                  "Falkenburg"
+                ],
+                [
+                  "Rebuilt",
+                  "1899–1902, by the Kirsch-Puricelli family"
+                ],
+                [
+                  "Today",
+                  "Hotel"
+                ]
+              ],
+              "d": [
+                "Burg Reichenstein stands on a spur of the Bingen Forest above Trechtingshausen. It was built in the 12th century, together with nearby Sooneck, to protect the lands of Kornelimünster Abbey. Its early stewards turned robber knight and plundered the area; the first written record of the castle is from 2 April 1214.",
+                "Later the castle lost its military importance and slowly fell into ruin, until the industrialist family Kirsch-Puricelli rebuilt it in 1899–1902 as a neo-Gothic residence in the English style. Today it is a hotel, and the campsite Marienort lies on the riverbank at its foot.",
+                "In my photographs, taken from the boat on a bright day with big clouds: the dark castle with its square keep and battlements, the long walls and terraces stepping down the hill, the steep-roofed buildings, and the campsite with caravans and flags by the river below."
+              ],
+              "dk": [
+                "ប្រាសាទ Reichenstein ឈរនៅលើជ្រោយភ្នំនៃព្រៃ Bingen នៅលើ Trechtingshausen។ វាត្រូវបានសាងសង់នៅសតវត្សទី 12 រួមជាមួយប្រាសាទ Sooneck ក្បែរនោះ ដើម្បីការពារដីរបស់វត្ត Kornelimünster។ អ្នកគ្រប់គ្រងដំបូងៗរបស់វាបានក្លាយជាអ្នកជិះសេះចោរប្លន់ ហើយប្លន់តំបន់នោះ។ កំណត់ត្រាជាលាយលក្ខណ៍អក្សរដំបូងនៃប្រាសាទនេះគឺនៅថ្ងៃទី 2 ខែមេសា ឆ្នាំ 1214។",
+                "ក្រោយមក ប្រាសាទបាត់បង់សារៈសំខាន់ផ្នែកយោធា ហើយបន្តិចម្តងៗក្លាយជាកំទេចកំទី រហូតដល់គ្រួសារឧស្សាហកម្ម Kirsch-Puricelli បានសាងសង់វាឡើងវិញក្នុងឆ្នាំ 1899–1902 ជាលំនៅដ្ឋានបែបហ្គោធិកថ្មីតាមរចនាប័ទ្មអង់គ្លេស។ សព្វថ្ងៃវាជាសណ្ឋាគារ ហើយកន្លែងបោះជំរុំ Marienort ស្ថិតនៅតាមមាត់ទន្លេនៅជើងប្រាសាទ។",
+                "ក្នុងរូបថតរបស់ខ្ញុំ ដែលថតពីលើទូកនៅថ្ងៃភ្លឺដែលមានពពកធំៗ៖ ប្រាសាទពណ៌ងងឹតដែលមានប៉មការ៉េ និងកំពែងរាងធ្មេញ ជញ្ជាំងវែង និងរាបស្មើចុះតាមភ្នំ អគារដែលមានដំបូលចោត និងកន្លែងបោះជំរុំដែលមានរថយន្តស្នាក់នៅ និងទង់ក្បែរទន្លេខាងក្រោម។"
+              ],
+              "src": "Great Castles, \"Burg Reichenstein\"; ich-geh-wandern.de, \"Burg Reichenstein (Trechtingshausen)\"; Camping Marienort."
+            },
+            {
+              "key": "sooneck",
+              "slug": "burg-sooneck",
+              "n": 1,
+              "name": "Burg Sooneck",
+              "km": "ប្រាសាទ Sooneck",
+              "sub": "Niederheimbach · Prussian hunting lodge",
+              "short": "A castle above Niederheimbach, burned in 1689 and rebuilt by the Prussian royal brothers as a hunting lodge.",
+              "shortkm": "ប្រាសាទនៅលើ Niederheimbach ដែលត្រូវបានដុតនៅឆ្នាំ 1689 ហើយសាងសង់ឡើងវិញដោយបងប្អូនរាជវង្ស Prussia ជាវាំងបរបាញ់។",
+              "facts": [
+                [
+                  "Location",
+                  "Above Niederheimbach, between Bingen and Bacharach"
+                ],
+                [
+                  "Burned",
+                  "1689"
+                ],
+                [
+                  "Bought",
+                  "1834, by Crown Prince Friedrich Wilhelm and his brothers"
+                ],
+                [
+                  "Rebuilt",
+                  "1834–1861, as a hunting lodge"
+                ]
+              ],
+              "d": [
+                "Burg Sooneck stands above the village of Niederheimbach, between Bingen and Bacharach, and takes its name from the nearby Soon Forest. Like Reichenstein, it was built to protect the lands of Kornelimünster Abbey. In 1689, during Louis XIV's war, it was burned like all the castles on the left bank of the Rhine.",
+                "In 1834 the Prussian crown prince Friedrich Wilhelm, later King Friedrich Wilhelm IV, bought the ruin together with his brothers and had it rebuilt as a hunting lodge. He never saw it finished: he died in 1861, before the scaffolding came down. Since 2002 it has been part of the Upper Middle Rhine Valley World Heritage Site.",
+                "In my photograph, taken from the boat: the castle on a rocky spur among fresh green woods, with its tall keep and corner turrets, the round tower and walls below it, and a lookout platform on the hilltop above."
+              ],
+              "dk": [
+                "ប្រាសាទ Sooneck ឈរនៅលើភូមិ Niederheimbach ចន្លោះ Bingen និង Bacharach ហើយមានឈ្មោះតាមព្រៃ Soon ក្បែរនោះ។ ដូចប្រាសាទ Reichenstein វាត្រូវបានសាងសង់ដើម្បីការពារដីរបស់វត្ត Kornelimünster។ នៅឆ្នាំ 1689 ក្នុងសង្គ្រាមរបស់ស្តេច Louis XIV វាត្រូវបានដុតដូចប្រាសាទទាំងអស់នៅត្រើយខាងឆ្វេងនៃទន្លេ Rhine។",
+                "នៅឆ្នាំ 1834 ព្រះអង្គម្ចាស់ Friedrich Wilhelm នៃ Prussia ដែលក្រោយមកជាព្រះមហាក្សត្រ Friedrich Wilhelm IV បានទិញកំទេចកំទីនេះរួមជាមួយបងប្អូនរបស់ទ្រង់ ហើយបានសាងសង់វាឡើងវិញជាវាំងបរបាញ់។ ទ្រង់មិនដែលឃើញវាបញ្ចប់ទេ៖ ទ្រង់សោយទិវង្គតនៅឆ្នាំ 1861 មុនពេលគេដករន្ទាចេញ។ តាំងពីឆ្នាំ 2002 វាជាផ្នែកមួយនៃបេតិកភណ្ឌពិភពលោកជ្រលងទន្លេ Rhine កណ្តាលខាងលើ។",
+                "ក្នុងរូបថតរបស់ខ្ញុំ ដែលថតពីលើទូក៖ ប្រាសាទនៅលើជ្រោយថ្មក្នុងចំណោមព្រៃបៃតងស្រស់ ដែលមានប៉មខ្ពស់ និងប៉មតូចៗតាមជ្រុង ប៉មមូល និងជញ្ជាំងនៅខាងក្រោម និងវេទិកាមើលទេសភាពនៅលើកំពូលភ្នំខាងលើ។"
+              ],
+              "src": "Wikipedia, \"Sooneck Castle\"; KuLaDig, \"Burg Sooneck bei Niederheimbach\"; GDKE flyer \"Burg Sooneck\"; burgenwelt.org; Great Castles."
             }
           ]
         },
@@ -2692,7 +2861,7 @@
             {
               "key": "deutscheseck",
               "slug": "view-of-the-deutsches-eck",
-              "n": 6,
+              "n": 7,
               "name": "View of the Deutsches Eck",
               "km": "ទេសភាព Deutsches Eck",
               "sub": "Where the Moselle meets the Rhine",
@@ -2711,12 +2880,14 @@
               "d": [
                 "The Deutsches Eck (German Corner) is the point of land where the Moselle flows into the Rhine. It is named after the Teutonic Order, who settled here in 1216, and the name Koblenz itself comes from the Latin Confluentes, 'where the rivers meet'.",
                 "The giant equestrian statue of Emperor Wilhelm I was unveiled in 1897, destroyed at the end of the Second World War and rebuilt in 1993. In my photograph, seen from across the Rhine: the statue at the tip of the point, a river cruise ship, and cable car cabins crossing the river. The other photographs, taken from a boat on a bright summer morning, show the statue up close on its huge stone base, with flags along the river wall.",
-                "Two more photographs, taken from high above at Ehrenbreitstein in the evening: the whole point between the two rivers, with the Moselle and the old stone arches of the Balduin Bridge leading back into the city, river cruise ships moored and passing, the row of flags at the tip, and cable car cabins over the Rhine under golden evening clouds."
+                "Two more photographs, taken from high above at Ehrenbreitstein in the evening: the whole point between the two rivers, with the Moselle and the old stone arches of the Balduin Bridge leading back into the city, river cruise ships moored and passing, the row of flags at the tip, and cable car cabins over the Rhine under golden evening clouds.",
+                "And one close view from the water on a clear blue morning: the bronze emperor on horseback on top of the huge stone base, with flags along the river wall."
               ],
               "dk": [
                 "Deutsches Eck (ជ្រុងអាល្លឺម៉ង់) ជាចំណុចដីដែលទន្លេ Moselle ហូរចូលទន្លេរ៉ាំង។ វាដាក់ឈ្មោះតាមក្រុម Teutonic Order ដែលមកតាំងនៅទីនេះឆ្នាំ 1216 ហើយឈ្មោះ Koblenz ខ្លួនឯងមកពីពាក្យឡាតាំង Confluentes មានន័យថា 'កន្លែងទន្លេជួបគ្នា'។",
                 "រូបសំណាកជិះសេះដ៏ធំរបស់អធិរាជ Wilhelm I ត្រូវបានសម្ពោធនៅឆ្នាំ 1897 ត្រូវបានបំផ្លាញនៅចុងសង្គ្រាមលោកលើកទីពីរ ហើយសាងសង់ឡើងវិញនៅឆ្នាំ 1993។ ក្នុងរូបថតរបស់ខ្ញុំ ដែលមើលពីត្រើយម្ខាងទន្លេរ៉ាំង៖ រូបសំណាកនៅចុងដី កប៉ាល់ទេសចរណ៍ និងទូករថយន្តខ្សែកាបឆ្លងទន្លេ។ រូបផ្សេងទៀត ដែលថតពីលើទូកនៅព្រឹករដូវក្តៅភ្លឺថ្លា បង្ហាញរូបសំណាកជិតៗលើជើងថ្មដ៏ធំ និងទង់ជាតិតាមជញ្ជាំងមាត់ទន្លេ។",
-                "រូបថតពីរទៀត ថតពីទីខ្ពស់នៅ Ehrenbreitstein ពេលល្ងាច៖ ចុងដីទាំងមូលរវាងទន្លេទាំងពីរ ជាមួយទន្លេ Moselle និងធ្នូថ្មចាស់ៗនៃស្ពាន Balduin ឆ្ពោះចូលទីក្រុង កប៉ាល់ទេសចរណ៍ចតនៅមាត់ទន្លេ និងកំពុងឆ្លងកាត់ ជួរទង់ជាតិនៅចុងដី និងទូករថយន្តខ្សែកាបនៅលើទន្លេរ៉ាំង ក្រោមពពកពណ៌មាសពេលល្ងាច។"
+                "រូបថតពីរទៀត ថតពីទីខ្ពស់នៅ Ehrenbreitstein ពេលល្ងាច៖ ចុងដីទាំងមូលរវាងទន្លេទាំងពីរ ជាមួយទន្លេ Moselle និងធ្នូថ្មចាស់ៗនៃស្ពាន Balduin ឆ្ពោះចូលទីក្រុង កប៉ាល់ទេសចរណ៍ចតនៅមាត់ទន្លេ និងកំពុងឆ្លងកាត់ ជួរទង់ជាតិនៅចុងដី និងទូករថយន្តខ្សែកាបនៅលើទន្លេរ៉ាំង ក្រោមពពកពណ៌មាសពេលល្ងាច។",
+                "និងរូបជិតមួយពីលើទឹកនៅព្រឹកមេឃខៀវស្រឡះ៖ រូបសំណាកសំរិទ្ធអធិរាជជិះសេះនៅលើជើងថ្មដ៏ធំ ជាមួយទង់តាមជញ្ជាំងមាត់ទន្លេ។"
               ],
               "src": "Koblenz Tourism (visit-koblenz.de); UNESCO Upper Middle Rhine Valley; Wikipedia"
             },
@@ -3079,7 +3250,7 @@
             {
               "key": "stolzenfels",
               "slug": "schloss-stolzenfels",
-              "n": 1,
+              "n": 3,
               "name": "Schloss Stolzenfels",
               "km": "ប្រាសាទ Stolzenfels",
               "sub": "Prussian summer palace · 1836–1842",
@@ -3106,12 +3277,14 @@
               "d": [
                 "Schloss Stolzenfels stands on a wooded hill at the southern edge of Koblenz, on the left bank of the Rhine. It began as a medieval castle of the Electors of Trier, where tolls were taken from ships on the river. French troops destroyed it in 1689, and in the 18th century the ruin was used as a stone quarry.",
                 "In 1823 the city of Koblenz gave the ruin to the Prussian crown prince Friedrich Wilhelm, later King Friedrich Wilhelm IV. In the spirit of Rhine Romanticism he had it rebuilt as his summer residence, from 1836 to plans by Karl Friedrich Schinkel, keeping parts of the old walls. The palace was inaugurated on 14 September 1842. Queen Victoria and Prince Albert later stayed here as his guests.",
-                "In my photograph, taken from the river on a misty morning: the pale palace with its towers and battlements above the green hillside, the dark neo-Gothic chapel in front of it, and a row of colourful houses along the riverbank. A rainbow-coloured reflection from the boat window crosses the hillside."
+                "In my photograph, taken from the river on a misty morning: the pale palace with its towers and battlements above the green hillside, the dark neo-Gothic chapel in front of it, and a row of colourful houses along the riverbank. A rainbow-coloured reflection from the boat window crosses the hillside.",
+                "Two more photographs on a grey day, without the window glare: the pale palace with its tall tower and the dark chapel in front, high on the wooded slope, and the row of colourful houses of Stolzenfels along the river by the Rhine kilometre sign 585."
               ],
               "dk": [
                 "ប្រាសាទ Stolzenfels ឈរលើភ្នំមានព្រៃនៅគែមខាងត្បូងនៃទីក្រុង Koblenz នៅត្រើយខាងឆ្វេងនៃទន្លេរ៉ាំង។ ដើមឡើយវាជាប្រាសាទសម័យកណ្តាលរបស់ព្រះអង្គបោះឆ្នោតនៃ Trier ដែលគេយកពន្ធពីនាវានៅលើទន្លេ។ កងទ័ពបារាំងបានបំផ្លាញវានៅឆ្នាំ 1689 ហើយនៅសតវត្សទី 18 គេប្រើកំទេចកំទីរបស់វាជាកន្លែងយកថ្ម។",
                 "នៅឆ្នាំ 1823 ទីក្រុង Koblenz បានជូនកំទេចកំទីនេះដល់ព្រះអង្គម្ចាស់ Friedrich Wilhelm នៃ Prussia ដែលក្រោយមកជាព្រះមហាក្សត្រ Friedrich Wilhelm IV។ ដោយស្មារតីមនោសញ្ចេតនាទន្លេរ៉ាំង ទ្រង់បានសាងសង់វាឡើងវិញជាវាំងរដូវក្តៅ ចាប់ពីឆ្នាំ 1836 តាមប្លង់របស់ Karl Friedrich Schinkel ដោយរក្សាផ្នែកខ្លះនៃជញ្ជាំងចាស់។ វាំងនេះត្រូវបានសម្ពោធនៅថ្ងៃទី 14 ខែកញ្ញា ឆ្នាំ 1842។ ក្រោយមក ព្រះមហាក្សត្រិយានី Victoria និងព្រះអង្គម្ចាស់ Albert បានស្នាក់នៅទីនេះជាភ្ញៀវរបស់ទ្រង់។",
-                "ក្នុងរូបថតរបស់ខ្ញុំ ដែលថតពីលើទន្លេនៅព្រឹកមានអ័ព្ទ៖ វាំងពណ៌ស្រាលដែលមានប៉ម និងកំពែងរាងធ្មេញ នៅលើភ្នំបៃតង វិហារតូចបែបហ្គោធិកថ្មីពណ៌ងងឹតនៅខាងមុខ និងជួរផ្ទះចម្រុះពណ៌តាមមាត់ទន្លេ។ ពន្លឺចាំងពណ៌ឥន្ទធនូពីបង្អួចទូកឆ្លងកាត់ភ្នំ។"
+                "ក្នុងរូបថតរបស់ខ្ញុំ ដែលថតពីលើទន្លេនៅព្រឹកមានអ័ព្ទ៖ វាំងពណ៌ស្រាលដែលមានប៉ម និងកំពែងរាងធ្មេញ នៅលើភ្នំបៃតង វិហារតូចបែបហ្គោធិកថ្មីពណ៌ងងឹតនៅខាងមុខ និងជួរផ្ទះចម្រុះពណ៌តាមមាត់ទន្លេ។ ពន្លឺចាំងពណ៌ឥន្ទធនូពីបង្អួចទូកឆ្លងកាត់ភ្នំ។",
+                "រូបថតពីរទៀតនៅថ្ងៃមានពពកប្រផេះ ដោយគ្មានពន្លឺចាំងពីបង្អួច៖ វាំងពណ៌ស្រាលដែលមានប៉មខ្ពស់ និងវិហារតូចពណ៌ងងឹតនៅខាងមុខ ខ្ពស់នៅលើជម្រាលមានព្រៃ និងជួរផ្ទះចម្រុះពណ៌នៃ Stolzenfels តាមមាត់ទន្លេ ក្បែរស្លាកគីឡូម៉ែត្រទន្លេ Rhine លេខ 585។"
               ],
               "src": "Royal Collection Trust, \"Schloss Stolzenfels: The Great Knights' Hall\"; KuLaDig, \"Schloss Stolzenfels\"; museum-digital Hessen; Structurae; Wikipedia, \"Stolzenfels Castle\"."
             }
@@ -3491,7 +3664,7 @@
             {
               "key": "views",
               "slug": "views-over-the-rhine-ruedesheim",
-              "n": 32,
+              "n": 33,
               "name": "Views over the Rhine",
               "km": "ទេសភាពលើទន្លេ Rhine",
               "sub": "From the Niederwald and the vineyards",
@@ -3512,14 +3685,16 @@
                 "In my photographs, under heavy summer clouds: the river and its islands stretching to the horizon, a row of white river cruise ships moored along the quay, the old town with its church tower and castle keeps among the vines, the Boosenburg keep behind its pink-and-white villa, and Bingen spread over the hill across the water.",
                 "In my other photographs, on bright summer days and under grey clouds: Rüdesheim's roofs, church tower and castle keeps between the vineyards and the river, the wooded islands and cruise ships on the Rhine, Bingen spread below its wooded hill across the water, a wide panorama with the Niederwald Monument on the left, winding paths through the vineyards, the terrace of the monument above the river, and, far across the river, the neo-Gothic pilgrimage chapel of St. Roch on the Rochusberg above Bingen, built in 1895.",
                 "From the river itself: the St. Roch Chapel high on its wooded hill above the willows on the far bank, once rising above a bank of morning mist, a close view of the cruise ships at the quay, and the houses of the far shore below a green hillside under grey clouds.",
-                "From the Niederwald on a sunny afternoon: the green vineyards running down to the town, the wide Rhine with its long wooded islands, and Bingen on the far bank with the St. Roch Chapel on its hill."
+                "From the Niederwald on a sunny afternoon: the green vineyards running down to the town, the wide Rhine with its long wooded islands, and Bingen on the far bank with the St. Roch Chapel on its hill.",
+                "And from the river at the quay: the riverfront of Rüdesheim with its cruise boats and yellow umbrellas, the Brömserburg and the Adlerturm, the vineyard walls of the Rüdesheimer Rottland, and the Niederwald Monument on the wooded ridge above."
               ],
               "dk": [
                 "ពីរាននៃវិមាន Niederwald និងផ្លូវតាមចម្ការទំពាំងបាយជូរខាងក្រោម ទន្លេ Rhine បើកទូលាយ ជាមួយកោះព្រៃវែងៗ ដំបូលផ្ទះនៃ Rüdesheim និង Bingen នៅត្រើយម្ខាង។ នៅក្នុងទីក្រុងមាន Boosenburg ជាប្រាសាទពីសតវត្សទី 12 ដែលប៉មថ្មខ្ពស់របស់វានៅសល់ក្បែរវីឡាបែប Gothic Revival។",
                 "ក្នុងរូបថតរបស់ខ្ញុំ នៅក្រោមពពករដូវក្តៅក្រាស់៖ ទន្លេ និងកោះរបស់វាលាតសន្ធឹងដល់ជើងមេឃ ជួរកប៉ាល់ទេសចរណ៍ពណ៌សចតតាមមាត់ទន្លេ ទីក្រុងចាស់ជាមួយប៉មវិហារ និងប៉មប្រាសាទនៅក្នុងចំណោមចម្ការទំពាំងបាយជូរ ប៉ម Boosenburg នៅខាងក្រោយវីឡាពណ៌ផ្កាឈូកស និង Bingen លាតសន្ធឹងលើភ្នំឆ្លងទឹក។",
                 "ក្នុងរូបថតផ្សេងទៀតរបស់ខ្ញុំ នៅថ្ងៃរដូវក្តៅភ្លឺស្វាង និងក្រោមពពកប្រផេះ៖ ដំបូលផ្ទះ ប៉មវិហារ និងប៉មប្រាសាទនៃ Rüdesheim នៅចន្លោះចម្ការទំពាំងបាយជូរ និងទន្លេ កោះព្រៃ និងកប៉ាល់ទេសចរណ៍លើទន្លេ Rhine ទីក្រុង Bingen លាតសន្ធឹងនៅក្រោមភ្នំព្រៃរបស់វានៅត្រើយម្ខាង ទេសភាពពេញវង់ធំទូលាយដែលមានវិមាន Niederwald នៅខាងឆ្វេង ផ្លូវកោងៗកាត់ចម្ការទំពាំងបាយជូរ រាននៃវិមាននៅពីលើទន្លេ និងនៅឆ្ងាយត្រើយម្ខាងទន្លេ វិហារធម្មយាត្រា St. Roch បែប neo-Gothic នៅលើភ្នំ Rochusberg ពីលើ Bingen ដែលសាងសង់ឆ្នាំ 1895។",
                 "ពីលើទន្លេផ្ទាល់៖ វិហារ St. Roch ខ្ពស់លើភ្នំព្រៃរបស់វា ពីលើដើមស្រល់ទឹក (willow) នៅត្រើយម្ខាង ម្តងលេចឡើងពីលើអ័ព្ទពេលព្រឹក ទិដ្ឋភាពជិតនៃកប៉ាល់ទេសចរណ៍នៅកំពង់ផែ និងផ្ទះនៅត្រើយម្ខាងនៅក្រោមភ្នំបៃតង ក្រោមពពកប្រផេះ។",
-                "ពីលើ Niederwald នៅរសៀលថ្ងៃភ្លឺ៖ ចម្ការទំពាំងបាយជូរពណ៌បៃតងចុះទៅដល់ទីក្រុង ទន្លេរ៉ាំងដ៏ធំទូលាយដែលមានកោះវែងៗពោរពេញដោយដើមឈើ និងទីក្រុងប៊ីងហ្គិននៅត្រើយម្ខាង ជាមួយវិហារ St. Roch នៅលើភ្នំ។"
+                "ពីលើ Niederwald នៅរសៀលថ្ងៃភ្លឺ៖ ចម្ការទំពាំងបាយជូរពណ៌បៃតងចុះទៅដល់ទីក្រុង ទន្លេរ៉ាំងដ៏ធំទូលាយដែលមានកោះវែងៗពោរពេញដោយដើមឈើ និងទីក្រុងប៊ីងហ្គិននៅត្រើយម្ខាង ជាមួយវិហារ St. Roch នៅលើភ្នំ។",
+                "និងពីលើទន្លេនៅកំពង់ផែ៖ មាត់ទន្លេនៃ Rüdesheim ជាមួយទូកទេសចរណ៍ និងឆ័ត្រពណ៌លឿង ប្រាសាទ Brömserburg និងប៉ម Adlerturm ជញ្ជាំងចម្ការទំពាំងបាយជូរ Rüdesheimer Rottland និងវិមាន Niederwald នៅលើជួរភ្នំមានព្រៃខាងលើ។"
               ],
               "src": "Schlösser und Gärten Hessen; ruedesheim.de; Wikipedia (Niederwalddenkmal, Rüdesheim, St. Jakobus); Rheinsteig; Rheinhessen Touristik (Rochuskapelle)"
             },
