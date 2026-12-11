@@ -48,7 +48,8 @@ for j,p in enumerate(SF):
 # Shared full-screen moving banner (owner 2026-12-09: Europe, San Francisco and Reno look the same)
 HERO_CSS='''<style>html,body{overflow-x:hidden}
 .euhero{position:relative;overflow:hidden;width:100vw;margin:6px 0 34px calc(50% - 50vw);height:100vh;height:100svh;min-height:480px;display:flex;align-items:flex-end;background:#151515}
-.euhero img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transform:scale(1.08);transition:opacity 1.8s ease;will-change:transform,opacity}
+.euhero img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transform:scale(1.08);transition:opacity 1.2s ease;will-change:transform,opacity}
+.euhero img.prev{opacity:1;transition:none}.euhero img.on{z-index:1}
 .euhero img.on{opacity:1;animation:eukb 9s ease-out forwards}
 @keyframes eukb{from{transform:scale(1)}to{transform:scale(1.08)}}
 @media(prefers-reduced-motion:reduce){.euhero img,.euhero img.on{animation:none;transform:none}}
@@ -60,9 +61,9 @@ HERO_CSS='''<style>html,body{overflow-x:hidden}
 .euhero p{margin:10px 0 0;font-size:18px}
 @media(max-width:900px){.euhero div{padding:24px}}
 </style>'''
-HERO_JS='<script>(function(){var s=document.querySelectorAll(".euhero img"),i=0;if(s.length<2)return;function ld(k){var m=s[k];if(m.dataset.src&&!m.src){m.src=m.dataset.src}}ld(1);setInterval(function(){var n=(i+1)%s.length;ld(n);ld((n+1)%s.length);if(!s[n].complete)return;s[i].classList.remove("on");void s[n].offsetWidth;s[n].classList.add("on");i=n},6500)})()</script>'
+HERO_JS='<script>(function(){/* one photo at a time: the new photo fades in over the old one, and nothing moves while the page is hidden (owner 2026-12-11) */var s=document.querySelectorAll(".euhero img"),i=0;if(s.length<2)return;function ld(k){var m=s[k];if(m.dataset.src&&!m.src){m.src=m.dataset.src}}ld(1);setInterval(function(){if(document.hidden)return;var n=(i+1)%s.length;ld(n);ld((n+1)%s.length);if(!s[n].complete||!s[n].naturalWidth)return;for(var k=0;k<s.length;k++)if(k!==i&&k!==n)s[k].classList.remove("on","prev");var o=s[i];o.classList.remove("on");o.classList.add("prev");void s[n].offsetWidth;s[n].classList.add("on");i=n;setTimeout(function(){o.classList.remove("prev")},1300)},6500)})()</script>'
 def hero_html(slides,name,ptext):
-    ims=''.join((f'<img class="on" src="{img(f,1920)[0]}" alt="{html.escape(a)}" fetchpriority="high">' if i==0 else f'<img data-src="{img(f,1920)[0]}" alt="{html.escape(a)}">') for i,(f,a) in enumerate(slides))
+    ims=''.join((f'<img class="on" src="{img(f,2400)[0].replace('&q=75','&q=85')}" alt="{html.escape(a)}" fetchpriority="high">' if i==0 else f'<img data-src="{img(f,2400)[0].replace('&q=75','&q=85')}" alt="{html.escape(a)}">') for i,(f,a) in enumerate(slides))
     return f'<section class="euhero">{ims}<div><small>EXPLORE</small><h1>Welcome to <em>{html.escape(name)}</em></h1><p>{ptext}</p></div></section>'
 SF_SLIDES=[["sf-goldengate-1.jpg","The Golden Gate Bridge"],["sf-painted-1.jpg","The Painted Ladies and the city skyline"],["sf-coit-5.jpg","Downtown San Francisco from Coit Tower"],["sf-lombard-3.jpg","Lombard Street"],["sf-palace-1.jpg","Palace of Fine Arts"],["sf-cityhall-14.jpg","San Francisco City Hall lit up at night"],["sf-teagarden-1.jpg","Japanese Tea Garden"],["sf-goldengate-13.jpg","The Golden Gate Bridge"]]
 # Shared coloured sections + one-row scrolling cards (same look as Europe) — owner 2026-12-09
