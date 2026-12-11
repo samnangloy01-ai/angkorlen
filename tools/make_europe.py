@@ -36,8 +36,9 @@ for c in EU['countries']:
     for ci in c['cities']:
         for p in ci['places']: ALL.append((c,ci,p))
 def eufile(ci,p): return f"europe-{ci['key']}-{p['slug']}.html"
+def eupics(ci,p): return [f"eu-{ci['key']}-{p['key']}-{i}.jpg" for i in (p.get('pick') or range(1,p['n']+1))]  # optional 'pick': photo numbers to show (others stay in R2)
 for j,(c,ci,p) in enumerate(ALL):
-    n=p['name']; ims=[f"eu-{ci['key']}-{p['key']}-{i}.jpg" for i in range(1,p['n']+1)]
+    n=p['name']; ims=eupics(ci,p)
     url='https://www.angkorlens.com/'+eufile(ci,p); SF_URLS.append(url)
     desc=p['short']; ogi=img(ims[0],1200)[0]
     ld={"@context":"https://schema.org","@type":"TouristAttraction","name":n,"alternateName":p['km'],"description":desc,"url":url,"image":ogi,
@@ -67,14 +68,14 @@ row=''
 for k,nm,kmn in ALLC:
     if k in have:
         ci=have[k]['cities'][0]; p0=ci['places'][0]
-        row+=f'<a href="#eu-{ci["key"]}"><img loading="lazy" src="{img(f"eu-{ci["key"]}-{p0["key"]}-1.jpg",600)[0]}" alt="{html.escape(nm)}"><b>{html.escape(nm)}</b><i>{html.escape(kmn)} · {html.escape(" · ".join(x["name"] for x in have[k]["cities"]))}</i></a>'
+        row+=f'<a href="#eu-{ci["key"]}"><img loading="lazy" src="{img(eupics(ci,p0)[0],600)[0]}" alt="{html.escape(nm)}"><b>{html.escape(nm)}</b><i>{html.escape(kmn)} · {html.escape(" · ".join(x["name"] for x in have[k]["cities"]))}</i></a>'
     else:
         row+=f'<a class="eusoon" href="#" onclick="return false"><img loading="lazy" src="{img(EU["hero"],600)[0]}" alt="{html.escape(nm)}"><b>{html.escape(nm)}</b><i>{html.escape(kmn)} · Photos coming soon</i></a>'
 blocks='';_bi=-1
 for c in EU['countries']:
     for ci in c['cities']:
         _bi+=1; _cc=ci.get('col',_bi)%10
-        cards=''.join(f'<a href="/{eufile(ci,p)}"><img loading="lazy" src="{img(f"eu-{ci["key"]}-{p["key"]}-1.jpg",600)[0]}" alt="{html.escape(p["name"])}, {html.escape(ci["name"])}"><b>{html.escape(p["name"])}</b><span>{html.escape(p["short"])}</span><i>{html.escape(p["km"])}</i></a>' for p in ci['places'])
+        cards=''.join(f'<a href="/{eufile(ci,p)}"><img loading="lazy" src="{img(eupics(ci,p)[0],600)[0]}" alt="{html.escape(p["name"])}, {html.escape(ci["name"])}"><b>{html.escape(p["name"])}</b><span>{html.escape(p["short"])}</span><i>{html.escape(p["km"])}</i></a>' for p in ci['places'])
         blocks+=f'''<section class="eublk c{_cc}" id="eu-{ci['key']}"><div><div class="k">{html.escape(c['name'].upper())}</div><h2>Must-See <em>{html.escape(ci['name'])}</em></h2>
 <p>{html.escape(ci['intro'])}</p><p class="kmtxt">{html.escape(ci['introkm'])}</p></div><div class="eusc"><button class="eunav l" aria-label="Scroll left">‹</button><div class="euc">{cards}</div><button class="eunav r" aria-label="Scroll right">›</button></div></section>'''
 JUMP='<nav class="eujump" aria-label="Jump to a city"><b>Jump to a city · ទៅកាន់ទីក្រុង</b>'+''.join('<div><span>'+html.escape(c['name'])+'</span>'+''.join(f'<a href="#eu-{ci["key"]}">{html.escape(ci["name"])}</a>' for ci in c['cities'])+'</div>' for c in EU['countries'])+'</nav>'

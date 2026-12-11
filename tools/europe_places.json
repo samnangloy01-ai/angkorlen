@@ -1403,7 +1403,13 @@
                 "រូបថតមួយទៀតពីលើទូក ជិតបន្តិចទៀត៖ សណ្ឋាគារនៅខាងឆ្វេង ប៉មការ៉េជាមួយទង់ពីរ និងវាំងគ្មានដំបូលដែលមានបង្អួចទទេនៅខាងស្តាំ នៅលើជម្រាលភ្នំបៃតងចោត និងផ្លូវរថភ្លើងតាមមាត់ទន្លេ។",
                 "រូបថតបួនទៀតនៅថ្ងៃមានពពក ពីលើទន្លេខាងក្រោម St. Goar ផ្ទាល់៖ ប៉មការ៉េដែលមានទង់បី និងផ្ទះពណ៌សក្បែរវា វាំងគ្មានដំបូលដែលមានជួរបង្អួចទទេ និងប៉មមូលនៅជ្រុង និងទេសភាពធំទូលាយពីរនៃជួរភ្នំទាំងមូល ជាមួយសណ្ឋាគារ Schloss Rheinfels នៅខាងឆ្វេង ប៉មធំនៅកណ្តាល និងកំទេចកំទីវាំងនៅខាងស្តាំ នៅលើថ្មចោត និងផ្លូវរថភ្លើងតាមមាត់ទន្លេ។"
               ],
-              "src": "Deutsche Bahn Regional, \"Burg Rheinfels bei St. Goar\"; Google Arts & Culture; Fodor's; Wikipedia, \"Rheinfels Castle\" and \"Sankt Goar\"."
+              "src": "Deutsche Bahn Regional, \"Burg Rheinfels bei St. Goar\"; Google Arts & Culture; Fodor's; Wikipedia, \"Rheinfels Castle\" and \"Sankt Goar\".",
+              "pick": [
+                2,
+                4,
+                5,
+                7
+              ]
             },
             {
               "key": "along",
@@ -3967,7 +3973,19 @@
                 "ពីលើ Niederwald នៅរសៀលថ្ងៃភ្លឺ៖ ចម្ការទំពាំងបាយជូរពណ៌បៃតងចុះទៅដល់ទីក្រុង ទន្លេរ៉ាំងដ៏ធំទូលាយដែលមានកោះវែងៗពោរពេញដោយដើមឈើ និងទីក្រុងប៊ីងហ្គិននៅត្រើយម្ខាង ជាមួយវិហារ St. Roch នៅលើភ្នំ។",
                 "និងពីលើទន្លេនៅកំពង់ផែ៖ មាត់ទន្លេនៃ Rüdesheim ជាមួយទូកទេសចរណ៍ និងឆ័ត្រពណ៌លឿង ប្រាសាទ Brömserburg និងប៉ម Adlerturm ជញ្ជាំងចម្ការទំពាំងបាយជូរ Rüdesheimer Rottland និងវិមាន Niederwald នៅលើជួរភ្នំមានព្រៃខាងលើ។"
               ],
-              "src": "Schlösser und Gärten Hessen; ruedesheim.de; Wikipedia (Niederwalddenkmal, Rüdesheim, St. Jakobus); Rheinsteig; Rheinhessen Touristik (Rochuskapelle)"
+              "src": "Schlösser und Gärten Hessen; ruedesheim.de; Wikipedia (Niederwalddenkmal, Rüdesheim, St. Jakobus); Rheinsteig; Rheinhessen Touristik (Rochuskapelle)",
+              "pick": [
+                3,
+                9,
+                5,
+                24,
+                22,
+                8,
+                11,
+                28,
+                32,
+                33
+              ]
             },
             {
               "key": "assmannshausen",
