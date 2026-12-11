@@ -1404,6 +1404,35 @@
                 "រូបថតបួនទៀតនៅថ្ងៃមានពពក ពីលើទន្លេខាងក្រោម St. Goar ផ្ទាល់៖ ប៉មការ៉េដែលមានទង់បី និងផ្ទះពណ៌សក្បែរវា វាំងគ្មានដំបូលដែលមានជួរបង្អួចទទេ និងប៉មមូលនៅជ្រុង និងទេសភាពធំទូលាយពីរនៃជួរភ្នំទាំងមូល ជាមួយសណ្ឋាគារ Schloss Rheinfels នៅខាងឆ្វេង ប៉មធំនៅកណ្តាល និងកំទេចកំទីវាំងនៅខាងស្តាំ នៅលើថ្មចោត និងផ្លូវរថភ្លើងតាមមាត់ទន្លេ។"
               ],
               "src": "Deutsche Bahn Regional, \"Burg Rheinfels bei St. Goar\"; Google Arts & Culture; Fodor's; Wikipedia, \"Rheinfels Castle\" and \"Sankt Goar\"."
+            },
+            {
+              "key": "along",
+              "slug": "views-along-the-rhine",
+              "n": 18,
+              "name": "Views along the Rhine",
+              "km": "ទេសភាពតាមដងទន្លេ Rhine",
+              "sub": "From the river ship where I work",
+              "short": "Villages, hillsides, ships and changing skies along the Rhine, photographed from the ship where I work.",
+              "shortkm": "ភូមិ ជម្រាលភ្នំ កប៉ាល់ និងមេឃប្រែប្រួលតាមដងទន្លេ Rhine ថតពីកប៉ាល់ដែលខ្ញុំធ្វើការ។",
+              "facts": [
+                [
+                  "Taken",
+                  "From the deck and cabin window of my river ship"
+                ],
+                [
+                  "Places",
+                  "Along the Rhine; not every spot is named"
+                ]
+              ],
+              "d": [
+                "These photographs were taken from the river ship where I work, as we travelled along the Rhine. They show everyday life on the river rather than one famous sight, so I have not named every village; when I can confirm a place, it gets its own card.",
+                "In my photographs: a long row of caravans by the water under a vineyard hill; a wooded hillside with a train passing; a wide, calm stretch of river with a tanker; the valley under low cloud; barges moored on a grey day; riverside villages with their churches, hotels, a yellow building with towers and red benches, and a white house with a swan on its roof; houses climbing a green hillside above the railway; a village under heavy clouds; a hillside seen through my cabin window; and rough water churning past a campsite."
+              ],
+              "dk": [
+                "រូបថតទាំងនេះថតពីកប៉ាល់ទន្លេដែលខ្ញុំធ្វើការ ពេលយើងធ្វើដំណើរតាមដងទន្លេ Rhine។ វាបង្ហាញជីវិតប្រចាំថ្ងៃនៅលើទន្លេ ជាជាងកន្លែងល្បីតែមួយ ដូច្នេះខ្ញុំមិនបានដាក់ឈ្មោះភូមិនីមួយៗទេ។ ពេលខ្ញុំអាចបញ្ជាក់ទីកន្លែងបាន វានឹងមានកាតផ្ទាល់ខ្លួន។",
+                "ក្នុងរូបថតរបស់ខ្ញុំ៖ ជួររថយន្តស្នាក់នៅវែងតាមមាត់ទឹក ក្រោមភ្នំចម្ការទំពាំងបាយជូរ ជម្រាលភ្នំមានព្រៃជាមួយរថភ្លើងកំពុងឆ្លងកាត់ ផ្នែកទន្លេធំទូលាយ និងស្ងប់ជាមួយកប៉ាល់ដឹកប្រេង ជ្រលងក្រោមពពកទាប កប៉ាល់ដឹកទំនិញចតនៅថ្ងៃមានពពកប្រផេះ ភូមិមាត់ទន្លេជាមួយវិហារ សណ្ឋាគារ អគារពណ៌លឿងមានប៉ម និងកៅអីក្រហម និងផ្ទះពណ៌សមានរូបហង្សនៅលើដំបូល ផ្ទះឡើងតាមជម្រាលភ្នំបៃតងខាងលើផ្លូវរថភ្លើង ភូមិក្រោមពពកក្រាស់ ជម្រាលភ្នំមើលតាមបង្អួចបន្ទប់របស់ខ្ញុំ និងទឹករលកខ្លាំងហូរកាត់កន្លែងបោះជំរុំ។"
+              ],
+              "src": "My own photographs."
             }
           ],
           "ll": [
@@ -1479,7 +1508,7 @@
           ],
           "places": [
             {
-              "key": "stiftskirche",
+              "key": "collegiate",
               "slug": "stiftskirche-collegiate-church",
               "n": 2,
               "name": "Stiftskirche (Collegiate Church)",
@@ -1897,9 +1926,9 @@
           ],
           "places": [
             {
-              "key": "reichenstein",
+              "key": "burgreichenstein",
               "slug": "burg-reichenstein",
-              "n": 8,
+              "n": 6,
               "name": "Burg Reichenstein",
               "km": "ប្រាសាទ Reichenstein",
               "sub": "Trechtingshausen · neo-Gothic rebuild 1899–1902",
