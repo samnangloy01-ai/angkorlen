@@ -454,7 +454,7 @@ if 'a.al-soc[href*=tiktok]' not in s:
 # Tonle Sap (owner, 2026-12-11): one Khmer Life card; inside, Chong Khneas and Mechrey each with their own photos (tools/tonle_sap.js)
 _fv='<button type="button" class="almc-c" data-h="Floating Village">'
 _ts='<button type="button" class="almc-c" data-s="tonlesap">'
-_new=_ts+'<img src="https://angkorlens-photos.samnangloy01.workers.dev/sf-tonlesap-1.jpg" alt="Floating villages on the Tonle Sap, Cambodia" loading="lazy" decoding="async"><span class="almc-cap"><small>Tonle Sap · 2 villages</small><b>Floating Villages</b><span>ភូមិបណ្តែតទឹក ទន្លេសាប</span><i>EXPLORE →</i></span></button>'
+_new=_ts+'<img src="https://angkorlens-photos.samnangloy01.workers.dev/sf-tonlesap-1-t.jpg" alt="Floating villages on the Tonle Sap, Cambodia" loading="lazy" decoding="async"><span class="almc-cap"><small>Tonle Sap · 2 villages</small><b>Floating Villages</b><span>ភូមិបណ្តែតទឹក ទន្លេសាប</span><i>EXPLORE →</i></span></button>'
 _g=s.find('id="khmerLifeGrid"')
 if _g>0 and _fv in s[_g:]:
     _a=s.index(_fv,_g); _b=s.index('</button>',_a)+9
