@@ -1,6 +1,6 @@
 (function(){
 /* Tonle Sap (owner 2026-12-11): one card; inside, a tidy photo grid for each village (Chong Khneas, Mechrey),
-   each photo with a Buy button. Clicking a photo also opens the buy popup. */
+   clicking a photo opens the buy popup; no price or button shown before the click (owner). */
 var R='https://angkorlens-photos.samnangloy01.workers.dev/';
 function T(f){return 'https://wsrv.nl/?url='+encodeURIComponent(R+f)+'&w=640&q=82&output=jpg';}
 function TH(f){return /^sf-/.test(f)?R+f.replace(/\.jpg$/,'-t.jpg'):T(f);}
@@ -17,12 +17,12 @@ var CSS='#altl{position:fixed;inset:0;z-index:120;background:#F6F1E9;overflow-y:
 '#altl .tlt{margin:0;background:#fff;border-radius:14px;overflow:hidden;box-shadow:0 4px 14px rgba(0,0,0,.07)}#altl .tlt img{display:block;width:100%;aspect-ratio:3/2;object-fit:cover;cursor:pointer;background:#e9e2d6}'+
 '#altl .tlt div{display:flex;align-items:center;justify-content:space-between;padding:9px 12px;font-size:13px;color:#6b6256}'+
 '#altl .tlb{border:0;border-radius:999px;background:#C9A55A;color:#221F1C;font-weight:700;font-size:13px;padding:7px 14px;cursor:pointer}#altl .tlb:hover{background:#b8913f}';
-function grid(list,name){return '<div class="tlg">'+list.map(function(f,i){return '<figure class="tlt"><img src="'+TH(f)+'" data-buy="'+R+f+'" alt="'+e(name)+', Tonle Sap, Cambodia — photo '+(i+1)+'" loading="lazy" decoding="async"><div><span>'+e(name)+' · '+(i+1)+'</span><button type="button" class="tlb" data-buy="'+R+f+'">Buy · $4.99</button></div></figure>';}).join('')+'</div>';}
+function grid(list,name){return '<div class="tlg">'+list.map(function(f,i){return '<figure class="tlt"><img src="'+TH(f)+'" data-buy="'+R+f+'" alt="'+e(name)+', Tonle Sap, Cambodia — photo '+(i+1)+'" loading="lazy" decoding="async"></figure>';}).join('')+'</div>';}
 function build(){var A=window.ALSF_A||{},D=(A.tonlesap&&A.tonlesap.d)||[];
  return '<div class="tlw"><div class="tlbar"><h2>Floating Villages · Tonle Sap<span>ភូមិបណ្តែតទឹក ទន្លេសាប</span></h2><button type="button" class="tlx" aria-label="Close">×</button></div>'+
  (D[0]?'<p class="tlin">'+e(D[0])+'</p>':'')+
- '<h3>Chong Khneas<small>ចុងឃ្នៀស</small></h3><p class="tlc">'+CK.length+' photos · tap a photo to buy it</p>'+grid(CK,'Chong Khneas')+
- '<h3>Mechrey<small>មេជ្រៃ</small></h3><p class="tlc">'+MC.length+' photos · tap a photo to buy it</p>'+grid(MC,'Mechrey')+'</div>';}
+ '<h3>Chong Khneas<small>ចុងឃ្នៀស</small></h3><p class="tlc">'+CK.length+' photos</p>'+grid(CK,'Chong Khneas')+
+ '<h3>Mechrey<small>មេជ្រៃ</small></h3><p class="tlc">'+MC.length+' photos</p>'+grid(MC,'Mechrey')+'</div>';}
 var O=null;
 function close(){if(!O)return;O.classList.remove('open');document.body.style.overflow='';if(location.hash==='#tonlesap')history.replaceState(null,'',location.pathname+location.search);}
 function open(){if(!O){var st=document.createElement('style');st.textContent=CSS;document.head.appendChild(st);O=document.createElement('div');O.id='altl';O.setAttribute('role','dialog');O.setAttribute('aria-label','Floating Villages, Tonle Sap');document.body.appendChild(O);
