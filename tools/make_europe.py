@@ -45,7 +45,7 @@ for j,(c,ci,p) in enumerate(ALL):
         "containedInPlace":{"@type":"City","name":ci['name'],"containedInPlace":{"@type":"Country","name":c['name']}}}
     facts=''.join(f'<span><strong>{html.escape(a)}:</strong> {html.escape(b)}</span>' for a,b in p['facts'])
     en=''.join(f'<p>{html.escape(x)}</p>' for x in p['d']); km=''.join(f'<p>{html.escape(x)}</p>' for x in p['dk'])
-    thumbs=''.join(f'<figure class="ph"><img loading="lazy" decoding="async" draggable="false" src="{img(s0,480)[0]}" alt="{html.escape(n)}, {ci["name"]} – photo {i+2}"><span class="wm">© AngkorLens</span></figure>' for i,s0 in enumerate(ims[1:]))
+    thumbs=''.join(f'<figure class="ph"><img loading="lazy" decoding="async" draggable="false" src="{img(s0,480)[0]}" {gset(s0)} alt="{html.escape(n)}, {ci["name"]} – photo {i+2}"><span class="wm">© AngkorLens</span></figure>' for i,s0 in enumerate(ims[1:]))
     more=''.join(f'<a href="/{eufile(ci2,o)}">{html.escape(o["name"])}</a>' for (_,ci2,o) in ALL if o is not p and ci2 is ci)
     maps='https://www.google.com/maps/search/?api=1&query='+quote(n+', '+ci['name']+', '+c['name'])
     out[eufile(ci,p)]=head(f"{n}, {ci['name']} ({p['km']}) – Photos | AngkorLens",desc,url,ogi,ld)+f'''

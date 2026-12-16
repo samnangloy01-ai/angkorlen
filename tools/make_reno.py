@@ -66,7 +66,7 @@ for s_, sl, t, k, sub, ims, en, kh in RENO:
     u = f'https://www.angkorlens.com/reno-{sl}.html'; SF_URLS.append(u)
     ld = {"@context": "https://schema.org", "@type": "ImageGallery", "name": f"{t}, Reno, Nevada", "alternateName": k, "description": en, "url": u,
           "image": img(ims[0], 1200)[0], "author": {"@type": "Person", "name": "Samnang Loy"}}
-    thumbs = ''.join(f'<figure class="ph"><img loading="lazy" decoding="async" draggable="false" src="{img(f,480)[0]}" alt="{html.escape(t)}, Reno – photo {n+2}"><span class="wm">© AngkorLens</span></figure>' for n, f in enumerate(ims[1:]))
+    thumbs = ''.join(f'<figure class="ph"><img loading="lazy" decoding="async" draggable="false" src="{img(f,480)[0]}" {gset(f)} alt="{html.escape(t)}, Reno – photo {n+2}"><span class="wm">© AngkorLens</span></figure>' for n, f in enumerate(ims[1:]))
     grid = (f'<h2 style="font-family:Georgia,serif">More photos · រូបថតបន្ថែម</h2><p class="lockmsg">🔒 Tap any photo to see it full size or buy the original. · ចុចលើរូប ដើម្បីមើលទំហំធំ ឬទិញរូបដើម។</p><div class="grid">{thumbs}</div>') if thumbs else ''
     more = ''.join(f'<a href="/reno-{o[1]}.html">{html.escape(o[2])}</a>' for o in RENO if o[1] != sl)
     out[f'reno-{sl}.html'] = head(f'{t}, Reno, Nevada ({k}) – Photos | AngkorLens', en, u, img(ims[0], 1200)[0], ld) + f'''

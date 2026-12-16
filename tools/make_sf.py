@@ -31,7 +31,7 @@ for j,p in enumerate(SF):
     facts=''.join(f'<span><strong>{html.escape(a)}:</strong> {html.escape(b)}</span>' for a,b in p['facts'])
     en=''.join(f'<p>{html.escape(x)}</p>' for x in p['d'])
     km=''.join(f'<p>{html.escape(x)}</p>' for x in p['dk'])
-    thumbs=''.join(f'<figure class="ph"><img loading="lazy" decoding="async" draggable="false" src="{img(s0,480)[0]}" alt="{html.escape(n)}, {cty} – photo {i+2}"><span class="wm">© AngkorLens</span></figure>' for i,s0 in enumerate(ims[1:]))
+    thumbs=''.join(f'<figure class="ph"><img loading="lazy" decoding="async" draggable="false" src="{img(s0,480)[0]}" {gset(s0)} alt="{html.escape(n)}, {cty} – photo {i+2}"><span class="wm">© AngkorLens</span></figure>' for i,s0 in enumerate(ims[1:]))
     others=[SF[(j+m)%len(SF)] for m in range(1,len(SF))]
     more=''.join(f'<a href="/san-francisco-{o["slug"]}.html">{html.escape(o["name"])}</a>' for o in others)
     maps='https://www.google.com/maps/search/?api=1&query='+quote(n+', '+cty+', CA')

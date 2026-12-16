@@ -82,7 +82,8 @@ footer{text-align:center;color:#6b625a;font-size:14px;padding:24px 16px}
 .lb img{max-width:100%;max-height:68vh;object-fit:contain;border-radius:10px}.lbx{position:absolute;top:10px;right:14px;background:none;border:0;color:#fff;font-size:40px;cursor:pointer;line-height:1}
 .lbt{margin:0 0 14px;font-size:15px;color:#4E4740}.plans{display:flex;flex-direction:column;gap:8px}
 .plans button{background:#C9A55A;color:#221F1C;border:0;border-radius:999px;padding:10px 16px;font-weight:700;cursor:pointer;font-size:14px}.plans button:hover{background:#E2C98F}
-.soon{background:#fff7e6;color:#5a4316;border-radius:12px;padding:12px 14px;margin:12px 0 0;font-size:14px;text-align:left}.soon[hidden]{display:none}.soon a{color:#7A5A1E}'''
+.soon{background:#fff7e6;color:#5a4316;border-radius:12px;padding:12px 14px;margin:12px 0 0;font-size:14px;text-align:left}.soon[hidden]{display:none}.soon a{color:#7A5A1E}
+/* Full-width photo wall: 4 per row, whole photos, nothing cut (owner 2026-12-16) */main .grid{display:block!important;column-count:4;column-gap:12px;width:calc(100vw - 40px);max-width:none;margin-left:calc(50% - 50vw + 20px);margin-right:0}main .grid>.ph{break-inside:avoid;margin:0 0 12px;display:block}main .grid img{min-height:180px;width:100%!important;height:auto!important;aspect-ratio:auto!important;object-fit:contain!important;border-radius:12px}@media(max-width:900px){main .grid{column-count:2;column-gap:8px;width:calc(100vw - 16px);margin-left:calc(50% - 50vw + 8px)}main .grid>.ph{margin-bottom:8px}}html,body{overflow-x:clip}'''
 
 # Map box + "5 free temple maps" limit (only for pages that have a 'gps' field in new_temples.json)
 def mapbox(k,g):
@@ -124,6 +125,8 @@ def thumbq(src):
     t=src.lstrip('/').rsplit('.',1)[0]+'-t.jpg'
     if t in REPO: return 'https://angkorlens-photos.samnangloy01.workers.dev/'+t
     return 'https://wsrv.nl/?url='+quote('https://angkorlens-photos.samnangloy01.workers.dev/'+src.lstrip('/'),safe='')+'&w=600&q=80&output=jpg'
+def gset(src):  # sharp photos for the full-width 4-per-row wall (owner 2026-12-16)
+    return f'srcset="{heroq(src,600)} 600w, {heroq(src,900)} 900w, {heroq(src,1400)} 1400w" sizes="(max-width:900px) 50vw, 25vw" onload="this.style.minHeight=0"'
 FB="onerror=\"if(!this.dataset.f){this.dataset.f=1;this.src=this.dataset.o}\""
 out={}
 keys=sorted(pages)
@@ -137,8 +140,8 @@ for k in keys:
     def lockurl(s0): return 'https://wsrv.nl/?url='+quote('https://angkorlens-photos.samnangloy01.workers.dev/'+s0.lstrip('/'),safe='')+'&w=60&blur=8&q=40&output=jpg'
     rest=x['i'][1:]
     thumbs=''
-    if rest: thumbs+=f'<figure class="ph"><img loading="lazy" decoding="async" draggable="false" src="{thumbq(rest[0])}" alt="{html.escape(n)} photo 2"><span class="wm">© AngkorLens</span></figure>'
-    thumbs+=''.join(f'<figure class="ph"><img loading="lazy" decoding="async" draggable="false" src="{thumbq(s0)}" alt="{html.escape(n)} photo {i+3}"><span class="wm">© AngkorLens</span></figure>' for i,s0 in enumerate(rest[1:]))
+    if rest: thumbs+=f'<figure class="ph"><img loading="lazy" decoding="async" draggable="false" src="{thumbq(rest[0])}" {gset(rest[0])} alt="{html.escape(n)} photo 2"><span class="wm">© AngkorLens</span></figure>'
+    thumbs+=''.join(f'<figure class="ph"><img loading="lazy" decoding="async" draggable="false" src="{thumbq(s0)}" {gset(s0)} alt="{html.escape(n)} photo {i+3}"><span class="wm">© AngkorLens</span></figure>' for i,s0 in enumerate(rest[1:]))
     nlock=max(0,len(rest)-1)
     idx=keys.index(k); others=[keys[(idx+j)%len(keys)] for j in range(1,7)]
     more=''.join(f'<a href="/temple-{o}.html">{html.escape(pages[o]["name"])}</a>' for o in others)

@@ -160,7 +160,7 @@ for j,p in enumerate(NYC):
     facts=''.join(f'<span><strong>{html.escape(a)}:</strong> {html.escape(b)}</span>' for a,b in p['facts'])
     en=''.join(f'<p>{html.escape(x)}</p>' for x in p['d']); km=''.join(f'<p>{html.escape(x)}</p>' for x in p['dk'])
     src=' · '.join(f'<a href="{html.escape(u)}" target="_blank" rel="noopener">{html.escape(t)}</a>' for t,u in p['src'])
-    thumbs=''.join(f'<figure class="ph"><img loading="lazy" decoding="async" draggable="false" src="{img(s0,480)[0]}" alt="{html.escape(n)}, New York City – photo {i+2}"><span class="wm">© AngkorLens</span></figure>' for i,s0 in enumerate(ims[1:]))
+    thumbs=''.join(f'<figure class="ph"><img loading="lazy" decoding="async" draggable="false" src="{img(s0,480)[0]}" {gset(s0)} alt="{html.escape(n)}, New York City – photo {i+2}"><span class="wm">© AngkorLens</span></figure>' for i,s0 in enumerate(ims[1:]))
     more=''.join(f'<a href="/new-york-{o["slug"]}.html">{html.escape(o["name"])}</a>' for o in NYC if o is not p)
     maps='https://www.google.com/maps/search/?api=1&query='+quote(f"{p['ll'][0]},{p['ll'][1]}")
     out[f"new-york-{p['slug']}.html"]=head(f"{n}, New York City ({p['km']}) – Photos | AngkorLens",desc,url,ogi,ld)+f'''
