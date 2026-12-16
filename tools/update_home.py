@@ -287,7 +287,7 @@ open(f,'w').write(s); print('popup maps:',len(PM),'photos ->',len(set(v[0] for v
 # Bottom ad banner + corner photo box on the other main pages (temple, SF, Reno and group pages get it from their generators)
 _PROMO=open(R+'tools/promo.html',encoding='utf-8').read().rstrip('\n')
 import glob as _glob
-for _f in ['index.html','temples.html','san-francisco.html','reno-lake-tahoe.html']+sorted(_glob.glob(R+'collection-*.html')):
+for _f in ['index.html','temples.html','san-francisco.html','reno-lake-tahoe.html','new-york.html']+sorted(_glob.glob(R+'collection-*.html')):
     _p=_f if _f.startswith(R) else R+_f
     if not os.path.exists(_p): continue
     _s=open(_p,encoding='utf-8').read()
@@ -299,7 +299,7 @@ for _f in ['index.html','temples.html','san-francisco.html','reno-lake-tahoe.htm
         if _i<0: continue
         _s=_s[:_i]+_PROMO+'\n'+_s[_i:]
     # San Francisco and Reno hubs: same local photos in the corner ad as their place pages (owner, 2026-12-11)
-    for _hub,_pat,_re in (('san-francisco.html','san-francisco-*.html','\nif(/^[/]san-francisco/'),('reno-lake-tahoe.html','reno-*.html','\nif(/^[/]reno/')):
+    for _hub,_pat,_re in (('san-francisco.html','san-francisco-*.html','\nif(/^[/]san-francisco/'),('reno-lake-tahoe.html','reno-*.html','\nif(/^[/]reno/'),('new-york.html','new-york-*.html','\nif(/^[/]new-york/')):
         if _p.endswith('/'+_hub) or _p==R+_hub:
             for _q in sorted(_glob.glob(R+_pat)):
                 if _q.endswith(_hub): continue
@@ -330,7 +330,7 @@ TRNAV=('<!--ALTRNAV--><div class="angkor-nav-item">\n'
  '                        <span class="dropdown-label">USA</span>\n'
  '                        <a href="/san-francisco.html">San Francisco</a>\n'
  '                        <a href="/reno-lake-tahoe.html">Reno &amp; Lake Tahoe</a>\n'
- '                        <span style="display:block;padding:11px 18px;color:#aaa;font-size:16px">New York · coming soon</span>\n'
+ '                        <a href="/new-york.html">New York City</a>\n'
  '                    </div>\n'
  '                </div><!--/ALTRNAV-->')
 if '<!--ALTRNAV-->' in s:
@@ -347,15 +347,16 @@ TILES=[('eu','Europe','5 countries · ៥ ប្រទេស','/europe.html','eu
  ('fr','France','Strasbourg','/europe.html#eu-strasbourg','eu-strasbourg-cathedral-1.jpg','50% 20%','Strasbourg Cathedral, France'),
  ('ch','Switzerland','Basel','/europe.html#eu-basel','eu-basel-minster-1.jpg','50% 25%','Basel Minster, Switzerland'),
  ('sf','San Francisco','USA','/san-francisco.html','sf-painted-1.jpg','50% 60%','Painted Ladies and the San Francisco skyline'),
- ('rn','Reno &amp; Lake Tahoe','USA','/reno-lake-tahoe.html','reno-1.jpg','50% 40%','Reno Arch, Nevada')]
+ ('rn','Reno &amp; Lake Tahoe','USA','/reno-lake-tahoe.html','reno-1.jpg','50% 40%','Reno Arch, Nevada'),
+ ('ny','New York City','USA','/new-york.html','nyc-hudsonyards-1.jpg','50% 55%','The Vessel and Hudson Yards, New York City')]
 TR=('<!--ALTRAVEL--><style>.alh.altr{max-width:none;padding:64px 10px 8px}.altr-g{display:grid;grid-template-columns:repeat(12,1fr);grid-template-rows:42vh 42vh 46vh;gap:10px;'
- "grid-template-areas:'eu eu eu eu eu eu de de de nl nl nl' 'eu eu eu eu eu eu be be be fr fr fr' 'ch ch ch ch sf sf sf sf rn rn rn rn'}"
+ "grid-template-areas:'eu eu eu eu eu eu de de de nl nl nl' 'eu eu eu eu eu eu be be be fr fr fr' 'ch ch ch sf sf sf rn rn rn ny ny ny'}"
  '.altr-g a{position:relative;border-radius:14px;overflow:hidden;display:block;color:#fff;text-decoration:none;background:#221F1C;min-height:220px}'
  '.altr-g img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform .6s}.altr-g a:hover img{transform:scale(1.04)}'
  '.altr-g a::after{content:"";position:absolute;inset:0;background:linear-gradient(to top,rgba(0,0,0,.6),rgba(0,0,0,0) 45%)}'
  '.altr-g .tx{position:absolute;left:24px;bottom:20px;z-index:1}.altr-g b{display:block;font-size:clamp(22px,2.2vw,30px);font-weight:600}.altr-g .eu b{font-size:clamp(30px,3vw,42px)}'
  '.altr-g small{display:block;font-size:16px;opacity:.9}'
- "@media (max-width:860px){.altr-g{grid-template-columns:1fr 1fr;grid-template-rows:none;grid-auto-rows:240px;grid-template-areas:'eu eu' 'de nl' 'be fr' 'ch ch' 'sf rn'}.altr-g .eu{min-height:320px}}</style>\n"
+ "@media (max-width:860px){.altr-g{grid-template-columns:1fr 1fr;grid-template-rows:none;grid-auto-rows:240px;grid-template-areas:'eu eu' 'de nl' 'be fr' 'ch ny' 'sf rn'}.altr-g .eu{min-height:320px}}</style>\n"
  '<section class="alh altr" aria-label="Travel Photos">\n <h2>Travel Photos · ដំណើរកម្សាន្ត</h2><p class="sub">Europe and the USA through my lens</p>\n <div class="altr-g">\n'
  +''.join(f'  <a href="{u}" class="{a}" style="grid-area:{a}"><img src="{im(f_,1600 if a=="eu" else 1100)}" alt="{html.escape(al)}" loading="lazy" decoding="async" style="object-position:{p_}"><span class="tx"><b>{t}</b><small>{html.escape(sb)}</small></span></a>\n' for a,t,sb,u,f_,p_,al in TILES)
  +' </div>\n</section><!--/ALTRAVEL-->')
