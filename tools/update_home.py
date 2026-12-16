@@ -348,7 +348,7 @@ TILES=[('eu','Europe','5 countries · ៥ ប្រទេស','/europe.html','eu
  ('ch','Switzerland','Basel','/europe.html#eu-basel','eu-basel-minster-1.jpg','50% 25%','Basel Minster, Switzerland'),
  ('sf','San Francisco','USA','/san-francisco.html','sf-painted-1.jpg','50% 60%','Painted Ladies and the San Francisco skyline'),
  ('rn','Reno &amp; Lake Tahoe','USA','/reno-lake-tahoe.html','reno-1.jpg','50% 40%','Reno Arch, Nevada'),
- ('ny','New York City','USA','/new-york.html','nyc-timessq-1.jpg','50% 50%','Times Square, New York City')]
+ ('ny','New York City','USA','/new-york.html','nyc-timessq-1b.jpg','50% 50%','Times Square, New York City')]
 TR=('<!--ALTRAVEL--><style>.alh.altr{max-width:none;padding:64px 10px 8px}.altr-g{display:grid;grid-template-columns:repeat(12,1fr);grid-template-rows:42vh 42vh 46vh;gap:10px;'
  "grid-template-areas:'eu eu eu eu eu eu de de de nl nl nl' 'eu eu eu eu eu eu be be be fr fr fr' 'ch ch ch sf sf sf rn rn rn ny ny ny'}"
  '.altr-g a{position:relative;border-radius:14px;overflow:hidden;display:block;color:#fff;text-decoration:none;background:#221F1C;min-height:220px}'
