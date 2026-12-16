@@ -139,12 +139,16 @@ NYC=[
   'lk':'កំពូលទាំងពីរពីលើឆ័ត្រនៅផ្លូវ Fifth Avenue · ដំបូលពណ៌មាសពីលើអាសនៈ · ឈើឆ្កាង Celtic លើអាសនៈចំហៀងមួយ · មុខព្រះគ្រីស្ទធ្វើពី mosaic · អ្នកគង្វាលកាន់ផ្លែឈើក្នុងរូបកំណើត · Pietà នៅក្រោយដើមឈើណូអែលពណ៌បៃតង · ជញ្ជាំងផ្កា។',
   'src':[['Wikipedia: St. Patrick’s Cathedral (New York City)','https://en.wikipedia.org/wiki/St._Patrick%27s_Cathedral_(New_York_City)'],['Urban Archive: 2012–2015 restoration','https://urbanarchive.org/city/ny/post/c90386d9-55c7-4811-b97b-2032ee9bbf49'],['National Catholic Register: Our Lady of Częstochowa shrine and the Tiffany altars','https://www.ncregister.com/features/where-popes-come-to-pray'],['Walks: Altar of St. Michael and St. Louis','https://takewalks.com/blog/?p=8306'],['Isabella Stewart Gardner Museum: William Ordway Partridge','https://gardnermuseum.emuseum.com/people/4134/william-ordway-partridge']],
   'll':[40.7585,-73.9760]}]
-_NU=[];[_NU.append(f'[WS("nyc-{q["key"]}-{i}.jpg"),{json.dumps(q["name"])},"/new-york-{q["slug"]}.html"]') for i in (1,2,3) for q in NYC if i<=q['n']]
+# Best 20 photos per page (owner 2026-12-15). Other photos stay in R2; only the page shows fewer.
+NYC_PICK={'timessq': [1, 2, 4, 5, 6, 8, 11, 13, 14, 16, 17, 18, 19, 21, 22, 23, 33, 34, 36, 37], 'highline': [1, 2, 4, 6, 7, 8, 13, 14, 16, 18, 21, 22, 23, 24, 25, 26, 27, 29, 34, 35], 'hudsonyards': [1, 2, 3, 4, 5, 6, 7, 8, 10, 11, 13, 15, 16, 17, 19, 20, 21, 22, 23, 25], 'rockefeller': [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 19, 20, 21]}
+for _p in NYC:
+    if _p['key'] in NYC_PICK: _p['pick']=NYC_PICK[_p['key']]; _p['n']=len(_p['pick'])
+_NU=[];[_NU.append(f'[WS("nyc-{q["key"]}-{q.get("pick",range(1,99))[i-1]}.jpg"),{json.dumps(q["name"])},"/new-york-{q["slug"]}.html"]') for i in (1,2,3) for q in NYC if i<=q['n']]
 _k=PROMO.index('P=[[WS("al-feature-angkor-wat.jpg")');_k=PROMO.index('];',_k)+2
 PROMO_NYC=PROMO[:_k]+'\nif(/^[/]new-york/.test(location.pathname))P=['+','.join(_NU[:40])+'];'+PROMO[_k:]
 NURL='https://www.angkorlens.com/new-york.html'; SF_URLS.append(NURL)
 for j,p in enumerate(NYC):
-    k=p['key']; n=p['name']; ims=[f"nyc-{k}-{i}.jpg" for i in range(1,p['n']+1)]
+    k=p['key']; n=p['name']; ims=[f"nyc-{k}-{i}.jpg" for i in p.get('pick',range(1,p['n']+1))]
     url=f"https://www.angkorlens.com/new-york-{p['slug']}.html"; SF_URLS.append(url)
     desc=(p['d'][0][:150].rsplit(' ',1)[0]+'…') if len(p['d'][0])>155 else p['d'][0]
     ogi=img(ims[0],1200)[0]

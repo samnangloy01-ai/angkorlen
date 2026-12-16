@@ -360,7 +360,12 @@ TR=('<!--ALTRAVEL--><style>.alh.altr{max-width:none;padding:64px 10px 8px}.altr-
  '<section class="alh altr" aria-label="Travel Photos">\n <h2>Travel Photos · ដំណើរកម្សាន្ត</h2><p class="sub">Europe and the USA through my lens</p>\n <div class="altr-g">\n'
  +''.join(f'  <a href="{u}" class="{a}" style="grid-area:{a}"><img src="{im(f_,1600 if a=="eu" else 1100)}" alt="{html.escape(al)}" loading="lazy" decoding="async" style="object-position:{p_}"><span class="tx"><b>{t}</b><small>{html.escape(sb)}</small></span></a>\n' for a,t,sb,u,f_,p_,al in TILES)
  +' </div>\n</section><!--/ALTRAVEL-->')
-if '<!--ALTRAVEL-->' in s:
+# Angkor first (owner 2026-12-15): Travel Photos sits after the temple rows, before Museum spotlight
+_MS='<section class="alh" style="padding-bottom:40px" aria-label="Museum spotlight">'
+if '<!--ALTRAVEL-->' in s and _MS in s:
+    s=s[:s.index('<!--ALTRAVEL-->')]+s[s.index('<!--/ALTRAVEL-->')+16:]
+    s=s.replace(_MS,TR+'\n'+_MS,1)
+elif '<!--ALTRAVEL-->' in s:
     s=s[:s.index('<!--ALTRAVEL-->')]+TR+s[s.index('<!--/ALTRAVEL-->')+16:]
 elif '<section class="alh" aria-label="Dive into">' in s:
     a_=s.index('<section class="alh" aria-label="Dive into">'); b_=s.index('</section>',a_)+10
