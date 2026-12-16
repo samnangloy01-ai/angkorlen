@@ -143,12 +143,14 @@ NYC=[
 NYC_PICK={'timessq': [1, 2, 4, 5, 6, 8, 11, 13, 14, 16, 17, 18, 19, 21, 22, 23, 33, 34, 36, 37], 'highline': [1, 2, 4, 6, 7, 8, 13, 14, 16, 18, 21, 22, 23, 24, 25, 26, 27, 29, 34, 35], 'hudsonyards': [1, 2, 3, 4, 5, 6, 7, 8, 10, 11, 13, 15, 16, 17, 19, 20, 21, 22, 23, 25], 'rockefeller': [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 19, 20, 21]}
 for _p in NYC:
     if _p['key'] in NYC_PICK: _p['pick']=NYC_PICK[_p['key']]; _p['n']=len(_p['pick'])
+# Full-size originals sent by the owner as .zip get a new name (wsrv caches old names)
+NYC_FULL={'nyc-timessq-6.jpg':'nyc-timessq-6b.jpg','nyc-timessq-7.jpg':'nyc-timessq-7b.jpg'}
 _NU=[];[_NU.append(f'[WS("nyc-{q["key"]}-{q.get("pick",range(1,99))[i-1]}.jpg"),{json.dumps(q["name"])},"/new-york-{q["slug"]}.html"]') for i in (1,2,3) for q in NYC if i<=q['n']]
 _k=PROMO.index('P=[[WS("al-feature-angkor-wat.jpg")');_k=PROMO.index('];',_k)+2
 PROMO_NYC=PROMO[:_k]+'\nif(/^[/]new-york/.test(location.pathname))P=['+','.join(_NU[:40])+'];'+PROMO[_k:]
 NURL='https://www.angkorlens.com/new-york.html'; SF_URLS.append(NURL)
 for j,p in enumerate(NYC):
-    k=p['key']; n=p['name']; ims=[f"nyc-{k}-{i}.jpg" for i in p.get('pick',range(1,p['n']+1))]
+    k=p['key']; n=p['name']; ims=[NYC_FULL.get(f"nyc-{k}-{i}.jpg",f"nyc-{k}-{i}.jpg") for i in p.get('pick',range(1,p['n']+1))]
     url=f"https://www.angkorlens.com/new-york-{p['slug']}.html"; SF_URLS.append(url)
     desc=(p['d'][0][:150].rsplit(' ',1)[0]+'…') if len(p['d'][0])>155 else p['d'][0]
     ogi=img(ims[0],1200)[0]
