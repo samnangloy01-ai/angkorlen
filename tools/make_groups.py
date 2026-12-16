@@ -64,7 +64,7 @@ for gs, g in G.items():
              '.gc b{display:block;padding:10px 12px 0;font-family:Georgia,serif}.gc span{display:block;padding:2px 12px 12px;color:#7A5A1E;font-size:14px}.gc:hover b{color:#c8452c;text-decoration:underline}</style>')
     main = (f'<main>{style}<p class="crumb"><a href="/">Home</a> › <a href="/temples.html">Temple guides</a> › {esc(g["name"])}</p>\n'
             f'<h1>{esc(g["name"])}</h1><p class="km">{esc(g["km"])}</p><p class="sub">{esc(g["sub"])}</p>\n'
-            f'<figure class="ph hero-w"><img class="hero" draggable="false" src="{im(g["cover"], 900)}" alt="{esc(g["name"])}, Cambodia"><span class="wm">© AngkorLens · Samnang Loy</span></figure>\n'
+            f'<figure class="ph hero-w"><img class="hero" draggable="false" fetchpriority="high" src="{im(g["cover"], 1800).replace("&q=75","&q=85")}" srcset="{im(g["cover"], 1200).replace("&q=75","&q=85")} 1200w, {im(g["cover"], 1800).replace("&q=75","&q=85")} 1800w, {im(g["cover"], 2400).replace("&q=75","&q=85")} 2400w" sizes="(max-width:960px) 100vw, 1200px" alt="{esc(g["name"])}, Cambodia"><span class="wm">© AngkorLens · Samnang Loy</span></figure>\n'
             f'<p class="by">Photographs by Samnang Loy · AngkorLens</p>\n'
             f'<h2 style="font-family:Georgia,serif">{len(mem)} {g.get("unit_en","temples")} · {g.get("unit_km","ប្រាសាទ")} {len(mem)}</h2><div class="glist">{cards}</div>\n'
             f'{svg}<section class="story">{g["h"]}</section>\n'

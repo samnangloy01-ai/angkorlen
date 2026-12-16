@@ -18,6 +18,9 @@ def head(title,desc,url,ogi,ld):
 {SFCSS}</style>{COOKIE}</head><body>
 <header><a href="/">AngkorLens</a></header><main>'''
 SF_URLS=['https://www.angkorlens.com/san-francisco.html']
+def hero_img(f,alt):  # sharp page-top photo: big sizes for wide and retina screens (owner 2026-12-15)
+    q=lambda w: img(f,w)[0].replace('&q=75','&q=85')
+    return f'<img class="hero" draggable="false" fetchpriority="high" src="{q(1800)}" srcset="{q(1200)} 1200w, {q(1800)} 1800w, {q(2400)} 2400w, {q(3000)} 3000w" sizes="(max-width:960px) 100vw, 1500px" alt="{alt}">'
 for j,p in enumerate(SF):
     k=p['key']; n=p['name']; cty=p.get('city','San Francisco'); ims=[f"sf-{k}-{i}.jpg" for i in range(1,p['n']+1)]
     url=f"https://www.angkorlens.com/san-francisco-{p['slug']}.html"; SF_URLS.append(url)
@@ -35,7 +38,7 @@ for j,p in enumerate(SF):
     out[f"san-francisco-{p['slug']}.html"]=head(f"{n}, {cty} ({p['km']}) – Photos | AngkorLens",desc,url,ogi,ld)+f'''
 <p class="crumb"><a href="/">Home</a> › <a href="/san-francisco.html">San Francisco</a> › {html.escape(n)}</p>
 <h1>{html.escape(n)}</h1><p class="km">{html.escape(p['km'])}</p><p class="sub">{html.escape(p['sub'])}</p>
-<figure class="ph hero-w"><img class="hero" draggable="false" src="{img(ims[0],900)[0]}" alt="{html.escape(n)}, {cty}"><span class="wm">© AngkorLens · Samnang Loy</span></figure>
+<figure class="ph hero-w">{hero_img(ims[0],html.escape(n)+", "+cty)}<span class="wm">© AngkorLens · Samnang Loy</span></figure>
 <p class="by">Photographs by Samnang Loy · AngkorLens</p>
 <div class="mapbox" style="margin:6px 0 18px;padding:12px 16px;background:#fff;border:1px solid #E6DCCB;border-radius:14px;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px"><span>📍 <strong>{html.escape(n)}</strong>, {cty}, California</span><a href="{maps}" target="_blank" rel="noopener" style="display:inline-block;padding:7px 14px;border-radius:999px;background:#8A5A2B;color:#fff;text-decoration:none;font-weight:700;font-size:14px">Open in Google Maps · បើកផែនទី</a></div>
 <section class="story"><div class="facts">{facts}</div>{en}<p class="look"><strong>Look closely:</strong> {html.escape(p['look'])}</p>

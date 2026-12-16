@@ -51,7 +51,7 @@ for j,(c,ci,p) in enumerate(ALL):
     out[eufile(ci,p)]=head(f"{n}, {ci['name']} ({p['km']}) – Photos | AngkorLens",desc,url,ogi,ld)+f'''
 <p class="crumb"><a href="/">Home</a> › <a href="/europe.html">Europe</a> › {html.escape(ci['name'])} › {html.escape(n)}</p>
 <h1>{html.escape(n)}</h1><p class="km">{html.escape(p['km'])}</p><p class="sub">{html.escape(p['sub'])} · {html.escape(ci['region'])}</p>
-<figure class="ph hero-w"><img class="hero" draggable="false" src="{img(ims[0],1400)[0]}" alt="{html.escape(n)}, {html.escape(ci['name'])}"><span class="wm">© AngkorLens · Samnang Loy</span></figure>
+<figure class="ph hero-w">{hero_img(ims[0],html.escape(n)+', '+html.escape(ci['name']))}<span class="wm">© AngkorLens · Samnang Loy</span></figure>
 <p class="by">Photographs by Samnang Loy · AngkorLens</p>
 <div class="mapbox" style="margin:6px 0 18px;padding:12px 16px;background:#fff;border:1px solid #E6DCCB;border-radius:14px;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px"><span>📍 <strong>{html.escape(n)}</strong> · {html.escape(ci['region'])}</span><a href="{maps}" target="_blank" rel="noopener" style="font-weight:700">Open in Google Maps →</a></div>
 <section class="story"><div class="facts">{facts}</div>{en}<p style="font-size:14px;color:#6b6258"><em>Sources: {html.escape(p['src'])}</em></p>

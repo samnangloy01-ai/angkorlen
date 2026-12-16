@@ -72,7 +72,7 @@ for s_, sl, t, k, sub, ims, en, kh in RENO:
     out[f'reno-{sl}.html'] = head(f'{t}, Reno, Nevada ({k}) – Photos | AngkorLens', en, u, img(ims[0], 1200)[0], ld) + f'''
 <p class="crumb"><a href="/">Home</a> › <a href="/reno-lake-tahoe.html">Reno &amp; Lake Tahoe</a> › {html.escape(t)}</p>
 <h1>{html.escape(t)}</h1><p class="km">{html.escape(k)}</p><p class="sub">{html.escape(sub)} · Reno, Nevada</p>
-<figure class="ph hero-w"><img class="hero" draggable="false" src="{img(ims[0],900)[0]}" alt="{html.escape(t)}, Reno, Nevada"><span class="wm">© AngkorLens · Samnang Loy</span></figure>
+<figure class="ph hero-w">{hero_img(ims[0],html.escape(t)+", Reno, Nevada")}<span class="wm">© AngkorLens · Samnang Loy</span></figure>
 <p class="by">Photographs by Samnang Loy · AngkorLens</p>
 <section class="story"><p>{html.escape(en)}</p><hr><div class="kmtxt"><p>{html.escape(kh)}</p></div></section>
 {PROMO_RENO}

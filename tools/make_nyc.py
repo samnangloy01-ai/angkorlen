@@ -159,7 +159,7 @@ for j,p in enumerate(NYC):
     out[f"new-york-{p['slug']}.html"]=head(f"{n}, New York City ({p['km']}) – Photos | AngkorLens",desc,url,ogi,ld)+f'''
 <p class="crumb"><a href="/">Home</a> › <a href="/new-york.html">New York City</a> › {html.escape(n)}</p>
 <h1>{html.escape(n)}</h1><p class="km">{html.escape(p['km'])}</p><p class="sub">{html.escape(p['sub'])}</p>
-<figure class="ph hero-w"><img class="hero" draggable="false" src="{img(ims[0],900)[0]}" alt="{html.escape(n)}, New York City"><span class="wm">© AngkorLens · Samnang Loy</span></figure>
+<figure class="ph hero-w">{hero_img(ims[0],html.escape(n)+", New York City")}<span class="wm">© AngkorLens · Samnang Loy</span></figure>
 <p class="by">Photographs by Samnang Loy · AngkorLens</p>
 <div class="mapbox" style="margin:6px 0 18px;padding:12px 16px;background:#fff;border:1px solid #E6DCCB;border-radius:14px;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px"><span>📍 <strong>{html.escape(n)}</strong>, New York City</span><a href="{maps}" target="_blank" rel="noopener" style="display:inline-block;padding:7px 14px;border-radius:999px;background:#8A5A2B;color:#fff;text-decoration:none;font-weight:700;font-size:14px">Open in Google Maps · បើកផែនទី</a></div>
 <section class="story"><div class="facts">{facts}</div>{en}<p class="look"><strong>Look closely:</strong> {html.escape(p['look'])}</p>
@@ -170,7 +170,7 @@ for j,p in enumerate(NYC):
 <a class="cta" href="/new-york.html">← All New York places</a>
 <h2 style="font-family:Georgia,serif;margin-top:34px">More in New York City</h2><nav class="more">{more}</nav>
 </main><footer>© AngkorLens · Samnang Loy</footer>'''+LB+'</body></html>'
-NYC_SLIDES=[["nyc-hudsonyards-1.jpg","The Vessel and the towers of Hudson Yards"],["nyc-ave8-1.jpg","44th Street and the Majestic Theatre at night"],["nyc-w34-1.jpg","The Empire State Building from West 34th Street"],["nyc-hudsonyards-2.jpg","Hudson Yards towers"],["nyc-ave8-2.jpg","8th Avenue in the rain"],["nyc-ave9-1.jpg","Ninth Avenue and the New Yorker Hotel sign"]]
+NYC_SLIDES=[["nyc-timessq-1.jpg","Times Square in the rain"],["nyc-hudsonyards-1.jpg","The Vessel and the towers of Hudson Yards"],["nyc-ave8-1.jpg","44th Street and the Majestic Theatre at night"],["nyc-w34-1.jpg","The Empire State Building from West 34th Street"],["nyc-hudsonyards-2.jpg","Hudson Yards towers"],["nyc-ave8-2.jpg","8th Avenue in the rain"],["nyc-ave9-1.jpg","Ninth Avenue and the New Yorker Hotel sign"]]
 _NP={p['key']:p for p in NYC}
 NYC_GROUPS=[(1,'midtown','MIDTOWN','Midtown Manhattan',['timessq','rockefeller','stpatricks','ave8','w34'],
   'The lights of Times Square, the Christmas tree at Rockefeller Center, St. Patrick’s Cathedral, the Theater District on 8th Avenue at night in the rain, and the view of the Empire State Building along West 34th Street.',
@@ -183,7 +183,7 @@ NYC_BLOCKS=''.join(blk_section(col,'ny-'+sid,kick,title,intro,ik,''.join(blk_car
 nd='Photographs of New York City by Samnang Loy: Times Square, Rockefeller Center at Christmas, St. Patrick’s Cathedral, 8th Avenue and the Theater District at night, Hudson Yards and the Vessel, the High Line, the Empire State Building from 34th Street and Ninth Avenue, in English and Khmer.'
 nld={"@context":"https://schema.org","@type":"CollectionPage","name":"New York City Through My Lens","description":nd,"url":NURL,
      "hasPart":[{"@type":"TouristAttraction","name":p['name'],"url":f"https://www.angkorlens.com/new-york-{p['slug']}.html"} for p in NYC]}
-out['new-york.html']=head('New York City Through My Lens – Photos | AngkorLens',nd,NURL,img('nyc-hudsonyards-1.jpg',1200)[0],nld)+f'''
+out['new-york.html']=head('New York City Through My Lens – Photos | AngkorLens',nd,NURL,img('nyc-timessq-1.jpg',1200)[0],nld)+f'''
 <style>main{{max-width:1500px}}</style>
 {HERO_CSS}<p class="crumb"><a href="/">Home</a> › New York City</p>
 {hero_html(NYC_SLIDES,'New York','<strong>New York City Through My Lens</strong> · ទីក្រុងញូវយ៉ក តាមកែវថតរបស់ខ្ញុំ<br>'+str(len(NYC))+' places in Manhattan, photographed by Samnang Loy in December. Tap a place to see its photos and story in English and Khmer.<br>ចុចលើកន្លែងណាមួយ ដើម្បីមើលរូបថត និងរឿងរ៉ាវជាភាសាអង់គ្លេស និងខ្មែរ។')}
