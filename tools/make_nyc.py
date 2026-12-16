@@ -17,7 +17,7 @@ NYC=[
   'src':[['Wikipedia: Row NYC Hotel','https://en.wikipedia.org/wiki/Row_NYC_Hotel'],['Wikipedia: Majestic Theatre (Broadway)','https://en.wikipedia.org/wiki/Majestic_Theatre_(Broadway)'],['NY1: Midtown firefighters honored','https://ny1.com/nyc/all-boroughs/news/2020/09/11/midtown-firefighters-honored-for-their-sacrifice-on-9-11']],
   'll':[40.7590,-73.9885]},
  {'key':'hudsonyards','slug':'hudson-yards','name':'Hudson Yards & the Vessel','km':'Hudson Yards និង Vessel',
-  'sub':'West Side of Manhattan · opened 2019','n':21,
+  'sub':'West Side of Manhattan · opened 2019','n':25,
   'facts':[['Opened','March 15, 2019'],['Built over','A working rail yard'],['Vessel','154 flights of stairs, about 2,500 steps'],['Designer of the Vessel','Thomas Heatherwick']],
   'd':['Hudson Yards is a new neighborhood on the west side of Manhattan, built on a huge platform over a working rail yard. Its first phase opened on March 15, 2019.',
        'In the middle stands the Vessel, a copper-colored honeycomb of stairs by the British designer Thomas Heatherwick. It has 154 flights of stairs, about 2,500 steps and 80 landings, and it rises 16 stories.',
@@ -35,6 +35,21 @@ NYC=[
   'lk':'ប៉េងប៉ោងភ្លើងពណ៌មាសនៅមុខ Vessel · Vessel ពណ៌ស្ពាន់នៅចន្លោះដើមឈើ · កំពូលមូលរបស់ 35 Hudson Yards · លេខ «50» ធំនៅមាត់ទ្វារ 50 Hudson Yards · ស្លាកឈ្មោះផ្លូវ West 34th Street និង Tenth Avenue · អគារខ្ពស់ៗជួបគ្នានៅលើមេឃ ពេលមើលឡើងលើត្រង់។',
   'src':[['Wikipedia: Hudson Yards (development)','https://en.wikipedia.org/wiki/Hudson_Yards_(development)'],['Heatherwick Studio: Vessel','https://heatherwick.com/projects/objects/vessel/'],['Wikipedia: 35 Hudson Yards','https://en.wikipedia.org/wiki/35_Hudson_Yards'],['NYC Parks: Bella Abzug Park','https://www.nycgovparks.org/parks/hudson-park/history']],
   'll':[40.7538,-74.0020]},
+ {'key':'highline','slug':'high-line','name':'The High Line','km':'សួនលើផ្លូវរថភ្លើងចាស់ High Line',
+  'sub':'Park on an old elevated railway · Chelsea to Hudson Yards','n':13,
+  'facts':[['Built','1930s as a freight railway'],['Park opened','2009 (first section)'],['Length','About 1.45 miles (2.3 km)'],['Runs from','Gansevoort Street to 34th Street']],
+  'd':['The High Line is a park built on an old elevated freight railway on the west side of Manhattan. Trains ran on it from 1934 until 1980. It was turned into a park, and the first section opened in June 2009.',
+       'Today it runs about 1.45 miles (2.3 km) from Gansevoort Street in the Meatpacking District, through Chelsea, to 34th Street at Hudson Yards. The path passes between old brick warehouses and new glass towers, and from above you look straight down the streets.',
+       'The park is also an open-air gallery. In 2026 I found a nine-foot bronze corn cob fountain with bright green water, The Golden Crop by Ximena Garrido-Lecca, and three painted bronze figures by Derek Fordjour called ARCHETYPES: a boxer, a waiter and a burlesque dancer.',
+       'Near the north end stands The Voices Cast in Dust by Amol K. Patil, a tall bronze of many human figures melting into one mass, about the work that keeps a city running. Along the walk I also passed other sculptures half hidden in the dry winter grasses.'],
+  'look':'The green water under the bronze corn · the hands and feet coming out of the bronze crowd · the stars on the boxer’s belt · the waiter’s tray · graffiti on the old brick walls · Hudson Yards towers at the end of the path.',
+  'dk':['High Line ជាសួនច្បារមួយ ដែលសាងសង់លើផ្លូវរថភ្លើងដឹកទំនិញចាស់ ដែលខ្ពស់ពីដី នៅខាងលិចនៃកោះ Manhattan។ រថភ្លើងបានរត់លើវាពីឆ្នាំ ១៩៣៤ ដល់ឆ្នាំ ១៩៨០។ ក្រោយមកវាត្រូវបានប្តូរជាសួន ហើយផ្នែកទីមួយបានបើកនៅខែមិថុនា ឆ្នាំ ២០០៩។',
+        'សព្វថ្ងៃ វាមានប្រវែងប្រហែល ១,៤៥ ម៉ាយ (២,៣ គីឡូម៉ែត្រ) ពីផ្លូវ Gansevoort ក្នុងសង្កាត់ Meatpacking កាត់តាម Chelsea ដល់ផ្លូវទី 34 នៅ Hudson Yards។ ផ្លូវដើរកាត់រវាងឃ្លាំងឥដ្ឋចាស់ៗ និងអគារកញ្ចក់ថ្មីៗ ហើយពីលើ អ្នកអាចមើលចុះត្រង់តាមផ្លូវខាងក្រោម។',
+        'សួននេះក៏ជាវិចិត្រសាលនៅទីវាលដែរ។ នៅឆ្នាំ ២០២៦ ខ្ញុំបានឃើញក្បាលទឹកជារូបពោតសំរិទ្ធកម្ពស់ ៩ ហ្វីត មានទឹកពណ៌បៃតងភ្លឺ ឈ្មោះ The Golden Crop ដោយ Ximena Garrido-Lecca និងរូបសំណាកសំរិទ្ធលាបពណ៌បី ដោយ Derek Fordjour ឈ្មោះ ARCHETYPES៖ អ្នកប្រដាល់ អ្នករត់តុ និងអ្នករាំ។',
+        'នៅជិតចុងខាងជើង មានរូបចម្លាក់ The Voices Cast in Dust ដោយ Amol K. Patil ជារូបសំរិទ្ធខ្ពស់ នៃមនុស្សជាច្រើនរលាយចូលគ្នាជាដុំតែមួយ និយាយអំពីកម្លាំងពលកម្ម ដែលធ្វើឲ្យទីក្រុងដំណើរការ។ តាមផ្លូវ ខ្ញុំក៏បានឃើញរូបចម្លាក់ផ្សេងទៀត លាក់ពាក់កណ្តាលក្នុងស្មៅស្ងួតរដូវរងា។'],
+  'lk':'ទឹកពណ៌បៃតងនៅក្រោមពោតសំរិទ្ធ · ដៃ និងជើងចេញពីហ្វូងមនុស្សសំរិទ្ធ · ផ្កាយលើខ្សែក្រវាត់អ្នកប្រដាល់ · ថាសរបស់អ្នករត់តុ · គំនូរលើជញ្ជាំងឥដ្ឋចាស់ · អគារ Hudson Yards នៅចុងផ្លូវ។',
+  'src':[['Wikipedia: High Line','https://en.wikipedia.org/wiki/High_Line'],['NYC Parks: The High Line history','https://www.nycgovparks.org/parks/the-high-line/history'],['High Line Art: Commissions','https://www.thehighline.org/art/commissions/'],['e-flux: Commissions on the High Line in 2026','https://www.e-flux.com/announcements/6788174/commissions-on-the-high-line-in-2026']],
+  'll':[40.7480,-74.0048]},
  {'key':'w34','slug':'west-34th-street','name':'West 34th Street & the Empire State Building','km':'ផ្លូវ West 34th Street និងអគារ Empire State',
   'sub':'Looking east along 34th Street','n':3,
   'facts':[['Empire State Building','Completed 1931 · 102 stories'],['Church of St. Michael','424 West 34th Street · completed 1907'],['Season','December']],
@@ -97,12 +112,12 @@ _NP={p['key']:p for p in NYC}
 NYC_GROUPS=[(1,'midtown','MIDTOWN','Midtown Manhattan',['ave8','w34'],
   'The Theater District on 8th Avenue at night in the rain, and the view of the Empire State Building along West 34th Street.',
   'តំបន់មហោស្រពនៅ 8th Avenue ពេលយប់ក្នុងភ្លៀង និងទិដ្ឋភាពអគារ Empire State តាមផ្លូវ West 34th Street។'),
- (5,'west-side','WEST SIDE','the West Side',['hudsonyards','ave9'],
-  'The new glass towers and the Vessel at Hudson Yards, and the old brick buildings of Ninth Avenue in Hell’s Kitchen.',
-  'អគារកញ្ចក់ថ្មីៗ និង Vessel នៅ Hudson Yards និងអគារឥដ្ឋចាស់ៗនៅ Ninth Avenue ក្នុងសង្កាត់ Hell’s Kitchen។')]
+ (5,'west-side','WEST SIDE','the West Side',['hudsonyards','highline','ave9'],
+  'The new glass towers and the Vessel at Hudson Yards, the High Line park on an old railway, and the old brick buildings of Ninth Avenue in Hell’s Kitchen.',
+  'អគារកញ្ចក់ថ្មីៗ និង Vessel នៅ Hudson Yards សួន High Line លើផ្លូវរថភ្លើងចាស់ និងអគារឥដ្ឋចាស់ៗនៅ Ninth Avenue ក្នុងសង្កាត់ Hell’s Kitchen។')]
 assert sorted(k for g in NYC_GROUPS for k in g[4])==sorted(_NP)
 NYC_BLOCKS=''.join(blk_section(col,'ny-'+sid,kick,title,intro,ik,''.join(blk_card(f"/new-york-{_NP[k]['slug']}.html",img(f"nyc-{k}-1.jpg",600)[0],_NP[k]['name']+', New York City',_NP[k]['name'],f"{_NP[k]['sub']} · {_NP[k]['n']} photos",_NP[k]['km']) for k in keys)) for col,sid,kick,title,keys,intro,ik in NYC_GROUPS)
-nd='Photographs of New York City by Samnang Loy: 8th Avenue and the Theater District at night, Hudson Yards and the Vessel, the Empire State Building from 34th Street and Ninth Avenue, in English and Khmer.'
+nd='Photographs of New York City by Samnang Loy: 8th Avenue and the Theater District at night, Hudson Yards and the Vessel, the High Line, the Empire State Building from 34th Street and Ninth Avenue, in English and Khmer.'
 nld={"@context":"https://schema.org","@type":"CollectionPage","name":"New York City Through My Lens","description":nd,"url":NURL,
      "hasPart":[{"@type":"TouristAttraction","name":p['name'],"url":f"https://www.angkorlens.com/new-york-{p['slug']}.html"} for p in NYC]}
 out['new-york.html']=head('New York City Through My Lens – Photos | AngkorLens',nd,NURL,img('nyc-hudsonyards-1.jpg',1200)[0],nld)+f'''
