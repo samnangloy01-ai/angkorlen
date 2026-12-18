@@ -157,7 +157,7 @@ NYC=[
   'src':[['National Park Service: Statue of Liberty Facts','https://www.nps.gov/stli/learn/statue-of-liberty-facts.htm'],['National Park Service: Frequently Asked Questions','https://www.nps.gov/stli/faqs.htm'],['National Park Service: Statue of Liberty National Monument fact sheet','https://www.nps.gov/npnh/learn/news/fact-sheet-stli.htm'],['National Archives (Prologue): Body of Iron, Soul of Fire','https://prologue.blogs.archives.gov/2024/10/14/body-of-iron-soul-of-fire-the-statue-of-liberty/'],['Google Arts & Culture / NPS: The Statue of Liberty','https://artsandculture.google.com/story/the-statue-of-liberty-national-park-service/UgVxZjbApt0sfQ'],['State of New Jersey: Statue of Liberty','https://nj.gov/Support/nj/about/resources/statue_of_liberty.shtml']],
   'll':[40.6892,-74.0445]}]
 # Best 20 photos per page (owner 2026-12-15). Other photos stay in R2; only the page shows fewer.
-NYC_PICK={'timessq': [1, 2, 4, 41, 5, 40, 6, 8, 11, 13, 14, 16, 17, 19, 21, 23, 33, 34, 36, 37], 'highline': [1, 2, 4, 6, 7, 8, 13, 14, 16, 18, 21, 22, 23, 24, 25, 26, 27, 29, 34, 35], 'hudsonyards': [1, 2, 3, 4, 5, 6, 7, 8, 10, 11, 13, 15, 16, 17, 19, 20, 21, 22, 23, 25], 'rockefeller': [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 19, 20, 21]}
+NYC_PICK={'liberty': [2, 1, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15], 'timessq': [1, 2, 4, 41, 5, 40, 6, 8, 11, 13, 14, 16, 17, 19, 21, 23, 33, 34, 36, 37], 'highline': [1, 2, 4, 6, 7, 8, 13, 14, 16, 18, 21, 22, 23, 24, 25, 26, 27, 29, 34, 35], 'hudsonyards': [1, 2, 3, 4, 5, 6, 7, 8, 10, 11, 13, 15, 16, 17, 19, 20, 21, 22, 23, 25], 'rockefeller': [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 19, 20, 21]}
 for _p in NYC:
     if _p['key'] in NYC_PICK: _p['pick']=NYC_PICK[_p['key']]; _p['n']=len(_p['pick'])
 # Full-size originals sent by the owner as .zip get a new name (wsrv caches old names)
@@ -207,7 +207,7 @@ NYC_GROUPS=[(1,'midtown','MIDTOWN','Midtown Manhattan',['timessq','rockefeller',
   'The Statue of Liberty on Liberty Island, seen from the ferry in the mist and from all around her on the island.',
   'រូបសំណាកសេរីភាពនៅលើកោះ Liberty Island មើលពីកប៉ាល់ឆ្លងកាត់ក្នុងអ័ព្ទ និងពីជុំវិញនាងនៅលើកោះ។')]
 assert sorted(k for g in NYC_GROUPS for k in g[4])==sorted(_NP)
-NYC_BLOCKS=''.join(blk_section(col,'ny-'+sid,kick,title,intro,ik,''.join(blk_card(f"/new-york-{_NP[k]['slug']}.html",img(F(f"nyc-{k}-1.jpg"),600)[0],_NP[k]['name']+', New York City',_NP[k]['name'],f"{_NP[k]['sub']} · {_NP[k]['n']} photos",_NP[k]['km']) for k in keys)) for col,sid,kick,title,keys,intro,ik in NYC_GROUPS)
+NYC_BLOCKS=''.join(blk_section(col,'ny-'+sid,kick,title,intro,ik,''.join(blk_card(f"/new-york-{_NP[k]['slug']}.html",img(F(f"nyc-{k}-{_NP[k].get('pick',[1])[0]}.jpg"),600)[0],_NP[k]['name']+', New York City',_NP[k]['name'],f"{_NP[k]['sub']} · {_NP[k]['n']} photos",_NP[k]['km']) for k in keys)) for col,sid,kick,title,keys,intro,ik in NYC_GROUPS)
 nd='Photographs of New York City by Samnang Loy: the Statue of Liberty, Times Square, Rockefeller Center at Christmas, St. Patrick’s Cathedral, 8th Avenue and the Theater District at night, Hudson Yards and the Vessel, the High Line, the Empire State Building from 34th Street and Ninth Avenue, in English and Khmer.'
 nld={"@context":"https://schema.org","@type":"CollectionPage","name":"New York City Through My Lens","description":nd,"url":NURL,
      "hasPart":[{"@type":"TouristAttraction","name":p['name'],"url":f"https://www.angkorlens.com/new-york-{p['slug']}.html"} for p in NYC]}
