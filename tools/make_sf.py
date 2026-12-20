@@ -108,7 +108,10 @@ SF_GROUPS=[
   'Fruitvale ជាសង្កាត់មួយនៃទីក្រុង Oakland នៅត្រើយម្ខាងនៃឈូងសមុទ្រពី San Francisco ដាក់ឈ្មោះតាមចម្ការផ្លែឈើដែលធ្លាប់ដុះនៅទីនេះ។ ខ្ញុំបានថតវានៅខែធ្នូ៖ Fruitvale Village តុបតែងសម្រាប់បុណ្យណូអែល ធនាគារចាស់ វិហារមានដំបូលមូលពណ៌ទឹកសមុទ្រ និងផ្លូវដ៏មមាញឹក។'),
  (6,'berkeley','ACROSS THE BAY · BERKELEY','Berkeley',['sathertower','doelibrary','californiahall','footballplayers','eucalyptusgrove','crescentart','berkeleycampus','downtownberkeley'],
   'Berkeley is a city on the east side of the bay, home of the University of California, Berkeley. I photographed the Campanile among pink magnolias, the Doe Library on its green lawn, the eucalyptus grove, statues and sculptures, and the streets of downtown.',
-  'Berkeley ជាទីក្រុងមួយនៅខាងកើតឈូងសមុទ្រ ជាទីតាំងរបស់សាកលវិទ្យាល័យ University of California, Berkeley។ ខ្ញុំបានថតប៉ម Campanile ក្នុងចំណោមផ្កា magnolia ពណ៌ផ្កាឈូក បណ្ណាល័យ Doe លើវាលស្មៅបៃតង ព្រៃ eucalyptus រូបសំណាក និងរូបចម្លាក់ និងផ្លូវនៅកណ្ដាលទីក្រុង។')]
+  'Berkeley ជាទីក្រុងមួយនៅខាងកើតឈូងសមុទ្រ ជាទីតាំងរបស់សាកលវិទ្យាល័យ University of California, Berkeley។ ខ្ញុំបានថតប៉ម Campanile ក្នុងចំណោមផ្កា magnolia ពណ៌ផ្កាឈូក បណ្ណាល័យ Doe លើវាលស្មៅបៃតង ព្រៃ eucalyptus រូបសំណាក និងរូបចម្លាក់ និងផ្លូវនៅកណ្ដាលទីក្រុង។'),
+ (7,'san-bruno','SOUTH OF THE CITY · SAN BRUNO','San Bruno',['sanbruno'],
+  'San Bruno is a small city on the peninsula south of San Francisco, next to the airport. I walked its quiet streets on a clear December afternoon.',
+  'San Bruno ជាទីក្រុងតូចមួយនៅលើឧបទ្វីបខាងត្បូង San Francisco ក្បែរព្រលានយន្តហោះ។ ខ្ញុំបានដើរតាមផ្លូវស្ងាត់ៗរបស់វា ក្នុងរសៀលមេឃស្រឡះនៅខែធ្នូ។')]
 cards=''.join(f'<a class="c" href="/san-francisco-{p["slug"]}.html"><img loading="lazy" src="{img(f"sf-{p["key"]}-1.jpg",480)[0]}" alt="{html.escape(p["name"])}, San Francisco"><b>{html.escape(p["name"])}</b><i>{html.escape(p["km"])}</i><span>{html.escape(p["sub"])} · {p["n"]} photos</span></a>' for p in SF)
 hd='Photographs of San Francisco by Samnang Loy: Golden Gate Bridge, Painted Ladies, Lombard Street, Chinatown, City Hall, Palace of Fine Arts and more, in English and Khmer.'
 ld={"@context":"https://schema.org","@type":"CollectionPage","name":"San Francisco Through My Lens","description":hd,"url":SF_URLS[0],
@@ -119,7 +122,7 @@ SF_BLOCKS=''.join(blk_section(col,'sf-'+sid,kick,title,intro,ik,''.join(blk_card
 
 # Map of the San Francisco sections (owner 2026-12-10: "put the map also in San Francisco like in Europe")
 SF_LL={'golden-gate':[37.8105,-122.4640],'hills':[37.7960,-122.4180],'downtown':[37.7935,-122.4045],'civic-center':[37.7793,-122.4193],
- 'golden-gate-park':[37.7700,-122.4700],'fruitvale':[37.7750,-122.2240],'berkeley':[37.8719,-122.2585]}
+ 'golden-gate-park':[37.7700,-122.4700],'fruitvale':[37.7750,-122.2240],'berkeley':[37.8719,-122.2585],'san-bruno':[37.6305,-122.4111]}
 _sfpts=json.dumps([[SF_LL[sid][0],SF_LL[sid][1],title,'#sf-'+sid,len(keys)] for col,sid,kick,title,keys,intro,ik in SF_GROUPS],ensure_ascii=False)
 SF_MAP=('<style>.eumap{margin:0 0 44px}.eumap h2{font-family:Georgia,serif}#eumap{height:440px;border-radius:18px;border:1px solid #E6DCCB;background:#e8e0d2}.eublk{scroll-margin-top:12px}html{scroll-behavior:smooth}@media(max-width:900px){#eumap{height:320px}}</style>'
  '<section class="eumap"><h2>Where the photos were taken · ទីតាំងថតរូប</h2><div id="eumap"></div><p class="kmtxt">Tap a pin to jump to that area. · ចុចលើចំណុច ដើម្បីទៅកាន់តំបន់នោះ។</p></section>'
