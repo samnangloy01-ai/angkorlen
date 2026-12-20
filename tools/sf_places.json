@@ -904,7 +904,7 @@
   "city": "San Bruno",
   "name": "Streets of San Bruno",
   "km": "ផ្លូវក្នុងទីក្រុង San Bruno",
-  "sub": "San Mateo County · 1914",
+  "sub": "El Camino Real · San Mateo County",
   "n": 7,
   "facts": [
    [
@@ -916,6 +916,10 @@
     "December 23, 1914"
    ],
    [
+    "Main road",
+    "El Camino Real"
+   ],
+   [
     "Named after",
     "Saint Bruno"
    ]
@@ -923,14 +927,16 @@
   "d": [
    "San Bruno is a small city in San Mateo County, on the peninsula south of San Francisco, next to San Francisco International Airport. It became a city on December 23, 1914.",
    "The name comes from Saint Bruno, an 11th-century monk who founded the Carthusian order. Spanish explorers gave his name to nearby San Bruno Mountain, and the town took its name from there.",
-   "On Saturday, December 12, 2026, I walked through San Bruno on a clear afternoon, past stucco houses on sloping streets, power lines against the blue sky, a yellow tree in front of a house and the wide main road with its shops."
+   "El Camino Real, Spanish for \"The Royal Road\", is the name given to the route that links California's 21 Spanish missions. On the Peninsula it runs between San Francisco and San Jose, and in 1912 the state paved a section of it through San Bruno, at the start of the California highway system.",
+   "On Saturday, December 12, 2026, I walked around El Camino Real in San Bruno on a clear afternoon, past stucco houses on sloping side streets, power lines against the blue sky, a yellow tree in front of a house, and the shops along El Camino Real itself."
   ],
-  "look": "The hills on the horizon at the end of the street · a tree with bright yellow leaves in December · the shops and palm trees along the wide road.",
+  "look": "The hills on the horizon at the end of a side street · a tree with bright yellow leaves in December · the shops and palm trees along El Camino Real.",
   "dk": [
    "San Bruno ជាទីក្រុងតូចមួយក្នុងខោនធី San Mateo នៅលើឧបទ្វីបខាងត្បូង San Francisco ក្បែរព្រលានយន្តហោះអន្តរជាតិ San Francisco។ វាបានក្លាយជាទីក្រុងនៅថ្ងៃទី ២៣ ខែធ្នូ ឆ្នាំ ១៩១៤។",
    "ឈ្មោះនេះមកពីព្រះសន្ត Bruno ដែលជាព្រះសង្ឃនៅសតវត្សទី ១១ និងជាអ្នកបង្កើតក្រុមព្រះសង្ឃ Carthusian។ អ្នករុករកអេស្ប៉ាញបានដាក់ឈ្មោះលោកឲ្យភ្នំ San Bruno ដែលនៅក្បែរនោះ ហើយទីក្រុងនេះបានយកឈ្មោះតាមភ្នំនោះ។",
-   "នៅថ្ងៃសៅរ៍ ទី ១២ ខែធ្នូ ឆ្នាំ ២០២៦ ខ្ញុំបានដើរកាត់ទីក្រុង San Bruno ក្នុងរសៀលមេឃស្រឡះ កាត់ផ្ទះលាបស៊ីម៉ងត៍លើផ្លូវជម្រាល ខ្សែភ្លើងលើមេឃពណ៌ខៀវ ដើមឈើស្លឹកលឿងមុខផ្ទះ និងផ្លូវធំដែលមានហាងនៅសងខាង។"
+   "El Camino Real ជាភាសាអេស្ប៉ាញ មានន័យថា «ផ្លូវរាជ» ជាឈ្មោះផ្លូវដែលតភ្ជាប់វត្តអេស្ប៉ាញ (mission) ទាំង ២១ នៅរដ្ឋ California។ នៅលើឧបទ្វីប វារត់ពី San Francisco ដល់ San Jose ហើយនៅឆ្នាំ ១៩១២ រដ្ឋបានចាក់កៅស៊ូផ្នែកមួយរបស់វាកាត់តាម San Bruno នៅពេលចាប់ផ្ដើមប្រព័ន្ធផ្លូវហាយវេរបស់រដ្ឋ California។",
+   "នៅថ្ងៃសៅរ៍ ទី ១២ ខែធ្នូ ឆ្នាំ ២០២៦ ខ្ញុំបានដើរជុំវិញផ្លូវ El Camino Real ក្នុងទីក្រុង San Bruno ក្នុងរសៀលមេឃស្រឡះ កាត់ផ្ទះលាបស៊ីម៉ងត៍លើផ្លូវតូចៗដែលមានជម្រាល ខ្សែភ្លើងលើមេឃពណ៌ខៀវ ដើមឈើស្លឹកលឿងមុខផ្ទះ និងហាងនានាតាមបណ្ដោយផ្លូវ El Camino Real។"
   ],
-  "lk": "ភ្នំនៅជើងមេឃចុងផ្លូវ · ដើមឈើស្លឹកលឿងភ្លឺក្នុងខែធ្នូ · ហាង និងដើមដូងតាមផ្លូវធំ។"
+  "lk": "ភ្នំនៅជើងមេឃចុងផ្លូវតូច · ដើមឈើស្លឹកលឿងភ្លឺក្នុងខែធ្នូ · ហាង និងដើមដូងតាមផ្លូវ El Camino Real។"
  }
 ]
