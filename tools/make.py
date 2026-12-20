@@ -170,7 +170,7 @@ document.getElementById('alCkOk').onclick=function(){{set('accepted')}};document
 <h2 style="font-family:Georgia,serif">More photos · រូបថតបន្ថែម</h2><p class="lockmsg">🔒 Tap any photo to see it full size or buy the original. · ចុចលើរូប ដើម្បីមើលទំហំធំ ឬទិញរូបដើម។</p><div class="grid">{thumbs}</div>
 <a class="cta" href="/">← Explore all of AngkorLens</a>
 <h2 style="font-family:Georgia,serif;margin-top:34px">More temples</h2><nav class="more">{more}</nav>
-</main><footer>© AngkorLens · Samnang Loy</footer>'''+(MAPGATE if x.get('gps') else '')+LB+'''</body></html>'''
+</main><footer>© AngkorLens · Samnang Loy · <a href="https://www.facebook.com/UrbanExplorer4K" target="_blank" rel="noopener" style="color:inherit">Facebook: Urban Explorer 4K</a></footer>'''+(MAPGATE if x.get('gps') else '')+LB+'''</body></html>'''
     out[f'temple-{k}.html']=page
 # index page
 cards=''.join(f'<a class="c" href="/temple-{k}.html"><img loading="lazy" src="{img(pages[k]["i"][0],480)[0]}" data-o="{img(pages[k]["i"][0],480)[1]}" {FB} alt="{html.escape(pages[k]["name"])}"><b>{html.escape(pages[k]["name"])}</b><span>{html.escape(pages[k]["t"].strip())}</span></a>' for k in keys)
@@ -196,7 +196,7 @@ function set(v){{try{{localStorage.setItem('angkorLensCookieConsent',v)}}catch(e
 document.getElementById('alCkOk').onclick=function(){{set('accepted')}};document.getElementById('alCkClose').onclick=function(){{set('dismissed')}};}});</script></head><body>
 <header><a href="/">AngkorLens</a></header><main><p class="crumb"><a href="/">Home</a> › Temple guides</p>
 <h1>Khmer Temple Guides</h1><p class="km">មគ្គុទ្ទេសក៍ប្រាសាទខ្មែរ</p><p class="sub">{len(keys)} temples photographed by Samnang Loy, each with history in English and Khmer.</p>
-{TMAP}<div class="list">{cards}</div></main><footer>© AngkorLens · Samnang Loy</footer></body></html>'''
+{TMAP}<div class="list">{cards}</div></main><footer>© AngkorLens · Samnang Loy · <a href="https://www.facebook.com/UrbanExplorer4K" target="_blank" rel="noopener" style="color:inherit">Facebook: Urban Explorer 4K</a></footer></body></html>'''
 exec(open(S+'make_sf.py').read())
 for f,c in out.items(): open(R+f,'w').write(c)
 sm=['https://www.angkorlens.com/','https://www.angkorlens.com/temples.html','https://www.angkorlens.com/collection-explore.html','https://www.angkorlens.com/collection-favorite.html','https://www.angkorlens.com/collection-book3.html','https://www.angkorlens.com/privacy.html']+[f'https://www.angkorlens.com/temple-{k}.html' for k in keys]+SF_URLS

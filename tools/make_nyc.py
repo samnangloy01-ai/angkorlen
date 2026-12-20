@@ -285,7 +285,7 @@ for j,p in enumerate(NYC):
 <h2 style="font-family:Georgia,serif">More photos · រូបថតបន្ថែម</h2><p class="lockmsg">🔒 Tap any photo to see it full size or buy the original. · ចុចលើរូប ដើម្បីមើលទំហំធំ ឬទិញរូបដើម។</p><div class="grid">{thumbs}</div>
 <a class="cta" href="/new-york.html">← All New York places</a>
 <h2 style="font-family:Georgia,serif;margin-top:34px">More in New York City</h2><nav class="more">{more}</nav>
-</main><footer>© AngkorLens · Samnang Loy</footer>'''+LB+'</body></html>'
+</main><footer>© AngkorLens · Samnang Loy · <a href="https://www.facebook.com/UrbanExplorer4K" target="_blank" rel="noopener" style="color:inherit">Facebook: Urban Explorer 4K</a></footer>'''+LB+'</body></html>'
 NYC_SLIDES=[["nyc-timessq-1.jpg","Times Square in the rain"],["nyc-hudsonyards-1.jpg","The Vessel and the towers of Hudson Yards"],["nyc-ave8-1.jpg","44th Street and the Majestic Theatre at night"],["nyc-w34-1.jpg","The Empire State Building from West 34th Street"],["nyc-hudsonyards-2.jpg","Hudson Yards towers"],["nyc-ave8-2.jpg","8th Avenue in the rain"],["nyc-ave9-1.jpg","Ninth Avenue and the New Yorker Hotel sign"]]
 NYC_SLIDES=[[F(a),b] for a,b in NYC_SLIDES]
 _NP={p['key']:p for p in NYC}
@@ -312,4 +312,4 @@ out['new-york.html']=head('New York City Through My Lens – Photos | AngkorLens
 {hero_html(NYC_SLIDES,'New York','<strong>New York City Through My Lens</strong> · ទីក្រុងញូវយ៉ក តាមកែវថតរបស់ខ្ញុំ<br>'+str(len(NYC))+' places in Manhattan, photographed by Samnang Loy in December. Tap a place to see its photos and story in English and Khmer.<br>ចុចលើកន្លែងណាមួយ ដើម្បីមើលរូបថត និងរឿងរ៉ាវជាភាសាអង់គ្លេស និងខ្មែរ។')}
 {BLK_CSS}{NYC_BLOCKS}
 <p class="by" style="margin-top:18px">Photographs by Samnang Loy · AngkorLens. More New York photos coming soon.</p>
-<a class="cta" href="/">← Back to AngkorLens</a></main><footer>© AngkorLens · Samnang Loy</footer>{BLK_JS}{HERO_JS}</body></html>'''
+<a class="cta" href="/">← Back to AngkorLens</a></main><footer>© AngkorLens · Samnang Loy · <a href="https://www.facebook.com/UrbanExplorer4K" target="_blank" rel="noopener" style="color:inherit">Facebook: Urban Explorer 4K</a></footer>{BLK_JS}{HERO_JS}</body></html>'''

@@ -61,7 +61,7 @@ out['reno-lake-tahoe.html'] = head('Reno, Nevada – Photos of the City & the Ro
 {BLK_CSS}{_rblk(5,'in-reno','NEVADA','Reno','In Reno','Downtown Reno: the river walk, the glass whale, neon nights, the casinos, street art and views over the valley.','ក្នុងទីក្រុង Reno៖ ផ្លូវដើរតាមទន្លេ ត្រីបាឡែនកញ្ចក់ ពន្លឺនីអុងពេលយប់ កាស៊ីណូ សិល្បៈតាមផ្លូវ និងទេសភាពជ្រលងភ្នំ។')}
 {_rblk(8,'on-the-way','ON THE ROAD','the Road There','On the way','The drive to Reno: green and golden hills, open wetlands, snowy mountains and the roads and signs along the way.','ផ្លូវទៅ Reno៖ ភ្នំបៃតង និងពណ៌មាស វាលភក់ធំទូលាយ ភ្នំគ្របដោយព្រិល និងផ្លូវ និងស្លាកសញ្ញាតាមផ្លូវ។')}
 <p class="by" style="margin-top:18px">Photographs by Samnang Loy · AngkorLens. Lake Tahoe photos coming soon.</p>
-<a class="cta" href="/">← Back to AngkorLens</a></main><footer>© AngkorLens · Samnang Loy</footer>{BLK_JS}{HERO_JS}</body></html>'''
+<a class="cta" href="/">← Back to AngkorLens</a></main><footer>© AngkorLens · Samnang Loy · <a href="https://www.facebook.com/UrbanExplorer4K" target="_blank" rel="noopener" style="color:inherit">Facebook: Urban Explorer 4K</a></footer>{BLK_JS}{HERO_JS}</body></html>'''
 for s_, sl, t, k, sub, ims, en, kh in RENO:
     u = f'https://www.angkorlens.com/reno-{sl}.html'; SF_URLS.append(u)
     ld = {"@context": "https://schema.org", "@type": "ImageGallery", "name": f"{t}, Reno, Nevada", "alternateName": k, "description": en, "url": u,
@@ -79,4 +79,4 @@ for s_, sl, t, k, sub, ims, en, kh in RENO:
 {grid}
 <a class="cta" href="/reno-lake-tahoe.html">← All Reno places</a>
 <h2 style="font-family:Georgia,serif;margin-top:34px">More in Reno</h2><nav class="more">{more}</nav>
-</main><footer>© AngkorLens · Samnang Loy</footer>''' + LB + '</body></html>'
+</main><footer>© AngkorLens · Samnang Loy · <a href="https://www.facebook.com/UrbanExplorer4K" target="_blank" rel="noopener" style="color:inherit">Facebook: Urban Explorer 4K</a></footer>''' + LB + '</body></html>'

@@ -47,7 +47,7 @@ for j,p in enumerate(SF):
 <h2 style="font-family:Georgia,serif">More photos · រូបថតបន្ថែម</h2><p class="lockmsg">🔒 Tap any photo to see it full size or buy the original. · ចុចលើរូប ដើម្បីមើលទំហំធំ ឬទិញរូបដើម។</p><div class="grid">{thumbs}</div>
 <a class="cta" href="/san-francisco.html">← All San Francisco places</a>
 <h2 style="font-family:Georgia,serif;margin-top:34px">More in San Francisco</h2><nav class="more">{more}</nav>
-</main><footer>© AngkorLens · Samnang Loy</footer>'''+LB+'</body></html>'
+</main><footer>© AngkorLens · Samnang Loy · <a href="https://www.facebook.com/UrbanExplorer4K" target="_blank" rel="noopener" style="color:inherit">Facebook: Urban Explorer 4K</a></footer>'''+LB+'</body></html>'
 # Shared full-screen moving banner (owner 2026-12-09: Europe, San Francisco and Reno look the same)
 HERO_CSS='''<style>html,body{overflow-x:hidden}
 .euhero{position:relative;overflow:hidden;width:100vw;margin:6px 0 34px calc(50% - 50vw);height:100vh;height:100svh;min-height:480px;display:flex;align-items:flex-end;background:#151515}
@@ -131,7 +131,7 @@ out['san-francisco.html']=head('San Francisco Through My Lens – Photos of 15 P
 {HERO_CSS}<p class="crumb"><a href="/">Home</a> › San Francisco</p>
 {hero_html(SF_SLIDES,'San Francisco','<strong>San Francisco Through My Lens</strong> · សាន់ហ្វ្រាន់ស៊ីស្កូ តាមកែវថតរបស់ខ្ញុំ<br>'+str(sum(1 for p in SF if 'city' not in p))+' places in San Francisco, California, photographed by Samnang Loy. Tap a place to see its photos and story in English and Khmer.<br>ចុចលើកន្លែងណាមួយ ដើម្បីមើលរូបថត និងរឿងរ៉ាវជាភាសាអង់គ្លេស និងខ្មែរ។')}
 {SF_MAP}{BLK_CSS}{SF_BLOCKS}
-<a class="cta" href="/">← Back to AngkorLens</a></main><footer>© AngkorLens · Samnang Loy</footer>{BLK_JS}{HERO_JS}</body></html>'''
+<a class="cta" href="/">← Back to AngkorLens</a></main><footer>© AngkorLens · Samnang Loy · <a href="https://www.facebook.com/UrbanExplorer4K" target="_blank" rel="noopener" style="color:inherit">Facebook: Urban Explorer 4K</a></footer>{BLK_JS}{HERO_JS}</body></html>'''
 
 exec(open(S+'make_reno.py').read())
 exec(open(S+'make_nyc.py').read())
