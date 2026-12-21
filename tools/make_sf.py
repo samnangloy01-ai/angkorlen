@@ -100,6 +100,15 @@ SF_GROUPS=[
  (4,'civic-center','CIVIC CENTER','City Hall',['civic','cityhall'],
   'San Francisco City Hall with its great dome, by day and lit up in colours for Pride at night.',
   'សាលាក្រុង San Francisco ដែលមានដំបូលមូលធំ ទាំងពេលថ្ងៃ និងពេលយប់ភ្លឺពណ៌ក្នុងពិធីបុណ្យ Pride។'),
+ (8,'wharf','THE NORTHERN WATERFRONT',"Fisherman's Wharf & the Cable Cars",['wharf','cablecars'],
+  "The crab sign of Fisherman's Wharf, the walkways of Pier 39 and Alcatraz in the fog, then the cable cars climbing Powell Street to Union Square.",
+  'ស្លាកក្ដាមនៃ Fisherman\'s Wharf ផ្លូវដើររបស់ Pier 39 និងកោះ Alcatraz ក្នុងអ័ព្ទ បន្ទាប់មករថភ្លើងខ្សែកាបឡើងផ្លូវ Powell ទៅកាន់ទីលាន Union Square។'),
+ (9,'st-ignatius','LONE MOUNTAIN · USF','St. Ignatius Church',['stignatius'],
+  'The twin towers and dark dome of St. Ignatius Church on the hilltop campus of the University of San Francisco, and its long, bright nave inside.',
+  'ប៉មភ្លោះ និងដំបូលមូលពណ៌ខ្មៅនៃវិហារ St. Ignatius លើកំពូលភ្នំក្នុងបរិវេណសាកលវិទ្យាល័យ University of San Francisco និងសាលវែងភ្លឺស្វាងនៅខាងក្នុង។'),
+ (1,'noe-valley','NOE VALLEY',"St. Paul's Church",['stpauls'],
+  "The grey granite church of St. Paul's in Noe Valley, with its two dark spires of different heights.",
+  'វិហារថ្មក្រានីតពណ៌ប្រផេះ St. Paul នៅ Noe Valley ដែលមានកំពូលប៉មពណ៌ខ្មៅពីរ ខ្ពស់មិនស្មើគ្នា។'),
  (2,'golden-gate-park','GOLDEN GATE PARK','Golden Gate Park',['teagarden','pavilion','bandshell'],
   'The Japanese Tea Garden, the Chinese Pavilion at Stow Lake and the Music Concourse Bandshell, all inside Golden Gate Park.',
   'សួនតែជប៉ុន ពន្លាចិននៅបឹង Stow Lake និងឆាកតន្ត្រី Music Concourse ដែលសុទ្ធតែស្ថិតនៅក្នុងសួន Golden Gate Park។'),
@@ -122,7 +131,7 @@ SF_BLOCKS=''.join(blk_section(col,'sf-'+sid,kick,title,intro,ik,''.join(blk_card
 
 # Map of the San Francisco sections (owner 2026-12-10: "put the map also in San Francisco like in Europe")
 SF_LL={'golden-gate':[37.8105,-122.4640],'hills':[37.7960,-122.4180],'downtown':[37.7935,-122.4045],'civic-center':[37.7793,-122.4193],
- 'golden-gate-park':[37.7700,-122.4700],'fruitvale':[37.7750,-122.2240],'berkeley':[37.8719,-122.2585],'san-bruno':[37.6177,-122.4083]}
+ 'golden-gate-park':[37.7700,-122.4700],'fruitvale':[37.7750,-122.2240],'berkeley':[37.8719,-122.2585],'san-bruno':[37.6177,-122.4083],'wharf':[37.8080,-122.4140],'st-ignatius':[37.7767,-122.4527],'noe-valley':[37.7444,-122.4268]}
 _sfpts=json.dumps([[SF_LL[sid][0],SF_LL[sid][1],title,'#sf-'+sid,len(keys)] for col,sid,kick,title,keys,intro,ik in SF_GROUPS],ensure_ascii=False)
 SF_MAP=('<style>.eumap{margin:0 0 44px}.eumap h2{font-family:Georgia,serif}#eumap{height:440px;border-radius:18px;border:1px solid #E6DCCB;background:#e8e0d2}.eublk{scroll-margin-top:12px}html{scroll-behavior:smooth}@media(max-width:900px){#eumap{height:320px}}</style>'
  '<section class="eumap"><h2>Where the photos were taken · ទីតាំងថតរូប</h2><div id="eumap"></div><p class="kmtxt">Tap a pin to jump to that area. · ចុចលើចំណុច ដើម្បីទៅកាន់តំបន់នោះ។</p></section>'

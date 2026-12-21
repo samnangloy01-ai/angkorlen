@@ -5,7 +5,7 @@
   "name": "The Golden Gate Bridge",
   "km": "ស្ពានហ្គោលដិនហ្គេត",
   "sub": "San Francisco · 1937",
-  "n": 17,
+  "n": 19,
   "facts": [
    [
     "Opened",
@@ -51,7 +51,7 @@
   "name": "Ferry Building & the Embarcadero",
   "km": "អគារ Ferry Building និងមាត់សមុទ្រ",
   "sub": "The Embarcadero · 1898",
-  "n": 4,
+  "n": 7,
   "facts": [
    [
     "Opened",
@@ -64,12 +64,14 @@
   ],
   "d": [
    "The Ferry Building, with its tall clock tower, stands at the end of Market Street on the bay. Before the bridges were built, most people arrived in San Francisco by ferry here.",
-   "Along the Embarcadero waterfront there are long rows of palm trees, tall office towers, and a giant steel sculpture of a woman standing in front of the clock tower."
+   "Along the Embarcadero waterfront there are long rows of palm trees, tall office towers, and a giant steel sculpture of a woman standing in front of the clock tower.",
+   "From the waterfront just south of the Ferry Building you can see the Bay Bridge stretching across the water towards the East Bay."
   ],
   "look": "The clock tower framed by palm trees · the wire-mesh sculpture · the row of palms along the waterfront.",
   "dk": [
    "អគារ Ferry Building ដែលមានប៉មនាឡិកាខ្ពស់ ឈរនៅចុងផ្លូវ Market លើមាត់ឈូងសមុទ្រ។ មុនពេលមានស្ពាន មនុស្សភាគច្រើនមកដល់ San Francisco តាមទូកចម្លងនៅទីនេះ។",
-   "តាមបណ្ដោយមាត់សមុទ្រ Embarcadero មានជួរដើមដូងវែងៗ អគារការិយាល័យខ្ពស់ៗ និងរូបចម្លាក់ដែកធំមួយជារូបស្ត្រីឈរ នៅមុខប៉មនាឡិកា។"
+   "តាមបណ្ដោយមាត់សមុទ្រ Embarcadero មានជួរដើមដូងវែងៗ អគារការិយាល័យខ្ពស់ៗ និងរូបចម្លាក់ដែកធំមួយជារូបស្ត្រីឈរ នៅមុខប៉មនាឡិកា។",
+   "ពីមាត់សមុទ្រនៅខាងត្បូង Ferry Building បន្តិច អ្នកអាចមើលឃើញស្ពាន Bay Bridge លាតសន្ធឹងឆ្លងកាត់ទឹក ឆ្ពោះទៅតំបន់ East Bay។"
   ],
   "lk": "ប៉មនាឡិកានៅចន្លោះដើមដូង · រូបចម្លាក់ធ្វើពីសំណាញ់ដែក · ជួរដើមដូងតាមមាត់សមុទ្រ។"
  },
@@ -137,7 +139,7 @@
   "name": "The Painted Ladies & Victorian houses",
   "km": "ផ្ទះបុរាណ Victorian",
   "sub": "Alamo Square",
-  "n": 23,
+  "n": 25,
   "facts": [
    [
     "Where",
@@ -225,7 +227,7 @@
   "name": "San Francisco City Hall",
   "km": "សាលាក្រុង San Francisco",
   "sub": "Civic Center · 1915",
-  "n": 23,
+  "n": 31,
   "facts": [
    [
     "Opened",
@@ -248,14 +250,18 @@
    "San Francisco City Hall was finished in 1915, after the great earthquake and fire of 1906 destroyed the old one. Its huge dome, trimmed in gold leaf, is one of the tallest domes in the United States, taller than the dome of the U.S. Capitol.",
    "I walked all around it on a grey day and a sunny day: down the long path between rows of trimmed plane trees in Civic Center Plaza, low in the grass with little white daisies, and through the leaves of the trees on the side streets.",
    "Behind City Hall there is a quiet green garden between two matching stone buildings, the War Memorial Opera House and the Veterans Building, with a dark stone memorial in the middle.",
-   "Inside, the rotunda is even more beautiful. Looking straight up, the dome is covered with rows of carved rosettes, with round stone medallions of figures in each corner, and a grand staircase leads up under a carved arch."
+   "Inside, the rotunda is even more beautiful. Looking straight up, the dome is covered with rows of carved rosettes, with round stone medallions of figures in each corner, and a grand staircase leads up under a carved arch.",
+   "Inside the rotunda, a carved clock sits above a doorway under the names of Mayor James Rolph Jr., who led the city when City Hall was built.",
+   "Across the plaza, on Fulton Street between the Main Library and the Asian Art Museum, stands the Pioneer Monument by sculptor Frank Happersberger, dedicated on November 29, 1894 as a gift of James Lick. On top, a bronze woman with a spear and shield stands beside a grizzly bear, and below her a group of three gold miners called \"In '49\" remembers the California Gold Rush. The monument was moved to this spot in 1993 to make room for the new library."
   ],
   "look": "The gold lines and decorations on the dark dome · the carved figures above the front columns · the gold balcony railings · the round rosette pattern inside the dome · the rows of plane trees leading to the doors.",
   "dk": [
    "សាលាក្រុង San Francisco សាងសង់រួចនៅឆ្នាំ ១៩១៥ ក្រោយពេលរញ្ជួយដី និងអគ្គិភ័យដ៏ធំនៅឆ្នាំ ១៩០៦ បានបំផ្លាញអគារចាស់។ ដំបូលមូលដ៏ធំរបស់វា ដែលលម្អដោយស្លឹកមាស ជាដំបូលមូលខ្ពស់ជាងគេមួយនៅសហរដ្ឋអាមេរិក ខ្ពស់ជាងដំបូលមូលនៃវិមានសភាអាមេរិក។",
    "ខ្ញុំបានដើរជុំវិញវាទាំងថ្ងៃមេឃស្រទុំ និងថ្ងៃមានពន្លឺថ្ងៃ៖ តាមផ្លូវវែងនៅចន្លោះជួរដើមឈើដែលកាត់តម្រឹមនៅ Civic Center Plaza ទាបក្នុងស្មៅជាមួយផ្កាដេស៊ីពណ៌សតូចៗ និងតាមចន្លោះស្លឹកឈើតាមផ្លូវចំហៀង។",
    "នៅពីក្រោយសាលាក្រុង មានសួនពណ៌បៃតងស្ងប់ស្ងាត់មួយ នៅចន្លោះអគារថ្មពីរដែលដូចគ្នា គឺ War Memorial Opera House និង Veterans Building ហើយមានវិមានរំលឹកថ្មពណ៌ខ្មៅនៅកណ្ដាល។",
-   "នៅខាងក្នុង អគារមូលកាន់តែស្រស់ស្អាតថែមទៀត។ ពេលងើបមើលត្រង់ឡើងលើ ដំបូលមូលគ្របដោយជួរក្បាច់ផ្កាឆ្លាក់ មានរូបចម្លាក់មូលនៅជ្រុងនីមួយៗ ហើយជណ្ដើរធំមួយឡើងទៅក្រោមធ្នូឆ្លាក់។"
+   "នៅខាងក្នុង អគារមូលកាន់តែស្រស់ស្អាតថែមទៀត។ ពេលងើបមើលត្រង់ឡើងលើ ដំបូលមូលគ្របដោយជួរក្បាច់ផ្កាឆ្លាក់ មានរូបចម្លាក់មូលនៅជ្រុងនីមួយៗ ហើយជណ្ដើរធំមួយឡើងទៅក្រោមធ្នូឆ្លាក់។",
+   "នៅខាងក្នុងសាលមូល មាននាឡិកាឆ្លាក់មួយនៅពីលើទ្វារ នៅក្រោមឈ្មោះអភិបាលក្រុង James Rolph Jr. ដែលដឹកនាំទីក្រុងនៅពេលសាងសង់សាលាក្រុងនេះ។",
+   "នៅម្ខាងទៀតនៃទីលាន លើផ្លូវ Fulton ចន្លោះបណ្ណាល័យធំ និងសារមន្ទីរសិល្បៈអាស៊ី មានវិមាន Pioneer Monument របស់ជាងចម្លាក់ Frank Happersberger ដែលបានសម្ពោធនៅថ្ងៃទី ២៩ ខែវិច្ឆិកា ឆ្នាំ ១៨៩៤ ជាអំណោយរបស់លោក James Lick។ នៅលើកំពូល មានរូបស្ត្រីសំរិទ្ធកាន់លំពែង និងខែល ឈរក្បែរខ្លាឃ្មុំ grizzly ហើយនៅខាងក្រោមមានរូបអ្នករកមាសបីនាក់ ឈ្មោះ \"In '49\" រំលឹកពីគ្រារកមាសនៅរដ្ឋ California។ វិមាននេះត្រូវបានផ្លាស់មកទីនេះនៅឆ្នាំ ១៩៩៣ ដើម្បីទុកកន្លែងសម្រាប់បណ្ណាល័យថ្មី។"
   ],
   "lk": "ខ្សែ និងក្បាច់ពណ៌មាសលើដំបូលមូលពណ៌ខ្មៅ · រូបចម្លាក់ពីលើសសរខាងមុខ · បង្កាន់ដៃរានហាលពណ៌មាស · ក្បាច់ផ្កាមូលខាងក្នុងដំបូលមូល · ជួរដើមឈើនាំទៅទ្វារ។"
  },
@@ -455,7 +461,7 @@
   "name": "Palace of Fine Arts",
   "km": "វិមានវិចិត្រសិល្បៈ",
   "sub": "Marina District · 1915",
-  "n": 8,
+  "n": 18,
   "facts": [
    [
     "Built",
@@ -938,5 +944,151 @@
    "នៅថ្ងៃសៅរ៍ ទី ១២ ខែធ្នូ ឆ្នាំ ២០២៦ ខ្ញុំបានដើរជុំវិញផ្លូវ El Camino Real ក្នុងទីក្រុង San Bruno ក្នុងរសៀលមេឃស្រឡះ កាត់ផ្ទះលាបស៊ីម៉ងត៍លើផ្លូវតូចៗដែលមានជម្រាល ខ្សែភ្លើងលើមេឃពណ៌ខៀវ ដើមឈើស្លឹកលឿងមុខផ្ទះ និងហាងនានាតាមបណ្ដោយផ្លូវ El Camino Real។"
   ],
   "lk": "ភ្នំនៅជើងមេឃចុងផ្លូវតូច · ដើមឈើស្លឹកលឿងភ្លឺក្នុងខែធ្នូ · ហាង និងដើមដូងតាមផ្លូវ El Camino Real។"
+ },
+ {
+  "key": "stignatius",
+  "slug": "st-ignatius-church",
+  "name": "St. Ignatius Church",
+  "km": "វិហារ St. Ignatius",
+  "sub": "University of San Francisco · 1914",
+  "n": 8,
+  "facts": [
+   [
+    "Dedicated",
+    "August 2, 1914"
+   ],
+   [
+    "Where",
+    "University of San Francisco campus"
+   ],
+   [
+    "Style",
+    "Jesuit Baroque"
+   ],
+   [
+    "Parish",
+    "Jesuit"
+   ]
+  ],
+  "d": [
+   "St. Ignatius Church stands on a hilltop on the campus of the University of San Francisco. Its two tall towers and dark dome can be seen from many parts of the city, and in 1914 the tops of its spires were the highest points in San Francisco, used by ship captains to find their way into the bay.",
+   "The church was dedicated on August 2, 1914. It is the fifth St. Ignatius Church built in San Francisco; the one before it was destroyed in the 1906 earthquake and fire. When it opened it was the largest church in the city, with seats for 2,000 people.",
+   "Inside, a long nave lined with grey columns and gold capitals leads to the altar under a coffered half-dome. Paintings and round stained-glass windows sit high on the walls. When I visited, the pews held cards welcoming people to Easter at St. Ignatius Parish."
+  ],
+  "dk": [
+   "វិហារ St. Ignatius ឈរនៅលើកំពូលភ្នំតូចមួយ ក្នុងបរិវេណសាកលវិទ្យាល័យ University of San Francisco។ ប៉មខ្ពស់ពីរ និងដំបូលមូលពណ៌ខ្មៅរបស់វា អាចមើលឃើញពីកន្លែងជាច្រើនក្នុងទីក្រុង ហើយនៅឆ្នាំ ១៩១៤ កំពូលប៉មរបស់វាជាចំណុចខ្ពស់បំផុតនៅ San Francisco ដែលប្រធាននាវាប្រើដើម្បីរកផ្លូវចូលឈូងសមុទ្រ។",
+   "វិហារនេះត្រូវបានសម្ពោធនៅថ្ងៃទី ២ ខែសីហា ឆ្នាំ ១៩១៤។ វាជាវិហារ St. Ignatius ទីប្រាំដែលសាងសង់នៅ San Francisco ដោយវិហារមុនត្រូវបានបំផ្លាញក្នុងរញ្ជួយដី និងអគ្គីភ័យឆ្នាំ ១៩០៦។ នៅពេលបើក វាជាវិហារធំជាងគេក្នុងទីក្រុង មានកៅអីសម្រាប់មនុស្ស ២.០០០ នាក់។",
+   "នៅខាងក្នុង មានសាលវែងដែលមានជួរសសរពណ៌ប្រផេះ និងក្បាលសសរពណ៌មាស នាំទៅកាន់អាសនៈនៅក្រោមដំបូលពាក់កណ្ដាលមូលដែលមានក្រឡាចម្លាក់។ មានគំនូរ និងបង្អួចកញ្ចក់ពណ៌មូលៗនៅខ្ពស់លើជញ្ជាំង។ នៅពេលខ្ញុំទៅ នៅលើកៅអីមានកាតស្វាគមន៍មនុស្សមកចូលរួមបុណ្យ Easter នៅព្រះសហគមន៍ St. Ignatius។"
+  ],
+  "look": "The two cream towers with dark lanterns · the ribbed dark dome · the coffered half-dome above the altar · the gold capitals on the columns · the round stained-glass windows.",
+  "lk": "ប៉មពណ៌ក្រែមពីរដែលមានកំពូលពណ៌ខ្មៅ · ដំបូលមូលពណ៌ខ្មៅមានឆ្អឹង · ដំបូលពាក់កណ្ដាលមូលមានក្រឡាចម្លាក់ពីលើអាសនៈ · ក្បាលសសរពណ៌មាស · បង្អួចកញ្ចក់ពណ៌មូលៗ។"
+ },
+ {
+  "key": "stpauls",
+  "slug": "st-pauls-church-noe-valley",
+  "name": "St. Paul's Church",
+  "km": "វិហារ St. Paul នៅ Noe Valley",
+  "sub": "Noe Valley · 1911",
+  "n": 4,
+  "facts": [
+   [
+    "Dedicated",
+    "May 29, 1911"
+   ],
+   [
+    "Where",
+    "Church & Valley Streets, Noe Valley"
+   ],
+   [
+    "Style",
+    "Gothic Revival"
+   ],
+   [
+    "Spires",
+    "140 and 162 ft"
+   ]
+  ],
+  "d": [
+   "St. Paul's Catholic Church stands at the corner of Church and Valley Streets in Noe Valley. Built of grey granite in the Gothic style, it took from 1897 to 1911 to finish, because it was built as money was raised. It was dedicated on May 29, 1911.",
+   "Its two dark slate spires are not the same height: one is 140 feet and the other 162 feet, with white pinnacles around their base. In 1992 the church was used for filming the comedy Sister Act."
+  ],
+  "dk": [
+   "វិហារកាតូលិក St. Paul ឈរនៅកែងផ្លូវ Church និង Valley ក្នុងសង្កាត់ Noe Valley។ វាសាងសង់ដោយថ្មក្រានីតពណ៌ប្រផេះ តាមរចនាបថ Gothic ហើយចំណាយពេលពីឆ្នាំ ១៨៩៧ ដល់ ១៩១១ ទើបរួចរាល់ ព្រោះវាត្រូវបានសាងសង់តាមពេលដែលប្រមូលបានថវិកា។ វាត្រូវបានសម្ពោធនៅថ្ងៃទី ២៩ ខែឧសភា ឆ្នាំ ១៩១១។",
+   "កំពូលប៉មស្រួចពីររបស់វាធ្វើពីថ្មស្លាតពណ៌ខ្មៅ និងមិនខ្ពស់ស្មើគ្នាទេ៖ មួយខ្ពស់ ១៤០ ហ្វីត និងមួយទៀត ១៦២ ហ្វីត ហើយមានកំពូលតូចៗពណ៌សនៅជុំវិញគល់។ នៅឆ្នាំ ១៩៩២ វិហារនេះត្រូវបានប្រើសម្រាប់ថតភាពយន្តកំប្លែង Sister Act។"
+  ],
+  "look": "The two dark spires of different heights · the white Gothic pinnacles · the rough grey granite walls · the round rose window above the door.",
+  "lk": "កំពូលប៉មពណ៌ខ្មៅពីរ ខ្ពស់មិនស្មើគ្នា · កំពូលតូចៗពណ៌សរចនាបថ Gothic · ជញ្ជាំងថ្មក្រានីតពណ៌ប្រផេះ · បង្អួចមូលរាងផ្កាពីលើទ្វារ។"
+ },
+ {
+  "key": "wharf",
+  "slug": "fishermans-wharf-and-pier-39",
+  "name": "Fisherman's Wharf & Pier 39",
+  "km": "Fisherman's Wharf និង Pier 39",
+  "sub": "The northern waterfront · 1978",
+  "n": 5,
+  "facts": [
+   [
+    "Pier 39 opened",
+    "October 4, 1978"
+   ],
+   [
+    "Where",
+    "Northern waterfront, San Francisco"
+   ],
+   [
+    "Known for",
+    "Seafood, crab, bay views"
+   ]
+  ],
+  "d": [
+   "Fisherman's Wharf is the old fishing harbour on San Francisco's northern waterfront, now one of the busiest tourist areas in the western United States. Its round sign with a red crab stands at the corner where visitors gather.",
+   "Pier 39, a short walk east, was built by Warren Simmons and opened on October 4, 1978. Its wooden walkways are lined with shops, restaurants and a carousel, and from the upper deck you can see Coit Tower, the Transamerica Pyramid and Salesforce Tower on the hill behind.",
+   "Out on the water, Alcatraz Island sits low under the fog in the middle of the bay."
+  ],
+  "dk": [
+   "Fisherman's Wharf ជាកំពង់នេសាទចាស់នៅមាត់សមុទ្រខាងជើង San Francisco ហើយឥឡូវជាតំបន់ទេសចរណ៍មមាញឹកបំផុតមួយនៅភាគខាងលិចសហរដ្ឋអាមេរិក។ ស្លាកមូលរបស់វាដែលមានរូបក្ដាមក្រហម ឈរនៅកែងផ្លូវដែលភ្ញៀវជួបជុំគ្នា។",
+   "Pier 39 ដែលនៅខាងកើតបន្តិច ត្រូវបានសាងសង់ដោយលោក Warren Simmons ហើយបើកនៅថ្ងៃទី ៤ ខែតុលា ឆ្នាំ ១៩៧៨។ ផ្លូវដើរធ្វើពីឈើរបស់វាមានហាង ភោជនីយដ្ឋាន និងសេះវិល ហើយពីជាន់ខាងលើ អ្នកអាចមើលឃើញប៉ម Coit Tower អគារ Transamerica Pyramid និង Salesforce Tower នៅលើភ្នំខាងក្រោយ។",
+   "នៅលើទឹក កោះ Alcatraz ស្ថិតនៅទាបក្រោមអ័ព្ទ នៅកណ្ដាលឈូងសមុទ្រ។"
+  ],
+  "look": "The round sign with the red crab · the blue Pier 39 signs · the striped carousel roof · Coit Tower on the hill behind · Alcatraz in the fog.",
+  "lk": "ស្លាកមូលមានរូបក្ដាមក្រហម · ស្លាក Pier 39 ពណ៌ខៀវ · ដំបូលសេះវិលឆ្នូតៗ · ប៉ម Coit Tower លើភ្នំខាងក្រោយ · កោះ Alcatraz ក្នុងអ័ព្ទ។"
+ },
+ {
+  "key": "cablecars",
+  "slug": "cable-cars-and-union-square",
+  "name": "Cable Cars & Union Square",
+  "km": "រថភ្លើងខ្សែកាប និង Union Square",
+  "sub": "Powell Street · since 1873",
+  "n": 7,
+  "facts": [
+   [
+    "First cable car",
+    "August 2, 1873"
+   ],
+   [
+    "Inventor",
+    "Andrew Smith Hallidie"
+   ],
+   [
+    "National Historic Landmark",
+    "1964"
+   ],
+   [
+    "Lines today",
+    "3"
+   ]
+  ],
+  "d": [
+   "San Francisco's cable cars were invented here by Andrew Smith Hallidie, who tested the first one on Clay Street early on the morning of August 2, 1873. In 1964 the system became a National Historic Landmark, and today it is the world's last manually operated cable car system.",
+   "Only three lines still run. The two Powell Street lines start at Powell and Market and climb over Nob Hill; their small cars can be driven from one end only, so they are turned around on turntables at the ends of the line. I photographed them climbing Powell Street past the old hotels, and crossing Jackson Street.",
+   "At the top of Powell Street is Union Square. In its centre stands the Dewey Monument, dedicated by President Theodore Roosevelt on May 14, 1903. On top, a bronze Goddess of Victory by Robert Ingersoll Aitken holds a trident for Admiral Dewey and a wreath for President McKinley."
+  ],
+  "dk": [
+   "រថភ្លើងខ្សែកាបរបស់ San Francisco ត្រូវបានបង្កើតឡើងនៅទីនេះដោយលោក Andrew Smith Hallidie ដែលបានសាកល្បងរថទីមួយនៅលើផ្លូវ Clay ពេលព្រឹកព្រលឹមថ្ងៃទី ២ ខែសីហា ឆ្នាំ ១៨៧៣។ នៅឆ្នាំ ១៩៦៤ ប្រព័ន្ធនេះបានក្លាយជាបូជនីយដ្ឋានប្រវត្តិសាស្ត្រជាតិ ហើយសព្វថ្ងៃ វាជាប្រព័ន្ធរថភ្លើងខ្សែកាបចុងក្រោយគេលើពិភពលោកដែលបើកបរដោយដៃ។",
+   "នៅសល់តែបីខ្សែប៉ុណ្ណោះដែលនៅដំណើរការ។ ខ្សែពីរលើផ្លូវ Powell ចាប់ផ្ដើមពីកែង Powell និង Market ហើយឡើងកាត់ភ្នំ Nob Hill។ រថតូចៗរបស់វាអាចបើកបានតែពីម្ខាង ដូច្នេះគេបង្វិលវានៅលើវេទិកាបង្វិលនៅចុងខ្សែ។ ខ្ញុំបានថតវាពេលកំពុងឡើងផ្លូវ Powell កាត់សណ្ឋាគារចាស់ៗ និងពេលឆ្លងកាត់ផ្លូវ Jackson។",
+   "នៅខាងលើផ្លូវ Powell គឺទីលាន Union Square។ នៅកណ្ដាលទីលាន មានវិមាន Dewey Monument ដែលប្រធានាធិបតី Theodore Roosevelt បានសម្ពោធនៅថ្ងៃទី ១៤ ខែឧសភា ឆ្នាំ ១៩០៣។ នៅលើកំពូល មានរូបទេពធីតានៃជ័យជម្នះធ្វើពីសំរិទ្ធ ស្នាដៃរបស់ Robert Ingersoll Aitken កាន់លំពែងបីមុខសម្រាប់ឧត្តមនាវីឯក Dewey និងកម្រងផ្កាសម្រាប់ប្រធានាធិបតី McKinley។"
+  ],
+  "look": "The wooden cable cars with their brass bells and route signs · the red cable car lane on Powell Street · the old hotel signs above the street · the bronze Victory with her wreath and trident.",
+  "lk": "រថភ្លើងខ្សែកាបធ្វើពីឈើ និងស្លាកផ្លូវ · ផ្លូវពណ៌ក្រហមសម្រាប់រថភ្លើងនៅលើផ្លូវ Powell · ស្លាកសណ្ឋាគារចាស់ៗពីលើផ្លូវ · រូបទេពធីតាជ័យជម្នះកាន់កម្រងផ្កា និងលំពែងបីមុខ។"
  }
 ]
