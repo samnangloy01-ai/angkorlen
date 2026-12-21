@@ -1,7 +1,7 @@
 # San Francisco hub + place pages. Run from make.py (uses CSS, LB, img, out, html, json, quote, S).
 SF=json.load(open(S+'sf_places.json'))
 # Corner photo ad on San Francisco pages shows San Francisco photos (owner, 2026-12-11)
-_U=[];[_U.append(f'[WS("sf-{q["key"]}-{i}.jpg"),{json.dumps(q["name"])},"/san-francisco-{q["slug"]}.html"]') for i in (1,2,3) for q in SF if i<=q['n']]
+_U=[];[_U.append(f'[WS("sf-{q["key"]}-{i}.jpg"),{json.dumps(q["name"])},"/san-francisco-{q["slug"]}.html"]') for i in (1,2,3) for q in SF if i<=q['n'] and not q.get('free')]
 _k=PROMO.index('P=[[WS("al-feature-angkor-wat.jpg")');_k=PROMO.index('];',_k)+2
 PROMO_SF=PROMO[:_k]+'\nif(/^[/]san-francisco/.test(location.pathname))P=['+','.join(_U[:40])+'];'+PROMO[_k:]
 _t=out['temples.html']; COOKIE=_t[_t.find('<script>/* Google tag'):_t.find('</script></head>')+9]
@@ -44,10 +44,10 @@ for j,p in enumerate(SF):
 <section class="story"><div class="facts">{facts}</div>{en}<p class="look"><strong>Look closely:</strong> {html.escape(p['look'])}</p>
 <hr><div class="kmtxt">{km}<p class="look"><strong>សូមសង្កេតមើល៖</strong> {html.escape(p['lk'])}</p></div></section>
 {PROMO_SF}
-<h2 style="font-family:Georgia,serif">More photos · រូបថតបន្ថែម</h2><p class="lockmsg">🔒 Tap any photo to see it full size or buy the original. · ចុចលើរូប ដើម្បីមើលទំហំធំ ឬទិញរូបដើម។</p><div class="grid">{thumbs}</div>
+<h2 style="font-family:Georgia,serif">More photos · រូបថតបន្ថែម</h2>{('<p class="lockmsg" style="font-weight:700">🎨 These photos of public artworks are shared free, to enjoy. They are not for sale. · រូបថតស្នាដៃសិល្បៈសាធារណៈទាំងនេះ ចែកជូនដោយឥតគិតថ្លៃ សម្រាប់មើល។ មិនមែនសម្រាប់លក់ទេ។</p>' if p.get('free') else '<p class="lockmsg">🔒 Tap any photo to see it full size or buy the original. · ចុចលើរូប ដើម្បីមើលទំហំធំ ឬទិញរូបដើម។</p>')}<div class="grid">{thumbs}</div>
 <a class="cta" href="/san-francisco.html">← All San Francisco places</a>
 <h2 style="font-family:Georgia,serif;margin-top:34px">More in San Francisco</h2><nav class="more">{more}</nav>
-</main><footer>© AngkorLens · Samnang Loy · <a href="https://www.facebook.com/UrbanExplorer4K" target="_blank" rel="noopener" style="color:inherit">Facebook: Urban Explorer 4K</a></footer>'''+LB+'</body></html>'
+</main><footer>© AngkorLens · Samnang Loy · <a href="https://www.facebook.com/UrbanExplorer4K" target="_blank" rel="noopener" style="color:inherit">Facebook: Urban Explorer 4K</a></footer>'''+('' if p.get('free') else LB)+'</body></html>'
 # Shared full-screen moving banner (owner 2026-12-09: Europe, San Francisco and Reno look the same)
 HERO_CSS='''<style>html,body{overflow-x:hidden}
 .euhero{position:relative;overflow:hidden;width:100vw;margin:6px 0 34px calc(50% - 50vw);height:100vh;height:100svh;min-height:480px;display:flex;align-items:flex-end;background:#151515}
@@ -109,6 +109,9 @@ SF_GROUPS=[
  (1,'noe-valley','NOE VALLEY',"St. Paul's Church",['stpauls'],
   "The grey granite church of St. Paul's in Noe Valley, with its two dark spires of different heights.",
   'វិហារថ្មក្រានីតពណ៌ប្រផេះ St. Paul នៅ Noe Valley ដែលមានកំពូលប៉មពណ៌ខ្មៅពីរ ខ្ពស់មិនស្មើគ្នា។'),
+ (5,'public-art','PUBLIC ART · FREE PHOTOS','Public Art',['publicart'],
+  'Modern sculptures in public places: R-Evolution, Cupid\'s Span, the Naga sea serpent, Rabbitwoman and Dogman, and the Lone Sailor. Shared free, not for sale.',
+  'រូបចម្លាក់ទំនើបនៅទីសាធារណៈ៖ R-Evolution, Cupid\'s Span, ពស់សមុទ្រ Naga, Rabbitwoman និង Dogman និង The Lone Sailor។ ចែកជូនដោយឥតគិតថ្លៃ មិនមែនសម្រាប់លក់ទេ។'),
  (2,'golden-gate-park','GOLDEN GATE PARK','Golden Gate Park',['teagarden','pavilion','bandshell'],
   'The Japanese Tea Garden, the Chinese Pavilion at Stow Lake and the Music Concourse Bandshell, all inside Golden Gate Park.',
   'សួនតែជប៉ុន ពន្លាចិននៅបឹង Stow Lake និងឆាកតន្ត្រី Music Concourse ដែលសុទ្ធតែស្ថិតនៅក្នុងសួន Golden Gate Park។'),
@@ -131,7 +134,7 @@ SF_BLOCKS=''.join(blk_section(col,'sf-'+sid,kick,title,intro,ik,''.join(blk_card
 
 # Map of the San Francisco sections (owner 2026-12-10: "put the map also in San Francisco like in Europe")
 SF_LL={'golden-gate':[37.8105,-122.4640],'hills':[37.7960,-122.4180],'downtown':[37.7935,-122.4045],'civic-center':[37.7793,-122.4193],
- 'golden-gate-park':[37.7700,-122.4700],'fruitvale':[37.7750,-122.2240],'berkeley':[37.8719,-122.2585],'san-bruno':[37.6177,-122.4083],'wharf':[37.8080,-122.4140],'st-ignatius':[37.7767,-122.4527],'noe-valley':[37.7444,-122.4268]}
+ 'golden-gate-park':[37.7700,-122.4700],'fruitvale':[37.7750,-122.2240],'berkeley':[37.8719,-122.2585],'san-bruno':[37.6177,-122.4083],'wharf':[37.8080,-122.4140],'st-ignatius':[37.7767,-122.4527],'noe-valley':[37.7444,-122.4268],'public-art':[37.7946,-122.3935]}
 _sfpts=json.dumps([[SF_LL[sid][0],SF_LL[sid][1],title,'#sf-'+sid,len(keys)] for col,sid,kick,title,keys,intro,ik in SF_GROUPS],ensure_ascii=False)
 SF_MAP=('<style>.eumap{margin:0 0 44px}.eumap h2{font-family:Georgia,serif}#eumap{height:440px;border-radius:18px;border:1px solid #E6DCCB;background:#e8e0d2}.eublk{scroll-margin-top:12px}html{scroll-behavior:smooth}@media(max-width:900px){#eumap{height:320px}}</style>'
  '<section class="eumap"><h2>Where the photos were taken · ទីតាំងថតរូប</h2><div id="eumap"></div><p class="kmtxt">Tap a pin to jump to that area. · ចុចលើចំណុច ដើម្បីទៅកាន់តំបន់នោះ។</p></section>'
