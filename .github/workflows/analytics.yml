@@ -1,0 +1,33 @@
+name: Add Cloudflare Web Analytics
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  add:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Insert analytics snippet before </body>
+        run: |
+          python3 - <<'PY'
+          import pathlib
+          snip = "<!-- Cloudflare Web Analytics --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{\"token\": \"94f293995e0f4d16ad073eb55cb69d45\"}'></script><!-- End Cloudflare Web Analytics -->"
+          n = 0
+          for p in pathlib.Path('.').rglob('*.html'):
+              if '.git' in p.parts: continue
+              s = p.read_text(encoding='utf-8', errors='surrogateescape')
+              if 'cloudflareinsights' in s or '</body>' not in s.lower(): continue
+              i = s.lower().rfind('</body>')
+              p.write_text(s[:i] + snip + '\n' + s[i:], encoding='utf-8', errors='surrogateescape')
+              n += 1
+          print('updated', n, 'pages')
+          PY
+      - name: Commit
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898283+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git diff --cached --quiet || (git commit -m "Add Cloudflare Web Analytics to pages" && git push)
